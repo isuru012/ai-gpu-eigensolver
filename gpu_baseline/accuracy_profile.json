@@ -1,0 +1,6 @@
+{
+  "id": "pilot-absolute-accuracy",
+  "native_tolerance": 4e-10,
+  "scope": "The unchanged v1 CPU pilot matrix suite and FP64 validation limits",
+  "basis": "Round the exact-arithmetic bound 1e-7 / (2 * 100 * sqrt(1 + 1e-8)) downward to one significant figure. See Research_Experimental_Protocol_v1.md."
+}

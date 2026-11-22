@@ -1,0 +1,101 @@
+{
+  "input_manifest_sha256": "d8f9a573797aa7bf9408d68d5700f02d0b010374069393df49887577dc77f72d",
+  "environment": {
+    "device": "cuda:0",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "python": "3.10.6",
+    "torch": "2.11.0+cu126",
+    "torch_git_version": "70d99e998b4955e0049d13a98d77ae1b14db1f45",
+    "torch_cuda_build": "12.6",
+    "torch_build": "PyTorch built with:\n  - C++ Version: 201703\n  - MSVC 194234444\n  - Intel(R) oneAPI Math Kernel Library Version 2025.3-Product Build 20251007 for Intel(R) 64 architecture applications\n  - Intel(R) MKL-DNN v3.10.2 (Git Hash f1d471933dc852f956fd05389f9313c7148783d5)\n  - OpenMP 2019\n  - LAPACK is enabled (usually provided by MKL)\n  - CPU capability usage: AVX512\n  - CUDA Runtime 12.6\n  - NVCC architecture flags: -gencode;arch=compute_50,code=sm_50;-gencode;arch=compute_60,code=sm_60;-gencode;arch=compute_61,code=sm_61;-gencode;arch=compute_70,code=sm_70;-gencode;arch=compute_75,code=sm_75;-gencode;arch=compute_80,code=sm_80;-gencode;arch=compute_86,code=sm_86;-gencode;arch=compute_90,code=sm_90\n  - CuDNN 91.0.2  (built against CUDA 12.9)\n  - Magma 2.5.4\n  - Build settings: BLAS_INFO=mkl, BUILD_TYPE=Release, COMMIT_SHA=70d99e998b4955e0049d13a98d77ae1b14db1f45, CUDA_VERSION=12.6, CUDNN_VERSION=9.10.2, CXX_COMPILER=C:/actions-runner/_work/pytorch/pytorch/pytorch/.ci/pytorch/windows/tmp_bin/sccache-cl.exe, CXX_FLAGS=/DWIN32 /D_WINDOWS /EHsc /Zc:__cplusplus /bigobj /FS /utf-8 -DUSE_PTHREADPOOL -DNDEBUG -DUSE_KINETO -DLIBKINETO_NOROCTRACER -DLIBKINETO_NOXPUPTI=ON -DUSE_XNNPACK -DSYMBOLICATE_MOBILE_DEBUG_HANDLE /wd4624 /wd4068 /wd4067 /wd4267 /wd4661 /wd4717 /wd4244 /wd4804 /wd4273, LAPACK_INFO=mkl, PERF_WITH_AVX=1, PERF_WITH_AVX2=1, TORCH_VERSION=2.11.0, USE_CUDA=ON, USE_CUDNN=ON, USE_CUSPARSELT=OFF, USE_GFLAGS=OFF, USE_GLOG=OFF, USE_GLOO=ON, USE_MKL=ON, USE_MKLDNN=ON, USE_MPI=OFF, USE_NCCL=OFF, USE_NNPACK=OFF, USE_OPENMP=ON, USE_ROCM=OFF, USE_ROCM_KERNEL_ASSERT=OFF, USE_XCCL=OFF, USE_XPU=OFF, \n",
+    "packages": {
+      "colorama": "0.4.6",
+      "contourpy": "1.3.2",
+      "cycler": "0.12.1",
+      "exceptiongroup": "1.3.1",
+      "filelock": "4.1.0",
+      "fonttools": "4.65.0",
+      "fsspec": "2026.9.0",
+      "iniconfig": "2.3.1",
+      "Jinja2": "3.1.6",
+      "kiwisolver": "1.5.1",
+      "MarkupSafe": "3.0.3",
+      "matplotlib": "3.10.9",
+      "mpmath": "1.3.0",
+      "networkx": "3.4.2",
+      "numpy": "2.2.6",
+      "packaging": "26.3",
+      "pillow": "12.3.0",
+      "pip": "22.2.1",
+      "pluggy": "1.7.0",
+      "Pygments": "2.21.0",
+      "pyparsing": "3.3.3",
+      "pytest": "9.2.0",
+      "python-dateutil": "3.0.0",
+      "scipy": "1.15.3",
+      "setuptools": "63.2.0",
+      "six": "1.17.0",
+      "sympy": "1.14.0",
+      "tomli": "2.5.0",
+      "torch": "2.11.0+cu126",
+      "typing_extensions": "4.16.0",
+      "tzdata": "2026.6"
+    },
+    "thread_count": 8,
+    "environment_variables": {
+      "CUDA_VISIBLE_DEVICES": null,
+      "CUDA_MODULE_LOADING": null,
+      "CUBLAS_WORKSPACE_CONFIG": null,
+      "OMP_NUM_THREADS": null,
+      "MKL_NUM_THREADS": null,
+      "OPENBLAS_NUM_THREADS": null
+    },
+    "gpu_name": "NVIDIA GeForce RTX 3060 Ti",
+    "gpu_uuid": "bfcf1e26-396b-eb55-4c51-915a2d052f0c",
+    "gpu_compute_capability": [
+      8,
+      6
+    ],
+    "gpu_total_memory_bytes": 8589410304,
+    "nvidia_smi": {
+      "exit_code": 0,
+      "stdout": "Sun Nov 22 17:10:19 2026       \n+-----------------------------------------------------------------------------------------+\n| NVIDIA-SMI 610.88                 KMD Version: 610.88        CUDA UMD Version: 13.3     |\n+-----------------------------------------+------------------------+----------------------+\n| GPU  Name                  Driver-Model | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n|                                         |                        |               MIG M. |\n|=========================================+========================+======================|\n|   0  NVIDIA GeForce RTX 3060 Ti   WDDM  |   00000000:01:00.0  On |                  N/A |\n|  0%   46C    P8             16W /  200W |    1874MiB /   8192MiB |     52%      Default |\n|                                         |                        |                  N/A |\n+-----------------------------------------+------------------------+----------------------+\n\n+-----------------------------------------------------------------------------------------+\n| Processes:                                                                              |\n|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n|        ID   ID                                                               Usage      |\n|=========================================================================================|\n|  No running processes found                                                             |\n+-----------------------------------------------------------------------------------------+\n",
+      "stderr": ""
+    },
+    "nvidia_smi_devices": {
+      "exit_code": 0,
+      "stdout": "uuid, name, driver_version, memory.total [MiB]\nGPU-bfcf1e26-396b-eb55-4c51-915a2d052f0c, NVIDIA GeForce RTX 3060 Ti, 610.88, 8192 MiB\n",
+      "stderr": ""
+    },
+    "nvcc": null
+  },
+  "cases": [
+    "separated-42",
+    "separated-43",
+    "separated-44",
+    "clustered-42",
+    "clustered-43",
+    "clustered-44",
+    "rotated-42",
+    "rotated-43",
+    "rotated-44",
+    "laplacian-42",
+    "laplacian-43",
+    "laplacian-44"
+  ],
+  "solver": {
+    "library": "torch",
+    "version": "2.11.0+cu126",
+    "method": "ortho",
+    "tolerance": 4e-10,
+    "tolerance_definition": "strict per-column residual 2-norm divided by (||A X0||_F/||X0||_F + abs(lambda))*||x||_2, consecutive from smallest",
+    "maximum_iterations": 300,
+    "tolerance_scope": "provisional native setting; distinct from the CPU solver tolerance"
+  },
+  "solver_profile": {
+    "id": "pilot-absolute-accuracy",
+    "native_tolerance": 4e-10,
+    "scope": "The unchanged v1 CPU pilot matrix suite and FP64 validation limits",
+    "basis": "Round the exact-arithmetic bound 1e-7 / (2 * 100 * sqrt(1 + 1e-8)) downward to one significant figure. See Research_Experimental_Protocol_v1.md."
+  }
+}

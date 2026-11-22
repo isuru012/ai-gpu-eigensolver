@@ -1,0 +1,276 @@
+{
+  "config": {
+    "schema_version": 1,
+    "problem": "standard_real_symmetric_positive_definite",
+    "dimension": 100,
+    "matrix_seed": 42,
+    "initialization_seeds": [
+      42,
+      43,
+      44
+    ],
+    "initialization": "numpy.default_rng(seed).standard_normal((dimension, block_size))",
+    "precision": "float64",
+    "requested_eigenpairs": 3,
+    "block_size": 3,
+    "spectrum": "smallest",
+    "preconditioner": null,
+    "constraints": null,
+    "matrices": [
+      {
+        "kind": "separated",
+        "definition": "diag(1,...,n)",
+        "cpu_layout": "csr",
+        "torch_layout": "coo"
+      },
+      {
+        "kind": "clustered",
+        "definition": "diag(1,...,n) with first five entries 1+j*1e-5, j=0,...,4",
+        "cpu_layout": "csr",
+        "torch_layout": "coo"
+      },
+      {
+        "kind": "rotated",
+        "definition": "Q diag(1,...,n) Q^T with Q from QR of a seeded standard normal matrix",
+        "cpu_layout": "dense",
+        "torch_layout": "dense"
+      },
+      {
+        "kind": "laplacian",
+        "definition": "Dirichlet 1D tridiagonal (-1, 2, -1), unscaled",
+        "cpu_layout": "csr",
+        "torch_layout": "coo"
+      }
+    ],
+    "cpu_pilot_solver": {
+      "library": "scipy",
+      "version": "1.15.3",
+      "tolerance": 1e-07,
+      "tolerance_definition": "absolute column residual 2-norm",
+      "maximum_iterations": 300
+    },
+    "gpu_solver": {
+      "library": "torch",
+      "version": "2.11.0+cu126",
+      "method": "ortho",
+      "tolerance": 1e-07,
+      "tolerance_definition": "strict per-column residual 2-norm divided by (||A X0||_F/||X0||_F + abs(lambda))*||x||_2, consecutive from smallest",
+      "maximum_iterations": 300,
+      "tolerance_scope": "provisional native setting; distinct from the CPU solver tolerance"
+    },
+    "independent_validation": {
+      "maximum_absolute_residual": 1e-07,
+      "maximum_absolute_eigenvalue_error": 1e-05,
+      "orthogonality_error_frobenius": 1e-08,
+      "threshold_scope": "inherited provisional CPU pilot criteria",
+      "backward_error_limit": null,
+      "subspace_error_limit": null
+    },
+    "measurement": {
+      "warmups_per_case": 0,
+      "measured_calls_per_case": 1,
+      "scope": "correctness smoke baseline"
+    }
+  },
+  "generator": {
+    "python": "3.10.6",
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "numpy_build": {
+      "Compilers": {
+        "c": {
+          "name": "msvc",
+          "linker": "link",
+          "version": "19.29.30159",
+          "commands": "cl"
+        },
+        "cython": {
+          "name": "cython",
+          "linker": "cython",
+          "version": "3.1.0",
+          "commands": "cython"
+        },
+        "c++": {
+          "name": "msvc",
+          "linker": "link",
+          "version": "19.29.30159",
+          "commands": "cl"
+        }
+      },
+      "Machine Information": {
+        "host": {
+          "cpu": "x86_64",
+          "family": "x86_64",
+          "endian": "little",
+          "system": "windows"
+        },
+        "build": {
+          "cpu": "x86_64",
+          "family": "x86_64",
+          "endian": "little",
+          "system": "windows"
+        }
+      },
+      "Build Dependencies": {
+        "blas": {
+          "name": "scipy-openblas",
+          "found": true,
+          "version": "0.3.29",
+          "detection method": "pkgconfig",
+          "include directory": "C:/Users/runneradmin/AppData/Local/Temp/cibw-run-7xf_vzet/cp310-win_amd64/build/venv/Lib/site-packages/scipy_openblas64/include",
+          "lib directory": "C:/Users/runneradmin/AppData/Local/Temp/cibw-run-7xf_vzet/cp310-win_amd64/build/venv/Lib/site-packages/scipy_openblas64/lib",
+          "openblas configuration": "OpenBLAS 0.3.29  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=24",
+          "pc file directory": "C:/a/numpy/numpy/.openblas"
+        },
+        "lapack": {
+          "name": "scipy-openblas",
+          "found": true,
+          "version": "0.3.29",
+          "detection method": "pkgconfig",
+          "include directory": "C:/Users/runneradmin/AppData/Local/Temp/cibw-run-7xf_vzet/cp310-win_amd64/build/venv/Lib/site-packages/scipy_openblas64/include",
+          "lib directory": "C:/Users/runneradmin/AppData/Local/Temp/cibw-run-7xf_vzet/cp310-win_amd64/build/venv/Lib/site-packages/scipy_openblas64/lib",
+          "openblas configuration": "OpenBLAS 0.3.29  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=24",
+          "pc file directory": "C:/a/numpy/numpy/.openblas"
+        }
+      },
+      "Python Information": {
+        "path": "C:\\Users\\runneradmin\\AppData\\Local\\Temp\\build-env-r6iiznem\\Scripts\\python.exe",
+        "version": "3.10"
+      },
+      "SIMD Extensions": {
+        "baseline": [
+          "SSE",
+          "SSE2",
+          "SSE3"
+        ],
+        "found": [
+          "SSSE3",
+          "SSE41",
+          "POPCNT",
+          "SSE42",
+          "AVX",
+          "F16C",
+          "FMA3",
+          "AVX2",
+          "AVX512F",
+          "AVX512CD",
+          "AVX512_SKX",
+          "AVX512_CLX",
+          "AVX512_CNL",
+          "AVX512_ICL"
+        ]
+      }
+    }
+  },
+  "cases": [
+    {
+      "id": "separated-42",
+      "matrix_type": "separated",
+      "initialization_seed": 42,
+      "cpu_layout": "csr",
+      "torch_layout": "coo",
+      "nonzeros": 100,
+      "input_sha256": "d62f24b86b060434eaa9941974d2b61d8450ebec444fadfbc7c68ce0db63f218"
+    },
+    {
+      "id": "separated-43",
+      "matrix_type": "separated",
+      "initialization_seed": 43,
+      "cpu_layout": "csr",
+      "torch_layout": "coo",
+      "nonzeros": 100,
+      "input_sha256": "436e3138774167f2a10da486870dc8d43691b7d77d0f90c9512c9783294a1791"
+    },
+    {
+      "id": "separated-44",
+      "matrix_type": "separated",
+      "initialization_seed": 44,
+      "cpu_layout": "csr",
+      "torch_layout": "coo",
+      "nonzeros": 100,
+      "input_sha256": "fd0b83f93ef205b32f635f010aca525b0bcf16d03910a81d89ac03a12e6cccb1"
+    },
+    {
+      "id": "clustered-42",
+      "matrix_type": "clustered",
+      "initialization_seed": 42,
+      "cpu_layout": "csr",
+      "torch_layout": "coo",
+      "nonzeros": 100,
+      "input_sha256": "2f8804e88bea7f8829275d714649f95d225d7766a6e69e4306cab264041a798a"
+    },
+    {
+      "id": "clustered-43",
+      "matrix_type": "clustered",
+      "initialization_seed": 43,
+      "cpu_layout": "csr",
+      "torch_layout": "coo",
+      "nonzeros": 100,
+      "input_sha256": "6548971bec4c2eca4b212003663324e9f352ad779f54833ed3bef1443ed26433"
+    },
+    {
+      "id": "clustered-44",
+      "matrix_type": "clustered",
+      "initialization_seed": 44,
+      "cpu_layout": "csr",
+      "torch_layout": "coo",
+      "nonzeros": 100,
+      "input_sha256": "9604e43051182d01e9e13555d5b84bb10a0e667f7c95f142c48c51aca45598d0"
+    },
+    {
+      "id": "rotated-42",
+      "matrix_type": "rotated",
+      "initialization_seed": 42,
+      "cpu_layout": "dense",
+      "torch_layout": "dense",
+      "nonzeros": 10000,
+      "input_sha256": "a7d09eea3374de9cdafaf8b35bfaa9c55eb3d55504bbdea9292f76863775197a"
+    },
+    {
+      "id": "rotated-43",
+      "matrix_type": "rotated",
+      "initialization_seed": 43,
+      "cpu_layout": "dense",
+      "torch_layout": "dense",
+      "nonzeros": 10000,
+      "input_sha256": "c804ea124ea230786cd65a9acdeec0448d9846b4c16fc139f63da89586547d41"
+    },
+    {
+      "id": "rotated-44",
+      "matrix_type": "rotated",
+      "initialization_seed": 44,
+      "cpu_layout": "dense",
+      "torch_layout": "dense",
+      "nonzeros": 10000,
+      "input_sha256": "f41901b63e7efd38fcd8f93ab674ed68722c071d0679ef1380efdd570092ae72"
+    },
+    {
+      "id": "laplacian-42",
+      "matrix_type": "laplacian",
+      "initialization_seed": 42,
+      "cpu_layout": "csr",
+      "torch_layout": "coo",
+      "nonzeros": 298,
+      "input_sha256": "3b9c43a78061b3c6e2fab08c6cbcead66cbe93eb562c01480bb84cdf69c8e127"
+    },
+    {
+      "id": "laplacian-43",
+      "matrix_type": "laplacian",
+      "initialization_seed": 43,
+      "cpu_layout": "csr",
+      "torch_layout": "coo",
+      "nonzeros": 298,
+      "input_sha256": "8fee0f763647536881084dfd8e4cf95bbd22e2aa2879882293494531b3e47df4"
+    },
+    {
+      "id": "laplacian-44",
+      "matrix_type": "laplacian",
+      "initialization_seed": 44,
+      "cpu_layout": "csr",
+      "torch_layout": "coo",
+      "nonzeros": 298,
+      "input_sha256": "e4dec6cc4a494ec046c612a34a2ae79dd8333b22fff88953cf597009e0ad13e3"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "problem": "standard_real_symmetric_positive_definite",
+  "dimension": 100,
+  "matrix_seed": 42,
+  "initialization_seeds": [42, 43, 44],
+  "initialization": "numpy.default_rng(seed).standard_normal((dimension, block_size))",
+  "precision": "float64",
+  "requested_eigenpairs": 3,
+  "block_size": 3,
+  "spectrum": "smallest",
+  "preconditioner": null,
+  "constraints": null,
+  "matrices": [
+    {"kind": "separated", "definition": "diag(1,...,n)", "cpu_layout": "csr", "torch_layout": "coo"},
+    {"kind": "clustered", "definition": "diag(1,...,n) with first five entries 1+j*1e-5, j=0,...,4", "cpu_layout": "csr", "torch_layout": "coo"},
+    {"kind": "rotated", "definition": "Q diag(1,...,n) Q^T with Q from QR of a seeded standard normal matrix", "cpu_layout": "dense", "torch_layout": "dense"},
+    {"kind": "laplacian", "definition": "Dirichlet 1D tridiagonal (-1, 2, -1), unscaled", "cpu_layout": "csr", "torch_layout": "coo"}
+  ],
+  "cpu_pilot_solver": {
+    "library": "scipy",
+    "version": "1.15.3",
+    "tolerance": 1e-7,
+    "tolerance_definition": "absolute column residual 2-norm",
+    "maximum_iterations": 300
+  },
+  "gpu_solver": {
+    "library": "torch",
+    "version": "2.11.0+cu126",
+    "method": "ortho",
+    "tolerance": 1e-7,
+    "tolerance_definition": "strict per-column residual 2-norm divided by (||A X0||_F/||X0||_F + abs(lambda))*||x||_2, consecutive from smallest",
+    "maximum_iterations": 300,
+    "tolerance_scope": "provisional native setting; distinct from the CPU solver tolerance"
+  },
+  "independent_validation": {
+    "maximum_absolute_residual": 1e-7,
+    "maximum_absolute_eigenvalue_error": 1e-5,
+    "orthogonality_error_frobenius": 1e-8,
+    "threshold_scope": "inherited provisional CPU pilot criteria",
+    "backward_error_limit": null,
+    "subspace_error_limit": null
+  },
+  "measurement": {"warmups_per_case": 0, "measured_calls_per_case": 1, "scope": "correctness smoke baseline"}
+}

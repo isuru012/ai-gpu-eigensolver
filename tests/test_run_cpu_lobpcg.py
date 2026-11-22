@@ -30,13 +30,30 @@ class PilotRunnerTests(unittest.TestCase):
                 saved = list(csv.DictReader(stream))
         self.assertEqual(len(saved), 12)
         self.assertEqual(
-            {(r["matrix_type"], r["initialization_seed"]) for r in records},
-            {(kind, seed) for kind in runner.MATRIX_TYPES for seed in (42, 43, 44)},
+            [(r["matrix_type"], int(r["initialization_seed"])) for r in saved],
+            [(kind, seed) for kind in ("separated", "clustered", "rotated", "laplacian")
+             for seed in (42, 43, 44)],
         )
         self.assertTrue(all(r["validation_status"] == "PASS" for r in records))
-        for call in solver.call_args_list:
+        for row, call in zip(saved, solver.call_args_list):
             self.assertEqual(call.kwargs, {"largest": False, "tol": 1e-7, "maxiter": 300})
-            self.assertEqual(call.args[1].shape, (100, 3))
+            seed = int(row["initialization_seed"])
+            expected_initial = np.random.default_rng(seed).standard_normal((100, 3))
+            np.testing.assert_array_equal(call.args[1], expected_initial)
+            residuals = json.loads(row["absolute_residual_norms"])
+            self.assertEqual(len(residuals), 3)
+            self.assertEqual(max(residuals), float(row["maximum_absolute_residual_norm"]))
+            self.assertGreaterEqual(float(row["execution_time_seconds"]), 0)
+            self.assertEqual(row["validation_status"], "PASS")
+            self.assertEqual(json.loads(row["warnings"]), [])
+
+    def test_real_solver_on_separated_matrix(self):
+        row = runner.run_case("separated", 42)
+        self.assertEqual(row["validation_status"], "PASS", row)
+        self.assertTrue(row["solver_converged"], row)
+        self.assertLessEqual(row["maximum_absolute_eigenvalue_error"], 1e-5)
+        self.assertLessEqual(row["maximum_absolute_residual_norm"], 1e-7)
+        self.assertLessEqual(row["orthogonality_error"], 1e-8)
 
     def test_warning_and_solver_failure_are_preserved(self):
         def failing_solver(*args, **kwargs):
@@ -61,6 +78,14 @@ class PilotRunnerTests(unittest.TestCase):
         self.assertTrue(row["solver_converged"])
         self.assertEqual(row["validation_status"], "FAIL")
         self.assertEqual(row["maximum_absolute_eigenvalue_error"], 1.0)
+
+    def test_malformed_eigenpairs_are_a_validation_failure(self):
+        with patch.object(runner, "lobpcg", return_value=(np.ones(4), np.eye(100)[:, :3])):
+            row = runner.run_case("separated", 42)
+        self.assertEqual(row["solver_status"], "completed")
+        self.assertEqual(row["failure_stage"], "validation")
+        self.assertIn("unexpected eigenpair dimensions", row["failure"])
+        self.assertEqual(row["validation_status"], "FAIL")
 
     def test_inputs_repeat_and_unconverged_results_remain_visible(self):
         inputs = []

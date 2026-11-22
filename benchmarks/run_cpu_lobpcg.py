@@ -1,7 +1,7 @@
 """Experiment 01: reproducible CPU LOBPCG pilot.
 
 Run from the repository root: python -m benchmarks.run_cpu_lobpcg
-Timing covers only scipy.sparse.linalg.lobpcg (including warning capture).
+Timing covers only the scipy.sparse.linalg.lobpcg call.
 The dense NumPy reference, matrix generation, initialization, and validation are
 outside the timer. Absolute residuals are Euclidean norms of A v_i - lambda_i v_i;
 orthogonality error is the Frobenius norm of V.T V - I. Pilot thresholds are
@@ -15,8 +15,10 @@ BLAS implementation, thread settings, and library version. This is a single-call
 pilot per seed, with no warm-up, repetitions, or performance optimization.
 """
 
+import argparse
 import csv
 import json
+import os
 import platform
 from pathlib import Path
 from time import perf_counter
@@ -28,6 +30,11 @@ from scipy.sparse import issparse
 from scipy.sparse.linalg import lobpcg
 
 from benchmarks.matrix_cases import make_matrix
+from validation.eigenpair_checks import (
+    absolute_residuals,
+    max_eigenvalue_error,
+    orthogonality_error,
+)
 
 MATRIX_TYPES = ("separated", "clustered", "rotated", "laplacian")
 INITIALIZATION_SEEDS = (42, 43, 44)
@@ -41,6 +48,13 @@ PILOT_EIGENVALUE_THRESHOLD = 1e-5
 PILOT_RESIDUAL_THRESHOLD = 1e-7
 PILOT_ORTHOGONALITY_THRESHOLD = 1e-8
 DEFAULT_OUTPUT = Path(__file__).resolve().parents[1] / "results" / "cpu_lobpcg_pilot.csv"
+THREAD_ENVIRONMENT_VARIABLES = (
+    "OMP_NUM_THREADS",
+    "OPENBLAS_NUM_THREADS",
+    "MKL_NUM_THREADS",
+    "BLIS_NUM_THREADS",
+    "VECLIB_MAXIMUM_THREADS",
+)
 
 
 def run_case(matrix_type, initialization_seed):
@@ -56,6 +70,7 @@ def run_case(matrix_type, initialization_seed):
         "execution_time_seconds": None,
         "maximum_absolute_eigenvalue_error": None,
         "maximum_absolute_residual_norm": None,
+        "absolute_residual_norms": None,
         "orthogonality_error": None,
         "solver_status": "not_started",
         "solver_converged": None,
@@ -72,6 +87,11 @@ def run_case(matrix_type, initialization_seed):
         "python_version": platform.python_version(),
         "numpy_version": np.__version__,
         "scipy_version": scipy.__version__,
+        "platform": platform.platform(),
+        "processor": platform.processor(),
+        "thread_environment": json.dumps({
+            name: os.environ.get(name) for name in THREAD_ENVIRONMENT_VARIABLES
+        }),
     }
     stage = "preparation"
     captured = []
@@ -80,8 +100,7 @@ def run_case(matrix_type, initialization_seed):
             warnings.simplefilter("always")
             matrix = make_matrix(matrix_type, n=N, seed=MATRIX_SEED)
             dense = matrix.toarray() if issparse(matrix) else np.asarray(matrix)
-            reference_values, _ = np.linalg.eigh(dense)
-            reference_values = reference_values[:K]
+            reference_values = np.linalg.eigvalsh(dense)[:K]
             initial = np.random.default_rng(initialization_seed).standard_normal((N, K))
             stage = "solver"
             record["solver_status"] = "running"
@@ -95,21 +114,24 @@ def run_case(matrix_type, initialization_seed):
                 record["execution_time_seconds"] = perf_counter() - start
             record["solver_status"] = "completed"
             stage = "validation"
-            order = np.argsort(eigenvalues)
-            eigenvalues = np.asarray(eigenvalues)[order]
-            eigenvectors = np.asarray(eigenvectors)[:, order]
+            eigenvalues = np.asarray(eigenvalues)
+            eigenvectors = np.asarray(eigenvectors)
             if eigenvalues.shape != (K,) or eigenvectors.shape != (N, K):
                 raise ValueError("LOBPCG returned unexpected eigenpair dimensions")
-            eigenvalue_error = float(np.max(np.abs(eigenvalues - reference_values)))
-            residual = float(np.max(np.linalg.norm(
-                matrix @ eigenvectors - eigenvectors * eigenvalues, axis=0,
-            )))
-            orthogonality = float(np.linalg.norm(
-                eigenvectors.T @ eigenvectors - np.eye(K), ord="fro",
-            ))
+
+            order = np.argsort(eigenvalues)
+            eigenvalues = eigenvalues[order]
+            eigenvectors = eigenvectors[:, order]
+            eigenvalue_error = max_eigenvalue_error(eigenvalues, reference_values)
+            residuals = absolute_residuals(matrix, eigenvalues, eigenvectors)
+            residual = float(np.max(residuals))
+            orthogonality = float(orthogonality_error(eigenvectors))
             record.update(
                 maximum_absolute_eigenvalue_error=eigenvalue_error,
                 maximum_absolute_residual_norm=residual,
+                absolute_residual_norms=json.dumps([
+                    float(value) if np.isfinite(value) else None for value in residuals
+                ]),
                 orthogonality_error=orthogonality,
                 solver_converged=bool(np.isfinite(residual) and residual <= SOLVER_TOLERANCE),
             )
@@ -154,10 +176,15 @@ def run_pilot(output_path=DEFAULT_OUTPUT):
     return records
 
 
-def main():
-    records = run_pilot()
-    print("Provisional pilot thresholds: eigenvalue error <= 1e-5; "
-          "absolute residual <= 1e-7; orthogonality (Frobenius) <= 1e-8")
+def main(argv=None):
+    parser = argparse.ArgumentParser(description="Run the CPU LOBPCG pilot.")
+    parser.add_argument("--output", type=Path, default=DEFAULT_OUTPUT,
+                        help="CSV path (defaults to results/cpu_lobpcg_pilot.csv)")
+    args = parser.parse_args(argv)
+    records = run_pilot(args.output)
+    print(f"Provisional pilot thresholds: eigenvalue error <= {PILOT_EIGENVALUE_THRESHOLD:g}; "
+          f"absolute residual <= {PILOT_RESIDUAL_THRESHOLD:g}; "
+          f"orthogonality (Frobenius) <= {PILOT_ORTHOGONALITY_THRESHOLD:g}")
     print("Matrix      Seed   Time (s)    Eigenvalue error  Max residual  Orthogonality  Converged  Validation")
     for row in records:
         def metric(key):
@@ -176,7 +203,7 @@ def main():
     passed = sum(row["validation_status"] == "PASS" for row in records)
     failures = sum(bool(row["failure"]) for row in records)
     print(f"Validation: {passed}/{len(records)} PASS; execution failures: {failures}")
-    print(f"Saved: {DEFAULT_OUTPUT}")
+    print(f"Saved: {args.output}")
     return 0 if passed == len(records) and failures == 0 else 1
 
 

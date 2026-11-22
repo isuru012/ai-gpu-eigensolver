@@ -1,0 +1,14 @@
+Compile options: --keep --keep-dir . -arch=sm_86 -std=c++17 --cudart static
+**********************************************************************
+** Visual Studio 2019 Developer Command Prompt v16.11.17
+** Copyright (c) 2021 Microsoft Corporation
+**********************************************************************
+[vcvarsall.bat] Environment initialized for: 'x64'
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2026 NVIDIA Corporation
+Built on Sun_Oct_12_19:25:36_Pacific_Standard_Time_2026
+Cuda compilation tools, release 13.5, V13.5.37
+Build cuda_13.5.r13.5/compiler.39125733_0
+toolchain_probe.cu
+MSVC=1929 runtime=13030 driver_api=13030 device=NVIDIA GeForce RTX 3060 Ti sm_86 value=42
+Exit code: 0

@@ -1,0 +1,326 @@
+[
+  {
+    "case_id": "separated-42",
+    "native_converged": true,
+    "absolute_residuals": [
+      1.584559619846138e-08,
+      2.431763862332945e-08,
+      2.1830554987734972e-08
+    ],
+    "maximum_absolute_residual": 2.431763862332945e-08,
+    "matrix_2_norm": 100.0,
+    "backward_errors": [
+      1.5688709107387531e-10,
+      2.384082217973477e-10,
+      2.1194713580325292e-10
+    ],
+    "maximum_backward_error": 2.384082217973477e-10,
+    "absolute_eigenvalue_errors": [
+      2.6645352591003757e-15,
+      1.7763568394002505e-15,
+      2.042810365310288e-14
+    ],
+    "maximum_absolute_eigenvalue_error": 2.042810365310288e-14,
+    "orthogonality_error_frobenius": 7.915878349572718e-15,
+    "sin_largest_principal_angle": 5.002705000386683e-09,
+    "reference_gap_at_k": 1.0,
+    "validation_status": "PASS"
+  },
+  {
+    "case_id": "separated-43",
+    "native_converged": true,
+    "absolute_residuals": [
+      1.8718956892206167e-08,
+      2.1586908937884223e-08,
+      2.1937011250262803e-08
+    ],
+    "maximum_absolute_residual": 2.1937011250262803e-08,
+    "matrix_2_norm": 100.0,
+    "backward_errors": [
+      1.8533620685352696e-10,
+      2.1163636213611982e-10,
+      2.129806917501243e-10
+    ],
+    "maximum_backward_error": 2.129806917501243e-10,
+    "absolute_eigenvalue_errors": [
+      5.773159728050814e-15,
+      2.220446049250313e-16,
+      0.0
+    ],
+    "maximum_absolute_eigenvalue_error": 5.773159728050814e-15,
+    "orthogonality_error_frobenius": 6.395037051807133e-15,
+    "sin_largest_principal_angle": 6.7200507696264255e-09,
+    "reference_gap_at_k": 1.0,
+    "validation_status": "PASS"
+  },
+  {
+    "case_id": "separated-44",
+    "native_converged": true,
+    "absolute_residuals": [
+      1.6690938265938415e-08,
+      1.8881220639992353e-08,
+      2.003156089719238e-08
+    ],
+    "maximum_absolute_residual": 2.003156089719238e-08,
+    "matrix_2_norm": 100.0,
+    "backward_errors": [
+      1.652568145142423e-10,
+      1.8511000627443608e-10,
+      1.9448117375914954e-10
+    ],
+    "maximum_backward_error": 1.9448117375914954e-10,
+    "absolute_eigenvalue_errors": [
+      7.105427357601002e-15,
+      2.6423307986078726e-14,
+      6.661338147750939e-15
+    ],
+    "maximum_absolute_eigenvalue_error": 2.6423307986078726e-14,
+    "orthogonality_error_frobenius": 1.559850935440684e-14,
+    "sin_largest_principal_angle": 6.828051845592258e-09,
+    "reference_gap_at_k": 1.0,
+    "validation_status": "PASS"
+  },
+  {
+    "case_id": "clustered-42",
+    "native_converged": true,
+    "absolute_residuals": [
+      2.219703528488072e-08,
+      4.75399680599961e-09,
+      2.1218901596790038e-08
+    ],
+    "maximum_absolute_residual": 2.219703528488072e-08,
+    "matrix_2_norm": 100.0,
+    "backward_errors": [
+      2.197726265829774e-10,
+      4.7069270646602933e-11,
+      2.1008809302007384e-10
+    ],
+    "maximum_backward_error": 2.197726265829774e-10,
+    "absolute_eigenvalue_errors": [
+      2.042810365310288e-14,
+      4.440892098500626e-15,
+      1.8693935288638386e-12
+    ],
+    "maximum_absolute_eigenvalue_error": 1.8693935288638386e-12,
+    "orthogonality_error_frobenius": 3.21973183042893e-14,
+    "sin_largest_principal_angle": 0.00040732219526577897,
+    "reference_gap_at_k": 1.0000000000065512e-05,
+    "validation_status": "PASS"
+  },
+  {
+    "case_id": "clustered-43",
+    "native_converged": true,
+    "absolute_residuals": [
+      1.9502738997415602e-08,
+      2.102805881364004e-08,
+      2.0406257378910872e-08
+    ],
+    "maximum_absolute_residual": 2.102805881364004e-08,
+    "matrix_2_norm": 100.0,
+    "backward_errors": [
+      1.930964257169867e-10,
+      2.08198581501526e-10,
+      2.020421122580999e-10
+    ],
+    "maximum_backward_error": 2.08198581501526e-10,
+    "absolute_eigenvalue_errors": [
+      1.865174681370263e-14,
+      2.751132655021138e-13,
+      3.3935076970692535e-12
+    ],
+    "maximum_absolute_eigenvalue_error": 3.3935076970692535e-12,
+    "orthogonality_error_frobenius": 2.053822710128955e-14,
+    "sin_largest_principal_angle": 0.0005144043679595405,
+    "reference_gap_at_k": 1.0000000000065512e-05,
+    "validation_status": "PASS"
+  },
+  {
+    "case_id": "clustered-44",
+    "native_converged": true,
+    "absolute_residuals": [
+      2.1122079467184553e-08,
+      2.095102706619927e-08,
+      1.732855579894957e-08
+    ],
+    "maximum_absolute_residual": 2.1122079467184553e-08,
+    "matrix_2_norm": 100.0,
+    "backward_errors": [
+      2.0912949967507503e-10,
+      2.0743589100830543e-10,
+      1.7156982542120306e-10
+    ],
+    "maximum_backward_error": 2.0912949967507503e-10,
+    "absolute_eigenvalue_errors": [
+      1.829647544582258e-13,
+      1.4099832412739488e-13,
+      1.3078427230084344e-12
+    ],
+    "maximum_absolute_eigenvalue_error": 1.3078427230084344e-12,
+    "orthogonality_error_frobenius": 1.6428662644613035e-12,
+    "sin_largest_principal_angle": 4.6975983279526586e-07,
+    "reference_gap_at_k": 1.0000000000065512e-05,
+    "validation_status": "PASS"
+  },
+  {
+    "case_id": "rotated-42",
+    "native_converged": true,
+    "absolute_residuals": [
+      1.597087880624016e-08,
+      2.134559915508794e-08,
+      1.638160091182161e-08
+    ],
+    "maximum_absolute_residual": 2.134559915508794e-08,
+    "matrix_2_norm": 99.99999999999999,
+    "backward_errors": [
+      1.5812751293307107e-10,
+      2.0927057995184334e-10,
+      1.5904466904681217e-10
+    ],
+    "maximum_backward_error": 2.0927057995184334e-10,
+    "absolute_eigenvalue_errors": [
+      1.0325074129013956e-14,
+      1.4654943925052066e-14,
+      4.440892098500626e-16
+    ],
+    "maximum_absolute_eigenvalue_error": 1.4654943925052066e-14,
+    "orthogonality_error_frobenius": 8.834219949626619e-15,
+    "sin_largest_principal_angle": 4.204702149783529e-09,
+    "reference_gap_at_k": 1.0000000000000013,
+    "validation_status": "PASS"
+  },
+  {
+    "case_id": "rotated-43",
+    "native_converged": true,
+    "absolute_residuals": [
+      2.0300244232735916e-08,
+      1.6178132037974267e-08,
+      2.31185777130691e-08
+    ],
+    "maximum_absolute_residual": 2.31185777130691e-08,
+    "matrix_2_norm": 99.99999999999999,
+    "backward_errors": [
+      2.0099251715580132e-10,
+      1.5860913762719894e-10,
+      2.2445221080649705e-10
+    ],
+    "maximum_backward_error": 2.2445221080649705e-10,
+    "absolute_eigenvalue_errors": [
+      1.3988810110276972e-14,
+      3.1086244689504383e-15,
+      5.329070518200751e-15
+    ],
+    "maximum_absolute_eigenvalue_error": 1.3988810110276972e-14,
+    "orthogonality_error_frobenius": 8.272644337128134e-15,
+    "sin_largest_principal_angle": 5.790274710920606e-09,
+    "reference_gap_at_k": 1.0000000000000013,
+    "validation_status": "PASS"
+  },
+  {
+    "case_id": "rotated-44",
+    "native_converged": true,
+    "absolute_residuals": [
+      1.4625114772396391e-08,
+      1.6834526683816256e-08,
+      2.2733609180870854e-08
+    ],
+    "maximum_absolute_residual": 2.2733609180870854e-08,
+    "matrix_2_norm": 99.99999999999999,
+    "backward_errors": [
+      1.4480311655838033e-10,
+      1.6504437925310156e-10,
+      2.2071465224146403e-10
+    ],
+    "maximum_backward_error": 2.2071465224146403e-10,
+    "absolute_eigenvalue_errors": [
+      1.2656542480726785e-14,
+      2.1094237467877974e-14,
+      3.241851231905457e-14
+    ],
+    "maximum_absolute_eigenvalue_error": 3.241851231905457e-14,
+    "orthogonality_error_frobenius": 1.3258269053620439e-14,
+    "sin_largest_principal_angle": 5.867429695008757e-09,
+    "reference_gap_at_k": 1.0000000000000013,
+    "validation_status": "PASS"
+  },
+  {
+    "case_id": "laplacian-42",
+    "native_converged": true,
+    "absolute_residuals": [
+      8.255071813803311e-10,
+      7.999880105346165e-10,
+      8.133199044459797e-10
+    ],
+    "maximum_absolute_residual": 8.255071813803311e-10,
+    "matrix_2_norm": 3.999032564583977,
+    "backward_errors": [
+      2.063767953450833e-10,
+      1.9985204143846024e-10,
+      2.0293760292041728e-10
+    ],
+    "maximum_backward_error": 2.063767953450833e-10,
+    "absolute_eigenvalue_errors": [
+      8.997793829457201e-16,
+      4.83554168928535e-16,
+      4.562322741819003e-16
+    ],
+    "maximum_absolute_eigenvalue_error": 8.997793829457201e-16,
+    "orthogonality_error_frobenius": 1.2385019935041566e-14,
+    "sin_largest_principal_angle": 1.1445778543536788e-08,
+    "reference_gap_at_k": 0.006758951211484246,
+    "validation_status": "PASS"
+  },
+  {
+    "case_id": "laplacian-43",
+    "native_converged": true,
+    "absolute_residuals": [
+      8.57186373183826e-10,
+      8.463823135691281e-10,
+      8.396967085144843e-10
+    ],
+    "maximum_absolute_residual": 8.57186373183826e-10,
+    "matrix_2_norm": 3.999032564583977,
+    "backward_errors": [
+      2.1429659329595705e-10,
+      2.1144221035407323e-10,
+      2.095190788699219e-10
+    ],
+    "maximum_backward_error": 2.1429659329595705e-10,
+    "absolute_eigenvalue_errors": [
+      8.95225733821281e-16,
+      4.930951480464074e-16,
+      3.712308238590367e-16
+    ],
+    "maximum_absolute_eigenvalue_error": 8.95225733821281e-16,
+    "orthogonality_error_frobenius": 8.496869489068578e-15,
+    "sin_largest_principal_angle": 9.943282938630411e-09,
+    "reference_gap_at_k": 0.006758951211484246,
+    "validation_status": "PASS"
+  },
+  {
+    "case_id": "laplacian-44",
+    "native_converged": true,
+    "absolute_residuals": [
+      9.84344560369137e-10,
+      9.867639616271386e-10,
+      9.919363475466661e-10
+    ],
+    "maximum_absolute_residual": 9.919363475466661e-10,
+    "matrix_2_norm": 3.999032564583977,
+    "backward_errors": [
+      2.4608614009228466e-10,
+      2.4651218462298837e-10,
+      2.475055430469007e-10
+    ],
+    "maximum_backward_error": 2.475055430469007e-10,
+    "absolute_eigenvalue_errors": [
+      9.02923569245928e-16,
+      4.623038063478191e-16,
+      3.5735303605122226e-16
+    ],
+    "maximum_absolute_eigenvalue_error": 9.02923569245928e-16,
+    "orthogonality_error_frobenius": 1.6312155134496233e-14,
+    "sin_largest_principal_angle": 1.6621081171824345e-08,
+    "reference_gap_at_k": 0.006758951211484246,
+    "validation_status": "PASS"
+  }
+]

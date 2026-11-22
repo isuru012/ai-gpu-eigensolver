@@ -1,0 +1,328 @@
+{
+  "case_id": "rotated-44",
+  "input_sha256": "f41901b63e7efd38fcd8f93ab674ed68722c071d0679ef1380efdd570092ae72",
+  "allocated_before_solve_bytes": 8602624,
+  "reserved_before_solve_bytes": 23068672,
+  "solver_wall_seconds": 0.19892830000026152,
+  "peak_allocated_bytes": 10193408,
+  "peak_reserved_bytes": 23068672,
+  "a_norm_estimate": 56.756626208102155,
+  "b_norm_estimate": 1.0,
+  "iterations": 76,
+  "native_residuals": [
+    6.292137656335362e-08,
+    6.570325654109679e-08,
+    9.765411816811347e-08
+  ],
+  "native_converged": true,
+  "status": "returned",
+  "output_sha256": "f11c10ad981e8622b22b18244e03154aa58faf06d03f168d94f8c057c940dd7f",
+  "termination": "native_converged",
+  "iteration_trace": [
+    {
+      "step": 1,
+      "converged_prefix": 0
+    },
+    {
+      "step": 2,
+      "converged_prefix": 0
+    },
+    {
+      "step": 3,
+      "converged_prefix": 0
+    },
+    {
+      "step": 4,
+      "converged_prefix": 0
+    },
+    {
+      "step": 5,
+      "converged_prefix": 0
+    },
+    {
+      "step": 6,
+      "converged_prefix": 0
+    },
+    {
+      "step": 7,
+      "converged_prefix": 0
+    },
+    {
+      "step": 8,
+      "converged_prefix": 0
+    },
+    {
+      "step": 9,
+      "converged_prefix": 0
+    },
+    {
+      "step": 10,
+      "converged_prefix": 0
+    },
+    {
+      "step": 11,
+      "converged_prefix": 0
+    },
+    {
+      "step": 12,
+      "converged_prefix": 0
+    },
+    {
+      "step": 13,
+      "converged_prefix": 0
+    },
+    {
+      "step": 14,
+      "converged_prefix": 0
+    },
+    {
+      "step": 15,
+      "converged_prefix": 0
+    },
+    {
+      "step": 16,
+      "converged_prefix": 0
+    },
+    {
+      "step": 17,
+      "converged_prefix": 0
+    },
+    {
+      "step": 18,
+      "converged_prefix": 0
+    },
+    {
+      "step": 19,
+      "converged_prefix": 0
+    },
+    {
+      "step": 20,
+      "converged_prefix": 0
+    },
+    {
+      "step": 21,
+      "converged_prefix": 0
+    },
+    {
+      "step": 22,
+      "converged_prefix": 0
+    },
+    {
+      "step": 23,
+      "converged_prefix": 0
+    },
+    {
+      "step": 24,
+      "converged_prefix": 0
+    },
+    {
+      "step": 25,
+      "converged_prefix": 0
+    },
+    {
+      "step": 26,
+      "converged_prefix": 0
+    },
+    {
+      "step": 27,
+      "converged_prefix": 0
+    },
+    {
+      "step": 28,
+      "converged_prefix": 0
+    },
+    {
+      "step": 29,
+      "converged_prefix": 0
+    },
+    {
+      "step": 30,
+      "converged_prefix": 0
+    },
+    {
+      "step": 31,
+      "converged_prefix": 0
+    },
+    {
+      "step": 32,
+      "converged_prefix": 0
+    },
+    {
+      "step": 33,
+      "converged_prefix": 0
+    },
+    {
+      "step": 34,
+      "converged_prefix": 0
+    },
+    {
+      "step": 35,
+      "converged_prefix": 0
+    },
+    {
+      "step": 36,
+      "converged_prefix": 0
+    },
+    {
+      "step": 37,
+      "converged_prefix": 0
+    },
+    {
+      "step": 38,
+      "converged_prefix": 0
+    },
+    {
+      "step": 39,
+      "converged_prefix": 0
+    },
+    {
+      "step": 40,
+      "converged_prefix": 0
+    },
+    {
+      "step": 41,
+      "converged_prefix": 0
+    },
+    {
+      "step": 42,
+      "converged_prefix": 0
+    },
+    {
+      "step": 43,
+      "converged_prefix": 1
+    },
+    {
+      "step": 44,
+      "converged_prefix": 1
+    },
+    {
+      "step": 45,
+      "converged_prefix": 1
+    },
+    {
+      "step": 46,
+      "converged_prefix": 1
+    },
+    {
+      "step": 47,
+      "converged_prefix": 1
+    },
+    {
+      "step": 48,
+      "converged_prefix": 1
+    },
+    {
+      "step": 49,
+      "converged_prefix": 1
+    },
+    {
+      "step": 50,
+      "converged_prefix": 1
+    },
+    {
+      "step": 51,
+      "converged_prefix": 2
+    },
+    {
+      "step": 52,
+      "converged_prefix": 2
+    },
+    {
+      "step": 53,
+      "converged_prefix": 2
+    },
+    {
+      "step": 54,
+      "converged_prefix": 2
+    },
+    {
+      "step": 55,
+      "converged_prefix": 2
+    },
+    {
+      "step": 56,
+      "converged_prefix": 2
+    },
+    {
+      "step": 57,
+      "converged_prefix": 2
+    },
+    {
+      "step": 58,
+      "converged_prefix": 2
+    },
+    {
+      "step": 59,
+      "converged_prefix": 2
+    },
+    {
+      "step": 60,
+      "converged_prefix": 2
+    },
+    {
+      "step": 61,
+      "converged_prefix": 2
+    },
+    {
+      "step": 62,
+      "converged_prefix": 2
+    },
+    {
+      "step": 63,
+      "converged_prefix": 2
+    },
+    {
+      "step": 64,
+      "converged_prefix": 2
+    },
+    {
+      "step": 65,
+      "converged_prefix": 2
+    },
+    {
+      "step": 66,
+      "converged_prefix": 2
+    },
+    {
+      "step": 67,
+      "converged_prefix": 2
+    },
+    {
+      "step": 68,
+      "converged_prefix": 2
+    },
+    {
+      "step": 69,
+      "converged_prefix": 2
+    },
+    {
+      "step": 70,
+      "converged_prefix": 2
+    },
+    {
+      "step": 71,
+      "converged_prefix": 2
+    },
+    {
+      "step": 72,
+      "converged_prefix": 2
+    },
+    {
+      "step": 73,
+      "converged_prefix": 2
+    },
+    {
+      "step": 74,
+      "converged_prefix": 2
+    },
+    {
+      "step": 75,
+      "converged_prefix": 2
+    },
+    {
+      "step": 76,
+      "converged_prefix": 3
+    }
+  ],
+  "warnings": []
+}
