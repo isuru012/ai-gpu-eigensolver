@@ -1,0 +1,64 @@
+# GPU LOBPCG performance benchmark
+
+This pilot extends the experiment after `gpu-lobpcg-baseline-v1` (`22daaf5`). It uses the same Windows PyTorch `2.11.0+cu126` wheel and unmodified `torch.lobpcg(method="ortho")`. The tagged correctness protocol, code and results are the historical reference. The original papers were reviewed through public copies. The sizes and budgets in the pilot are local design choices.
+
+## Workload design
+
+All pilot cases are real symmetric positive definite, in FP64, with $B=I$, the smallest algebraic eigenpairs, initial block width $b=k$, and no preconditioner. The grid cases use the unscaled five-point Dirichlet stencil. The dense control uses a seeded orthogonal similarity with eight eigenvalues equally spaced on $[1,2]$, and the rest on $[4,8]$. Fix the gap after the eighth eigenvalue so that changing dense problem size does not shrink the gap. Archive the actual matrix and initial block for each case.
+
+| Stage and matrix | Dimension and structure | Requested $k$ and block $b$ | GPU matrix + modeled workspace, MiB | Why this experiment |
+|---|---|---|---|---|
+| Pilot, Dirichlet 2D grid | $16\times20$, $n=320$, 1,528 nonzeros, COO | $4/4$ | $0.035+0.208$ | Small preflight for a five-point PDE stencil. Knyazev’s unpreconditioned example used $n=361$ and 3 or 10 roots. [Knyazev (2001), §5, Example 5.1 and Fig. 5.1](https://citeseerx.ist.psu.edu/document?doi=aaafd3e16d75ed0c06fb2a2fd1a0a26a396ce263&repid=rep1&type=pdf) |
+| Pilot, Dirichlet 2D grid | $32\times40$, $n=1,280$, 6,256 nonzeros, COO | $4/4$ and $8/8$ | $0.143+0.794$ and $0.143+1.615$ | Double each grid side at fixed $k$, then change the block width at fixed matrix. Knyazev tests different block widths, and Kressner et al. include a 25,000-row 2D-Laplace GPU case. [Knyazev, §5, Fig. 5.1](https://citeseerx.ist.psu.edu/document?doi=aaafd3e16d75ed0c06fb2a2fd1a0a26a396ce263&repid=rep1&type=pdf) · [Kressner et al. (2023), §5.3, Table 3 and Fig. 2](https://arxiv.org/pdf/2302.12528#page=13) |
+| Pilot, rotated dense control | $n=256,512$, fully populated | $8/8$ | $0.500+0.365$ and $2.000+0.678$ | Exercise dense block products with an exactly specified spectrum before introducing the behavior of a kernel matrix. The dense GPU size-scaling design is adapted from Gaussian/polynomial experiments. [Kressner et al., §5.4 and Fig. 4](https://arxiv.org/pdf/2302.12528#page=15) |
+| Later, larger Dirichlet grid | $128\times128$, $n=16,384$, 81,408 nonzeros, COO | Proposed $8/8$ and $16/16$ | $1.863+40.211$ at $b=16$ | Intermediate stencil workload before the published scale. Fit is plausible in VRAM, and the current smaller grids show that iteration budget is a separate question. [Kressner et al., §5.3, Table 3 and Fig. 2](https://arxiv.org/pdf/2302.12528#page=13) |
+| Later, real dense Gaussian kernel | $n=1,024,2,048,4,096$; optionally $8,192$ after preflight | $5/8$, $10/16$, $20/32$; then $40/64$ | $8+1.3$, $32+5.2$, $128+20.8$, $512+83.4$ | These are the published dimensions and block counts. Start at the smallest with a cached independent CPU reference. Kernel bandwidth, feature generation and preconditioning must be declared for the comparison. [Kressner et al., §5.4 and Fig. 4](https://arxiv.org/pdf/2302.12528#page=15) |
+| Later, real sparse SPD | `obstclae` $n=40,000$, 197,608 nonzeros, quadratic obstacle problem; `Dubcova2` $n=65,025$, 1,030,225 nonzeros, PDE matrix | $30/45$ | $4.5+276.3$ and $23.6+448.2$ | Compare different real sparsity patterns at the published block size. These are memory candidates. Require independent reference eigenvalues and a norm strategy before timing; the paper used preconditioning. [Kressner et al., §5.3, Table 3 and Fig. 2](https://arxiv.org/pdf/2302.12528#page=13) · [obstclae](https://sparse.tamu.edu/GHS_psdef/obstclae) · [Dubcova2](https://sparse.tamu.edu/UTEP/Dubcova2) |
+
+The byte model counts $8n^2$ for a dense FP64 matrix or $24\mathrm{nnz}$ for COO with FP64 values and two int64 indices. For planning it allows 20 $n\times b$ blocks and 12 $(3b)\times(3b)$ projected arrays. These two counts are engineering allowances. They do not bound PyTorch's actual allocator, internal format conversions, CUDA contexts, library workspaces or display usage. The pilot checks estimated bytes plus 256 MiB of provisional headroom against live free memory. The first local run had at least 7,048 MiB free before measured and warm-up attempts, with 11.82 MiB peak allocated and 22.0 MiB peak reserved in the PyTorch allocator. The later workloads fit this simple device budget on paper. Check host RAM for dense fixtures and dense reference eigendecompositions, and stage them one at a time. Published million-row examples with 2–7.8 GB of CSR matrix storage alone belong to an out-of-core study. [Rabbi et al. (2019), §§3.4 and 3.6, Table 1](https://sc19.supercomputing.org/proceedings/workshops/workshop_files/ws_waccpd107s2-file1.pdf)
+
+## Accuracy and experimental settings
+
+Independently recompute on the CPU from returned FP64 arrays. Use the column 2-norm of $Ax_i-\lambda_i x_i$, the Frobenius norm of $X^TX-I$, and the absolute error against the sorted smallest reference eigenvalues. The Dirichlet reference spectrum is the pairwise sum of the two 1D sine spectra. The rotated reference spectrum is the generating diagonal. Tests verify both constructions against a dense eigendecomposition on small instances. The spectral norm is the largest reference eigenvalue because the operators are SPD. Compute per-pair Duersch backward errors with $B=I$ and report the boundary gap at $k$. [Duersch et al. (2018), §4.3, Eq. (9)](https://arxiv.org/pdf/1704.07458#page=11)
+
+Retain the tagged provisional acceptance gates $\max_i\lVert r_i\rVert_2\le10^{-7}$, $\max_i\lvert\lambda_i-\lambda_i^{\mathrm{ref}}\rvert\le10^{-5}$ and $\lVert X^TX-I\rVert_F\le10^{-8}$. Eq. (9) is a reported metric. Its eventual acceptance limit needs an application error budget. Kressner et al. used `1e-12` in their preconditioned experiments, and Nottoli et al. used different combinations of RMS and maximum residual criteria in full CI and SCF. Neither supplies a numerical acceptance limit for this pilot. Knyazev compares subspaces by angle in §10. If a future application requires a particular eigenspace, set a gap-aware principal-angle target. [Kressner et al., §5.1, Eq. (8)](https://arxiv.org/pdf/2302.12528#page=12) · [Nottoli et al. (2023), §§4.1–4.2, Figs. 1–4](https://link.springer.com/article/10.1007/s00214-023-03010-y) · [Knyazev, §10](https://epubs.siam.org/doi/10.1137/S1064827500366124)
+
+All pilot matrices have spectral norm at most 8 in exact arithmetic. PyTorch estimates $a=\lVert AX_0\rVert_F/\lVert X_0\rVert_F\le8$. Ritz values satisfy $\lvert\lambda\rvert\le8$, and the orthogonality gate bounds returned vector norms by $\sqrt{1+10^{-8}}$. Set one native tolerance for all five cases. The configured `5e-9` rounds down the bound $10^{-7}/(16\sqrt{1+10^{-8}})\approx6.25\times10^{-9}$. The independent validation remains required in finite arithmetic. For larger application matrices, verify the reference and recompute a scale-appropriate native tolerance before execution. A certified norm bound can guide the native setting, while a norm estimate used for Eq. (9) must be labeled and its uncertainty reported. [PyTorch 2.11.0 source](https://github.com/pytorch/pytorch/blob/v2.11.0/torch/_lobpcg.py#L756-L824)
+
+Fix matrix seed 42 and initialization seed 43. Repetitions reuse the exact start to estimate timing variability, so this pilot gives no estimate of seed-to-seed variability. Keep the tagged 300-step cap to bound runtime and expose hard cases without adaptive retries. Two warm-ups allow lazy CUDA initialization and library setup to occur off the measurement path. Five measured calls give a descriptive median and range at a small cost. Choose later budgets and seed counts before running larger tests. Compare at matched achieved accuracy, report failure frequencies, and distinguish preconditioned or padded-block variants as separate experiments.
+
+## Timing and profiling
+
+- Synchronize CUDA before preparing device inputs, before the solve, and after it. End-to-end wall time includes host layout conversion, H2D placement, the synchronized solve and read-only tracker, D2H eigenpair fetch, and CPU validation. CPU fixture construction, analytic reference generation, hashing and disk writes are outside the timer. Keep raw times for all attempts. Assign a time to valid solution only when native convergence and independent acceptance both succeed. Report median and range over valid measurement repetitions alongside the counts of all outcomes.
+- Inspect PyTorch's `_linalg_utils.matmul` dispatch and `LOBPCG._update_ortho`. COO block products call `torch.sparse.mm`. Dense products, block projections and basis updates use `torch.matmul`. The initial Rayleigh–Ritz transform uses Cholesky and triangular solve. Repeated projections and SVQB use small `torch.linalg.eigh` calls, and the orthogonalization and stopping logic extract CUDA scalars into Python. PyTorch documents a CPU–GPU synchronization in `eigh`. Trace kernel time, host idle gaps, H2D/D2H transfers, allocation, `aten::_local_scalar_dense`, sparse/dense products, and projected factorizations. Confirm the actual library kernels in a trace before attributing a bottleneck. [PyTorch source](https://github.com/pytorch/pytorch/blob/v2.11.0/torch/_lobpcg.py#L750-L1152) · [PyTorch `eigh`](https://docs.pytorch.org/docs/2.11/generated/torch.linalg.eigh.html) · [Rabbi et al., §§3.3 and 4.2, Figs. 7–8](https://sc19.supercomputing.org/proceedings/workshops/workshop_files/ws_waccpd107s2-file1.pdf)
+- A later solver-level experiment could change basis reuse, allocation, dispatch frequency or the way checks synchronize, with upstream source pinned and identical accuracy checks. A custom CUDA extension is a separate experiment for a demonstrated hot primitive such as a stencil block multiply, SpMM, or fused vector update/reduction. It needs its own build, correctness checks and comparison against existing CUDA library kernels. This pilot uses neither type of modification. Collect separate CPU/CUDA profiler or Nsight Systems traces when those tools are available. Exclude profiled runs from timing summaries. [PyTorch profiler](https://docs.pytorch.org/docs/2.11/profiler.html) · [Nsight Systems guide](https://docs.nvidia.com/nsight-systems/UserGuide/index.html)
+
+## Windows setup and reproduction
+
+For the opt-in Gaussian and larger grid profiles, use the [manual scaling runbook](MANUAL_SCALING.md). The commands in this section are for the historical five-case pilot configuration.
+
+From PowerShell at the repository root, use the [baseline environment](../gpu_baseline/README.md). Commands below write a fresh run and never reuse the historical output directory.
+
+```powershell
+$Python = '.\.venv\Scripts\python.exe'
+nvidia-smi
+& $Python -m gpu_performance.run --estimate
+$Run = 'artifacts/gpu-scaling-' + (Get-Date -Format 'yyyyMMdd-HHmmss')
+& $Python -m gpu_performance.run $Run
+```
+
+Add `--case grid-16x20-k4` for a single case. The runner expects CUDA, uses a fresh output directory, and returns 1 when any measured attempt lacks a valid result. Read `attempts.jsonl` for warnings, wall times, convergence, iterations, residuals and memory, and `summary.json` for valid-sample timing and counts. Each measured solve that returns eigenpairs archives them, including numerical failures. The run also archives exact inputs, hashes, the configuration, code fingerprints and environment metadata. The default profile stays bounded to the five pilot cases.
+
+## Executed local pilot
+
+The [RTX 3060 Ti run](../performance_runs/rtx3060ti_2026-11-22_scaling_pilot/summary.json) completed 10 warm-ups and 25 measured solves on Windows. All five measurements for each 32 × 40 grid hit 300 steps and exceeded the independent residual limit. Their time to valid solution is undefined. The other cases produced valid results in all five repetitions. [Raw attempts](../performance_runs/rtx3060ti_2026-11-22_scaling_pilot/attempts.jsonl) · [Run metadata](../performance_runs/rtx3060ti_2026-11-22_scaling_pilot/run.json)
+
+| Case | Valid / measured | Native steps | Worst absolute residual | Median end-to-end time for valid results |
+|---|---:|---:|---:|---:|
+| Grid 16 × 20, $k=4$ | 5/5 | 160 | `2.300e-8` | 0.444 s |
+| Grid 32 × 40, $k=4$ | 0/5 | 300 | `6.829e-7` | — |
+| Grid 32 × 40, $k=8$ | 0/5 | 300 | `1.357e-7` | — |
+| Rotated $n=256$, $k=8$ | 5/5 | 19 | `3.263e-8` | 0.0566 s |
+| Rotated $n=512$, $k=8$ | 5/5 | 19 | `2.209e-8` | 0.0626 s |
+
+These are single-host pilot observations. Larger cases and profiler traces have not been run. Pre-register any change to the grid iteration budget before rerunning at scale, and retain the original capped runs.

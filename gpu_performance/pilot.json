@@ -1,0 +1,23 @@
+{
+  "baseline_tag": "gpu-lobpcg-baseline-v1",
+  "device": "cuda:0",
+  "torch_version": "2.11.0+cu126",
+  "precision": "float64",
+  "method": "ortho",
+  "spectrum": "smallest",
+  "matrix_seed": 42,
+  "initialization_seed": 43,
+  "maximum_iterations": 300,
+  "native_tolerance": 5e-9,
+  "spectral_norm_bound": 8,
+  "warmups": 2,
+  "repetitions": 5,
+  "vram_reserve_mib": 256,
+  "cases": [
+    {"id": "grid-16x20-k4", "family": "grid", "grid": [16, 20], "k": 4},
+    {"id": "grid-32x40-k4", "family": "grid", "grid": [32, 40], "k": 4},
+    {"id": "grid-32x40-k8", "family": "grid", "grid": [32, 40], "k": 8},
+    {"id": "rotated-256-k8", "family": "rotated", "dimension": 256, "k": 8},
+    {"id": "rotated-512-k8", "family": "rotated", "dimension": 512, "k": 8}
+  ]
+}

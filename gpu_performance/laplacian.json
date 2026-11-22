@@ -1,0 +1,7 @@
+{
+  "cases": [
+    {"id": "grid-48x60-k8", "family": "grid", "grid": [48, 60], "k": 8},
+    {"id": "grid-64x80-k8", "family": "grid", "grid": [64, 80], "k": 8},
+    {"id": "grid-128x128-k16", "family": "grid", "grid": [128, 128], "k": 16}
+  ]
+}

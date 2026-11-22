@@ -1,0 +1,7 @@
+{
+  "cases": [
+    {"id": "gaussian-1024-k5", "family": "gaussian", "dimension": 1024, "features": 8, "k": 5, "block": 8},
+    {"id": "gaussian-2048-k10", "family": "gaussian", "dimension": 2048, "features": 8, "k": 10, "block": 16},
+    {"id": "gaussian-4096-k20", "family": "gaussian", "dimension": 4096, "features": 8, "k": 20, "block": 32}
+  ]
+}
