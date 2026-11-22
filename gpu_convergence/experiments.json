@@ -1,0 +1,17 @@
+{
+  "sample_stride": 10,
+  "archives": {
+    "gaussian": "artifacts/gpu-manual/gaussian-1024-k5-20261122-220406-549ad40d",
+    "grid": "artifacts/gpu-manual/grid-48x60-k8-20261122-221733-df0a8f72",
+    "square": "artifacts/gpu-manual/grid-128x128-k16-20261122-221817-4df7a6d8"
+  },
+  "experiments": {
+    "gaussian-trace": {"archive": "gaussian", "change": "measurement only"},
+    "gaussian-cap900": {"archive": "gaussian", "iterations": 900, "change": "iteration budget"},
+    "grid-trace": {"archive": "grid", "change": "measurement only"},
+    "grid-cap900": {"archive": "grid", "iterations": 900, "change": "iteration budget"},
+    "square-cluster17": {"archive": "square", "requested": 17, "change": "target and block width"},
+    "grid-basic-control": {"archive": "grid", "method": "basic", "change": "upstream solver variant"},
+    "grid-basic-neumann": {"archive": "grid", "method": "basic", "preconditioner": "neumann3", "change": "preconditioner relative to grid-basic-control"}
+  }
+}
