@@ -1,0 +1,130 @@
+{
+  "generated_outputs_and_inputs": {
+    "artifacts/gpu-valid-baseline/benchmark/20261123-222103-f0fb293377484bc5ae85f3fd0d2d4b3f/attempts.jsonl": {
+      "sha256": "d7d476837678bbf2c7018346569e85a01d70a1311aba8ddd5f202f7f2165b17c",
+      "size_bytes": 26569,
+      "tracked": false
+    },
+    "artifacts/gpu-valid-baseline/benchmark/20261123-222103-f0fb293377484bc5ae85f3fd0d2d4b3f/measurement-01.npz": {
+      "sha256": "c7e4cdd3b49219ae6653205e2a1585b0e94edea342066366e18968da2b3ca1c1",
+      "size_bytes": 156495,
+      "tracked": false
+    },
+    "artifacts/gpu-valid-baseline/benchmark/20261123-222103-f0fb293377484bc5ae85f3fd0d2d4b3f/measurement-02.npz": {
+      "sha256": "c7e4cdd3b49219ae6653205e2a1585b0e94edea342066366e18968da2b3ca1c1",
+      "size_bytes": 156495,
+      "tracked": false
+    },
+    "artifacts/gpu-valid-baseline/benchmark/20261123-222103-f0fb293377484bc5ae85f3fd0d2d4b3f/measurement-03.npz": {
+      "sha256": "c7e4cdd3b49219ae6653205e2a1585b0e94edea342066366e18968da2b3ca1c1",
+      "size_bytes": 156495,
+      "tracked": false
+    },
+    "artifacts/gpu-valid-baseline/benchmark/20261123-222103-f0fb293377484bc5ae85f3fd0d2d4b3f/measurement-04.npz": {
+      "sha256": "c7e4cdd3b49219ae6653205e2a1585b0e94edea342066366e18968da2b3ca1c1",
+      "size_bytes": 156495,
+      "tracked": false
+    },
+    "artifacts/gpu-valid-baseline/benchmark/20261123-222103-f0fb293377484bc5ae85f3fd0d2d4b3f/measurement-05.npz": {
+      "sha256": "c7e4cdd3b49219ae6653205e2a1585b0e94edea342066366e18968da2b3ca1c1",
+      "size_bytes": 156495,
+      "tracked": false
+    },
+    "artifacts/gpu-valid-baseline/benchmark/20261123-222103-f0fb293377484bc5ae85f3fd0d2d4b3f/measurement-06.npz": {
+      "sha256": "c7e4cdd3b49219ae6653205e2a1585b0e94edea342066366e18968da2b3ca1c1",
+      "size_bytes": 156495,
+      "tracked": false
+    },
+    "artifacts/gpu-valid-baseline/benchmark/20261123-222103-f0fb293377484bc5ae85f3fd0d2d4b3f/measurement-07.npz": {
+      "sha256": "c7e4cdd3b49219ae6653205e2a1585b0e94edea342066366e18968da2b3ca1c1",
+      "size_bytes": 156495,
+      "tracked": false
+    },
+    "artifacts/gpu-valid-baseline/benchmark/20261123-222103-f0fb293377484bc5ae85f3fd0d2d4b3f/measurement-08.npz": {
+      "sha256": "c7e4cdd3b49219ae6653205e2a1585b0e94edea342066366e18968da2b3ca1c1",
+      "size_bytes": 156495,
+      "tracked": false
+    },
+    "artifacts/gpu-valid-baseline/benchmark/20261123-222103-f0fb293377484bc5ae85f3fd0d2d4b3f/measurement-09.npz": {
+      "sha256": "c7e4cdd3b49219ae6653205e2a1585b0e94edea342066366e18968da2b3ca1c1",
+      "size_bytes": 156495,
+      "tracked": false
+    },
+    "artifacts/gpu-valid-baseline/benchmark/20261123-222103-f0fb293377484bc5ae85f3fd0d2d4b3f/measurement-10.npz": {
+      "sha256": "c7e4cdd3b49219ae6653205e2a1585b0e94edea342066366e18968da2b3ca1c1",
+      "size_bytes": 156495,
+      "tracked": false
+    },
+    "artifacts/gpu-valid-baseline/benchmark/20261123-222103-f0fb293377484bc5ae85f3fd0d2d4b3f/measurement-11.npz": {
+      "sha256": "c7e4cdd3b49219ae6653205e2a1585b0e94edea342066366e18968da2b3ca1c1",
+      "size_bytes": 156495,
+      "tracked": false
+    },
+    "artifacts/gpu-valid-baseline/benchmark/20261123-222103-f0fb293377484bc5ae85f3fd0d2d4b3f/measurement-12.npz": {
+      "sha256": "c7e4cdd3b49219ae6653205e2a1585b0e94edea342066366e18968da2b3ca1c1",
+      "size_bytes": 156495,
+      "tracked": false
+    },
+    "artifacts/gpu-valid-baseline/benchmark/20261123-222103-f0fb293377484bc5ae85f3fd0d2d4b3f/run.json": {
+      "sha256": "10fe6ef3a50475e0899f92268f181d1624cc7590373161b6343b877ce7c626f7",
+      "size_bytes": 10142,
+      "tracked": false
+    },
+    "artifacts/gpu-valid-baseline/benchmark/20261123-222103-f0fb293377484bc5ae85f3fd0d2d4b3f/summary.json": {
+      "sha256": "f26a2ca78d9b5c151eb8b6cf152ebaf109e63984e6b017dd82f375edb0a88e45",
+      "size_bytes": 814,
+      "tracked": false
+    },
+    "artifacts/gpu-valid-baseline/profile/20261123-222139-336bd01bdd3f43eea8eceabad27ac373/attempts.jsonl": {
+      "sha256": "764838ceba42dcd859ddb1a5098b5fa0607ba4698d53c0bf8b12ca6a1708fdfa",
+      "size_bytes": 5089,
+      "tracked": false
+    },
+    "artifacts/gpu-valid-baseline/profile/20261123-222139-336bd01bdd3f43eea8eceabad27ac373/capture-01.npz": {
+      "sha256": "c7e4cdd3b49219ae6653205e2a1585b0e94edea342066366e18968da2b3ca1c1",
+      "size_bytes": 156495,
+      "tracked": false
+    },
+    "artifacts/gpu-valid-baseline/profile/20261123-222139-336bd01bdd3f43eea8eceabad27ac373/operators_cpu.txt": {
+      "sha256": "c2a3be48a5d0b60478f2992a8b057456fb4d71db011347068dc99a4c254598fc",
+      "size_bytes": 13834,
+      "tracked": false
+    },
+    "artifacts/gpu-valid-baseline/profile/20261123-222139-336bd01bdd3f43eea8eceabad27ac373/operators_device.txt": {
+      "sha256": "d42e3cfc6eeb972956c6d5a5f6a49c0f6d8209dfaf6cc3e7965f9f066bd7f233",
+      "size_bytes": 13834,
+      "tracked": false
+    },
+    "artifacts/gpu-valid-baseline/profile/20261123-222139-336bd01bdd3f43eea8eceabad27ac373/profile_summary.json": {
+      "sha256": "bab417fe187d4231fa9dea9f0a669d57c013217678ba8e90f86d1100af641b86",
+      "size_bytes": 19037,
+      "tracked": false
+    },
+    "artifacts/gpu-valid-baseline/profile/20261123-222139-336bd01bdd3f43eea8eceabad27ac373/run.json": {
+      "sha256": "4962cac9e9d6896d5c6e8d6a0bdaaabd53047ba8058f316031c55a462de86acd",
+      "size_bytes": 10140,
+      "tracked": false
+    },
+    "artifacts/gpu-valid-baseline/profile/20261123-222139-336bd01bdd3f43eea8eceabad27ac373/summary.json": {
+      "sha256": "dbbd0f67693ca08880fdd65e15b52a0d0d13909695edf29c2d73bf91860fcd3f",
+      "size_bytes": 73,
+      "tracked": false
+    },
+    "artifacts/gpu-valid-baseline/profile/20261123-222139-336bd01bdd3f43eea8eceabad27ac373/trace.json": {
+      "sha256": "fa8cd3d38b420a41e677696af118e2ccaecfebd66e1ba3009a5dd444b99b403b",
+      "size_bytes": 166914198,
+      "tracked": false
+    },
+    "artifacts/gpu-manual/grid-48x60-k8-20261122-221733-df0a8f72/grid-48x60-k8-input.npz": {
+      "sha256": "eee5cd1a73aae7aa43bd65c1967ab3daa09fa8f9ab33c597e89c61b33bff8e0a",
+      "size_bytes": 219777,
+      "tracked": false
+    },
+    "artifacts/gpu-convergence/grid-cap900-20261123-215030-b49c442a/result.json": {
+      "sha256": "f8de1ee52f56b1e09316810461fa8be0fc2ea95d2c969ab641d799ca65caea02",
+      "size_bytes": 12246,
+      "tracked": false
+    }
+  },
+  "recorded_source_commit": "8d1074fe27f0b2199138a30d0d00406e468be1aa"
+}

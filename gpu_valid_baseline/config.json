@@ -1,0 +1,20 @@
+{
+  "case": "grid-48x60-k8",
+  "diagnostic": "grid-cap900",
+  "diagnostic_result": "artifacts/gpu-convergence/grid-cap900-20261123-215030-b49c442a/result.json",
+  "diagnostic_result_sha256": "f8de1ee52f56b1e09316810461fa8be0fc2ea95d2c969ab641d799ca65caea02",
+  "input_sha256": "eee5cd1a73aae7aa43bd65c1967ab3daa09fa8f9ab33c597e89c61b33bff8e0a",
+  "grid": [48, 60],
+  "requested": 8,
+  "block": 8,
+  "precision": "float64",
+  "torch_version": "2.11.0+cu126",
+  "method": "ortho",
+  "largest": false,
+  "preconditioner": null,
+  "native_tolerance": 5e-9,
+  "maximum_iterations": 900,
+  "observed_diagnostic_stop": 462,
+  "benchmark": {"warmups": 3, "measurements": 12},
+  "profile": {"warmups": 2, "captures": 1}
+}
