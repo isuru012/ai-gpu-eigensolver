@@ -1,0 +1,356 @@
+{
+  "archives": [
+    {
+      "campaign": "C1",
+      "kind": "development",
+      "path": "artifacts/gpu-application-dense/20261124-175120-c89692f5bfe749659220531f2b711115/fashion2048",
+      "manifest_sha256": "1b7b2e82702e202d730418326c1440beb7986905f267c94ebf3e591976332a12",
+      "files": 60,
+      "run_sha256": "fd6d59a9e90db0b0cbb8860d76788edb1abeb52193696dbbf97659b8287e787f",
+      "bytes": 37343187,
+      "backup": "artifacts/research-backups/dense-campaigns-v1/gpu-application-dense/20261124-175120-c89692f5bfe749659220531f2b711115/fashion2048"
+    },
+    {
+      "campaign": "C1",
+      "kind": "development",
+      "path": "artifacts/gpu-application-dense/20261124-175120-c89692f5bfe749659220531f2b711115/fashion4096",
+      "manifest_sha256": "be59669b0a7d0fb2ad976216b1d3c856cf17382c9da1ba83cd5b9807da46ae40",
+      "files": 60,
+      "run_sha256": "08864b898c11787f1be497773051640846f9087ed0381f1151f331aabadc7a2a",
+      "bytes": 141568878,
+      "backup": "artifacts/research-backups/dense-campaigns-v1/gpu-application-dense/20261124-175120-c89692f5bfe749659220531f2b711115/fashion4096"
+    },
+    {
+      "campaign": "C1",
+      "kind": "blocked-holdout",
+      "path": "artifacts/gpu-application-dense/20261124-175120-c89692f5bfe749659220531f2b711115/fashion8192",
+      "manifest_sha256": "269680c275f3f2fd42c5493c5adfbacffc2c02af207f4a4668076046aca624d2",
+      "files": 5,
+      "run_sha256": "441c14ec0f7b235f4aed4072a62c8707300b44287d2783052a1995b61376b632",
+      "bytes": 9714,
+      "backup": "artifacts/research-backups/dense-campaigns-v1/gpu-application-dense/20261124-175120-c89692f5bfe749659220531f2b711115/fashion8192"
+    },
+    {
+      "campaign": "C1",
+      "kind": "development",
+      "path": "artifacts/gpu-application-dense/20261124-175120-c89692f5bfe749659220531f2b711115/rotated2048",
+      "manifest_sha256": "02d523bc0e016738535d121426bc7daa9957f3e4949e84ac9e39e5a5af42faf2",
+      "files": 60,
+      "run_sha256": "ea8dec8640db562122880a6f7c856db1aa7cb46991f1a1a70c853b5e75063417",
+      "bytes": 37313604,
+      "backup": "artifacts/research-backups/dense-campaigns-v1/gpu-application-dense/20261124-175120-c89692f5bfe749659220531f2b711115/rotated2048"
+    },
+    {
+      "campaign": "C1",
+      "kind": "development",
+      "path": "artifacts/gpu-application-dense/20261124-175120-c89692f5bfe749659220531f2b711115/rotated4096",
+      "manifest_sha256": "9f9e9b451cb65a81b51f0ea28896064f09572a871f02b077358b859a31281246",
+      "files": 60,
+      "run_sha256": "c98541df8811798ce6ed1d49f7dead099162bafb6ce74a302bfa44112a2cb4f0",
+      "bytes": 141516161,
+      "backup": "artifacts/research-backups/dense-campaigns-v1/gpu-application-dense/20261124-175120-c89692f5bfe749659220531f2b711115/rotated4096"
+    },
+    {
+      "campaign": "C1",
+      "kind": "holdout",
+      "path": "artifacts/gpu-application-dense-continuations/20261124-175120-c89692f5bfe749659220531f2b711115",
+      "manifest_sha256": "471bbfd9e50fd9732b4d86996b219b02fc29aba4f57d3cb426e491f2fe8747eb",
+      "files": 38,
+      "run_sha256": "2e6404e311c75a611d19f83dc1f6ad1f6b4448dd9e999391528f4330a39b28bc",
+      "bytes": 545491018,
+      "backup": "artifacts/research-backups/dense-campaigns-v1/gpu-application-dense-continuations/20261124-175120-c89692f5bfe749659220531f2b711115"
+    },
+    {
+      "campaign": "C2",
+      "kind": "development",
+      "path": "artifacts/gpu-application-dense/20261124-181824-bb620f623c774920adbe69f9fac41855/fashion2048",
+      "manifest_sha256": "a62f4eab270415cc5b83a8a16ca6c288c43f7939767f3134166c55540c872936",
+      "files": 60,
+      "run_sha256": "fd6d59a9e90db0b0cbb8860d76788edb1abeb52193696dbbf97659b8287e787f",
+      "bytes": 37343049,
+      "backup": "artifacts/research-backups/dense-campaigns-v1/gpu-application-dense/20261124-181824-bb620f623c774920adbe69f9fac41855/fashion2048"
+    },
+    {
+      "campaign": "C2",
+      "kind": "development",
+      "path": "artifacts/gpu-application-dense/20261124-181824-bb620f623c774920adbe69f9fac41855/fashion4096",
+      "manifest_sha256": "69b5c51f8a3badd76f85d462e4686c74de2acfa93ed1165696c1229df8db13f4",
+      "files": 60,
+      "run_sha256": "08864b898c11787f1be497773051640846f9087ed0381f1151f331aabadc7a2a",
+      "bytes": 141568919,
+      "backup": "artifacts/research-backups/dense-campaigns-v1/gpu-application-dense/20261124-181824-bb620f623c774920adbe69f9fac41855/fashion4096"
+    },
+    {
+      "campaign": "C2",
+      "kind": "blocked-holdout",
+      "path": "artifacts/gpu-application-dense/20261124-181824-bb620f623c774920adbe69f9fac41855/fashion8192",
+      "manifest_sha256": "45cbcb026bd616ffb0be767ff2441886f1b04fc657deacd012b9b049ecc2b321",
+      "files": 4,
+      "run_sha256": "441c14ec0f7b235f4aed4072a62c8707300b44287d2783052a1995b61376b632",
+      "bytes": 7975,
+      "backup": "artifacts/research-backups/dense-campaigns-v1/gpu-application-dense/20261124-181824-bb620f623c774920adbe69f9fac41855/fashion8192"
+    },
+    {
+      "campaign": "C2",
+      "kind": "development",
+      "path": "artifacts/gpu-application-dense/20261124-181824-bb620f623c774920adbe69f9fac41855/rotated2048",
+      "manifest_sha256": "bc8a05dd039de5d301fd1477f8b0546b562659abd6b31e8c725ac958b2707fab",
+      "files": 60,
+      "run_sha256": "ea8dec8640db562122880a6f7c856db1aa7cb46991f1a1a70c853b5e75063417",
+      "bytes": 37313647,
+      "backup": "artifacts/research-backups/dense-campaigns-v1/gpu-application-dense/20261124-181824-bb620f623c774920adbe69f9fac41855/rotated2048"
+    },
+    {
+      "campaign": "C2",
+      "kind": "development",
+      "path": "artifacts/gpu-application-dense/20261124-181824-bb620f623c774920adbe69f9fac41855/rotated4096",
+      "manifest_sha256": "fc599e23aefd23f95f5a85c92f21e0bfb923996816a5d3fa36b59c8ca8367a2f",
+      "files": 60,
+      "run_sha256": "c98541df8811798ce6ed1d49f7dead099162bafb6ce74a302bfa44112a2cb4f0",
+      "bytes": 141516161,
+      "backup": "artifacts/research-backups/dense-campaigns-v1/gpu-application-dense/20261124-181824-bb620f623c774920adbe69f9fac41855/rotated4096"
+    },
+    {
+      "campaign": "C2",
+      "kind": "holdout",
+      "path": "artifacts/gpu-application-dense-continuations/20261124-181824-bb620f623c774920adbe69f9fac41855",
+      "manifest_sha256": "2ca3aff4d7c6c43d8c541ec822173a56ed983ad9de8b843819b1c90d9c0ace56",
+      "files": 38,
+      "run_sha256": "9dd4325385c2e16c56b6c939268e56fea15b6a1483effda77f142ed43af02cbd",
+      "bytes": 545491688,
+      "backup": "artifacts/research-backups/dense-campaigns-v1/gpu-application-dense-continuations/20261124-181824-bb620f623c774920adbe69f9fac41855"
+    },
+    {
+      "campaign": "original",
+      "kind": "original",
+      "path": "artifacts/gpu-application/fashion2048-f7db3112ea03462f9d126743fffc4f92",
+      "manifest_sha256": "f639cd08feb3e635527c9353c8beb35432f27b33c79ef243784ebbd995830651",
+      "files": 9,
+      "run_sha256": "501b09979be54f457ebb22bca36ebdc44c6454716510fb7c73abb8e6276c7f0f",
+      "bytes": 33865878,
+      "backup": "artifacts/research-backups/dense-campaigns-v1/gpu-application/fashion2048-f7db3112ea03462f9d126743fffc4f92"
+    },
+    {
+      "campaign": "recovery",
+      "kind": "recovery",
+      "path": "artifacts/gpu-application/fashion2048-recovery-b5cee6a8e61a442f80068893d1cfc589",
+      "manifest_sha256": "0e70f58fc4a670230b37dfd5efe371667a07845a5c349baa3870a230686991a5",
+      "files": 11,
+      "run_sha256": "e7e57802216552d7248eb55802b21fcefd31462e6982ae0533e2b4abf94b5431",
+      "bytes": 34006355,
+      "backup": "artifacts/research-backups/dense-campaigns-v1/gpu-application/fashion2048-recovery-b5cee6a8e61a442f80068893d1cfc589"
+    }
+  ],
+  "outputs": {
+    "attempts.jsonl": "9c19f19d04864665319d5217577c218c21a42f31f8054240d3086ef0c34dc46b",
+    "dense-convergence.pdf": "eae50197ce0eafa747442dfada931a0e6c36a3ee937fe58c4e9f53456928cc3d",
+    "dense-convergence.png": "a0658c03e6122e7e3372714eb1776fcbb339d310f2ea8c881e51b3bef5fe0c68",
+    "dense-convergence.svg": "e84d75da3de3f2f0533f67ec7626c8fec345017fc3aae32e856d2de6eb474bd8",
+    "dense-timing.pdf": "b9d4c721e07ff5ee6a26dc6479a9e409a3ad588a48b42ecd462f8e529df0dc91",
+    "dense-timing.png": "7e85695cc603d27d8871c9a2b69ca5c1fadb423f8346855c10b12a848c5c9e85",
+    "dense-timing.svg": "7a3eb740b99ed5c95035fe6dbe1dd619f6b81ea611fe84ce8a1174f60f6237ac",
+    "per-seed.json": "78fdf081601215829eba47168aef1c3b26c40e348896c53130c814c8efe5094e"
+  },
+  "counts": [
+    {
+      "campaign": "C1",
+      "kind": "blocked-holdout",
+      "stage": "prepare",
+      "phase": "setup",
+      "status": "ERROR",
+      "count": 1
+    },
+    {
+      "campaign": "C1",
+      "kind": "blocked-holdout",
+      "stage": "prepare",
+      "phase": "setup",
+      "status": "SKIPPED",
+      "count": 1
+    },
+    {
+      "campaign": "C1",
+      "kind": "development",
+      "stage": "confirm",
+      "phase": "measurement",
+      "status": "VALID",
+      "count": 72
+    },
+    {
+      "campaign": "C1",
+      "kind": "development",
+      "stage": "confirm",
+      "phase": "warmup",
+      "status": "VALID",
+      "count": 12
+    },
+    {
+      "campaign": "C1",
+      "kind": "development",
+      "stage": "prepare",
+      "phase": "setup",
+      "status": "PREPARED",
+      "count": 4
+    },
+    {
+      "campaign": "C1",
+      "kind": "development",
+      "stage": "qualify",
+      "phase": "measurement",
+      "status": "VALID",
+      "count": 4
+    },
+    {
+      "campaign": "C1",
+      "kind": "development",
+      "stage": "screen",
+      "phase": "measurement",
+      "status": "VALID",
+      "count": 16
+    },
+    {
+      "campaign": "C1",
+      "kind": "holdout",
+      "stage": "heldout",
+      "phase": "measurement",
+      "status": "VALID",
+      "count": 12
+    },
+    {
+      "campaign": "C1",
+      "kind": "holdout",
+      "stage": "heldout",
+      "phase": "warmup",
+      "status": "VALID",
+      "count": 2
+    },
+    {
+      "campaign": "C1",
+      "kind": "holdout",
+      "stage": "heldout-qualification",
+      "phase": "qualification",
+      "status": "VALID",
+      "count": 1
+    },
+    {
+      "campaign": "C1",
+      "kind": "holdout",
+      "stage": "prepare",
+      "phase": "setup",
+      "status": "PREPARED",
+      "count": 1
+    },
+    {
+      "campaign": "C2",
+      "kind": "blocked-holdout",
+      "stage": "prepare",
+      "phase": "setup",
+      "status": "ERROR",
+      "count": 1
+    },
+    {
+      "campaign": "C2",
+      "kind": "development",
+      "stage": "confirm",
+      "phase": "measurement",
+      "status": "VALID",
+      "count": 72
+    },
+    {
+      "campaign": "C2",
+      "kind": "development",
+      "stage": "confirm",
+      "phase": "warmup",
+      "status": "VALID",
+      "count": 12
+    },
+    {
+      "campaign": "C2",
+      "kind": "development",
+      "stage": "prepare",
+      "phase": "setup",
+      "status": "PREPARED",
+      "count": 4
+    },
+    {
+      "campaign": "C2",
+      "kind": "development",
+      "stage": "qualify",
+      "phase": "measurement",
+      "status": "VALID",
+      "count": 4
+    },
+    {
+      "campaign": "C2",
+      "kind": "development",
+      "stage": "screen",
+      "phase": "measurement",
+      "status": "VALID",
+      "count": 16
+    },
+    {
+      "campaign": "C2",
+      "kind": "holdout",
+      "stage": "heldout",
+      "phase": "measurement",
+      "status": "VALID",
+      "count": 12
+    },
+    {
+      "campaign": "C2",
+      "kind": "holdout",
+      "stage": "heldout",
+      "phase": "warmup",
+      "status": "VALID",
+      "count": 2
+    },
+    {
+      "campaign": "C2",
+      "kind": "holdout",
+      "stage": "heldout-qualification",
+      "phase": "qualification",
+      "status": "VALID",
+      "count": 1
+    },
+    {
+      "campaign": "C2",
+      "kind": "holdout",
+      "stage": "prepare",
+      "phase": "setup",
+      "status": "PREPARED",
+      "count": 1
+    },
+    {
+      "campaign": "original",
+      "kind": "original",
+      "stage": "prepare",
+      "phase": "setup",
+      "status": "PREPARED",
+      "count": 1
+    },
+    {
+      "campaign": "original",
+      "kind": "original",
+      "stage": "qualify",
+      "phase": "measurement",
+      "status": "INVALID",
+      "count": 1
+    },
+    {
+      "campaign": "recovery",
+      "kind": "recovery",
+      "stage": "prepare",
+      "phase": "setup",
+      "status": "PREPARED",
+      "count": 1
+    },
+    {
+      "campaign": "recovery",
+      "kind": "recovery",
+      "stage": "recovery",
+      "phase": "diagnostic",
+      "status": "VALID",
+      "count": 2
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "case":"fashion2048",
+  "fixture_sha256":"a346c1bf4b7538a1fa389d47a4711ad20b41a1487bca53eee942eba628c9c362",
+  "seed":43,
+  "candidates":[
+    {"id":"recovery-tight","ratio":1,"cap":900,"tol":5e-9,"scaled":true,"tolerance_factor":0.5},
+    {"id":"recovery-tight-padded","ratio":1.6,"cap":900,"tol":5e-9,"scaled":true,"tolerance_factor":0.5}
+  ]
+}

@@ -1,8 +1,10 @@
 """Prepare, qualify, tune, profile and verify application LOBPCG workloads."""
 import argparse
+from contextlib import nullcontext
 from datetime import datetime, timezone
 import json
 import math
+import shutil
 from pathlib import Path
 import subprocess
 from time import perf_counter
@@ -11,6 +13,7 @@ import warnings
 import numpy as np
 from scipy import sparse
 
+from gpu_application.continuation import continuation
 from gpu_application.fixtures import build, digest, validate
 from gpu_application.dataset import export_dataset
 from gpu_autotune.plan import array_digest, rank
@@ -26,11 +29,11 @@ CONFIG = Path(__file__).with_name("config.json")
 MIB = 1024**2
 
 
-def estimate(spec):
+def estimate(spec, ratio=1.6):
     n, k = spec["n"], spec["k"]
     nnz = spec.get("nnz", n*n)
     is_sparse = spec["family"] == "sparse"
-    gpu = estimate_bytes(n, nnz, math.ceil(1.6*k), "coo" if is_sparse else "dense")
+    gpu = estimate_bytes(n, nnz, math.ceil(ratio*k), "coo" if is_sparse else "dense")
     # Sparse factor memory is pattern dependent. This allowance is not an upper bound.
     host = 512*MIB + (256*nnz + 128*n*k if is_sparse else 64*n*n)
     return {"gpu_bytes": gpu["modeled_total_bytes"]+512*MIB, "host_bytes":host}
@@ -51,12 +54,12 @@ def load_fixture(root, spec):
         return a, data["values"],data["vectors"]
 
 
-def prepare(root, spec, data):
+def prepare(root, spec, data, ratio=1.6):
     path = root/"fixture.json"
     if path.exists():
         return read_json(path)
     free = free_host_bytes()
-    if free is not None and free < estimate(spec)["host_bytes"]:
+    if free is not None and free < estimate(spec, ratio)["host_bytes"]:
         raise MemoryError("Host preflight")
     start = perf_counter()
     a, values, vectors, metadata = build(spec,data)
@@ -68,22 +71,27 @@ def prepare(root, spec, data):
     return metadata
 
 
-def attempt(torch, device, root, fixture, meta, row, limits):
+def native_tolerance(candidate, norm, limits):
+    tol = candidate["tol"]
+    if candidate.get("scaled"):
+        tol = min(tol, limits["maximum_absolute_residual"] /
+                  (2*norm*math.sqrt(1+limits["orthogonality_error_frobenius"])))
+    return tol * candidate.get("tolerance_factor", 1)
+
+
+def attempt(torch, device, root, fixture, meta, row, limits, ratio=1.6, mark=nullcontext):
     spec = row["workload"]
     candidate = row["candidate"]
     row.update(gpu_free_bytes=torch.cuda.mem_get_info(device)[0], host_free_bytes=free_host_bytes(),
                telemetry_before=telemetry())
-    budget = estimate(spec)
+    budget = estimate(spec, ratio)
     if row["gpu_free_bytes"] < budget["gpu_bytes"] or (
             row["host_free_bytes"] is not None and row["host_free_bytes"] < budget["host_bytes"]):
         row.update(status="SKIPPED", reason="Memory preflight")
         return
     a, ref, basis = fixture
     block = math.ceil(spec["k"]*candidate["ratio"])
-    tol = candidate["tol"]
-    if candidate.get("scaled"):
-        tol = min(tol, limits["maximum_absolute_residual"] /
-                  (2*meta["norm"]*math.sqrt(1+limits["orthogonality_error_frobenius"])))
+    tol = native_tolerance(candidate, meta["norm"], limits)
     largest = spec["family"]=="kernel"
     row.update(block=block, native_tolerance=tol, largest=largest, precision="float64",
                input_sha256=meta["sha256"], gap=meta["gap"])
@@ -102,14 +110,15 @@ def attempt(torch, device, root, fixture, meta, row, limits):
 
     def tracker(worker):
         nonlocal next_check
-        row.update(iterations=worker.ivars["istep"],native_count=worker.ivars["converged_count"])
+        row.update(iterations=worker.ivars["istep"],native_count=worker.ivars["converged_count"],
+                   native_a_norm=worker.fvars["A_norm"], native_b_norm=worker.fvars["B_norm"])
         now = perf_counter()
         if now >= next_check:
             next_check = now + 0.25
             if (root/"STOP").exists():
                 raise KeyboardInterrupt
 
-    with torch.no_grad():
+    with torch.no_grad(), mark("lobpcg_solve"):
         values,vectors = torch.lobpcg(operator,k=spec["k"],X=x,largest=largest,method="ortho",
                                       niter=candidate["cap"],tol=tol,tracker=tracker)
     torch.cuda.synchronize(device)
@@ -186,13 +195,47 @@ def trials(cfg, stage, candidates):
                 yield candidate,seed,repeat,"measurement"
 
 
+def paired_trials(cfg, stage, candidates):
+    """Alternate candidate order for repeated dense comparisons."""
+    if stage not in ("confirm", "heldout"):
+        yield from trials(cfg, stage, candidates)
+        return
+    seeds = cfg["seeds"][stage]
+    for candidate in candidates:
+        yield candidate,seeds[0],0,"warmup"
+    for index,seed in enumerate(seeds):
+        for repeat in range(1,4):
+            order = candidates if (index+repeat)%2 else reversed(candidates)
+            for candidate in order:
+                yield candidate,seed,repeat,"measurement"
+
+
 def run(args,cfg,spec,root):
     limits = read_json(BASELINE_CONFIG)["independent_validation"]
+    ratio = max(c["ratio"] for c in cfg["candidates"])
     identity = dict(config=cfg,spec=spec,limits=limits,git=subprocess.check_output(
         ["git","--git-dir=.git","--work-tree=.","rev-parse","HEAD"],text=True).strip(),
         source={str(p):digest(p) for folder in ("gpu_application","gpu_autotune","gpu_baseline",
                 "gpu_convergence","gpu_performance","gpu_valid_baseline","validation")
                 for p in Path(folder).glob("*") if p.suffix in (".py",".json")})
+    if args.continuation is not None:
+        identity["continuation"] = args.continuation
+    recovery = read_json(CONFIG.with_name("recovery.json")) if args.mode=="recovery" else None
+    if args.recovery_source is not None:
+        archive = read_json(CONFIG.with_name("recovery.json"))
+        source = args.recovery_source
+        original = read_json(source/"run.json")
+        manifest = read_json(source/"manifest.json")
+        for name in ("fixture.json", "fixture.npz", "run.json"):
+            if digest(source/name)!=manifest[name]["sha256"]:
+                raise ValueError(f"Recovery source checksum mismatch: {name}")
+        original_meta = read_json(source/"fixture.json")
+        if (original_meta["sha256"]!=archive["fixture_sha256"] or
+                manifest["fixture.npz"]["sha256"]!=archive["fixture_sha256"] or
+                original_meta["spec"]!=spec or original["limits"]!=limits):
+            raise ValueError("Recovery fixture or acceptance gates differ from the archived experiment")
+        identity["recovery"] = dict(config=archive, source=source.as_posix(),
+                                    source_manifest_sha256=digest(source/"manifest.json"))
     provenance = root/"run.json"
     if provenance.exists() and read_json(provenance)!=identity:
         raise ValueError("Run identity changed")
@@ -238,7 +281,18 @@ def run(args,cfg,spec,root):
 
     if not (root/"fixture.json").exists():
         def setup(row):
-            prepare(root,spec,args.data)
+            if args.recovery_source is None:
+                prepare(root,spec,args.data,ratio)
+            else:
+                free = free_host_bytes()
+                if free is not None and free < estimate(spec, ratio)["host_bytes"]:
+                    raise MemoryError("Host preflight")
+                temp = root/"fixture.tmp"
+                shutil.copyfile(source/"fixture.npz",temp)
+                if digest(temp)!=archive["fixture_sha256"]:
+                    raise ValueError("Copied fixture checksum mismatch")
+                temp.replace(root/"fixture.npz")
+                atomic(root/"fixture.json",original_meta)
             row["status"]="PREPARED"
         checkpoint("prepare",{"id":"cpu-reference"},42,1,"setup",setup)
     if not (root/"fixture.json").exists() or args.mode=="prepare":
@@ -247,7 +301,7 @@ def run(args,cfg,spec,root):
     if digest(root/"fixture.npz")!=meta["sha256"]:
         raise ValueError("Fixture checksum mismatch")
     free = free_host_bytes()
-    if free is not None and free < estimate(spec)["host_bytes"]:
+    if free is not None and free < estimate(spec, ratio)["host_bytes"]:
         raise MemoryError("Host preflight before fixture load")
     import torch
     device = torch.device("cuda:0")
@@ -266,12 +320,20 @@ def run(args,cfg,spec,root):
         atomic(ep,env)
     fixture = load_fixture(root,spec)
     control = cfg["candidates"][0]
+    anchors = set(cfg.get("anchors", [control["id"]]))
 
     def solve(row):
         try:
-            attempt(torch,device,root,fixture,meta,row,limits)
+            attempt(torch,device,root,fixture,meta,row,limits,ratio)
         finally:
             row["telemetry_after"] = telemetry()
+
+    if recovery is not None:
+        for candidate in recovery["candidates"]:
+            if (root/"STOP").exists():
+                return
+            checkpoint("recovery",candidate,recovery["seed"],1,"diagnostic",solve)
+        return
 
     if args.mode=="profile":
         selection = read_json(root/"selection.json")
@@ -293,7 +355,7 @@ def run(args,cfg,spec,root):
     if args.mode=="heldout":
         if not args.candidate:
             raise ValueError("Supply a frozen candidate with --candidate")
-        selected = [c for c in cfg["candidates"] if c["id"] in {"control",args.candidate}]
+        selected = [c for c in cfg["candidates"] if c["id"] in {control["id"],args.candidate}]
         holdout = {"candidate":args.candidate}
         path = root/"heldout-selection.json"
         if path.exists() and read_json(path)!=holdout:
@@ -310,47 +372,81 @@ def run(args,cfg,spec,root):
                   ["qualify"] if args.mode=="qualify" else ["qualify","screen","confirm"]):
         if stage=="screen":
             if not any(r["status"]=="VALID" and r["stage"]=="qualify" for r in records(root)):
-                print("Control did not qualify. Performance tuning blocked.")
+                print(f"{control['id']} did not qualify. Performance tuning blocked.")
                 return
             selected = cfg["candidates"]
         if stage=="confirm":
             scores = rank([r for r in records(root) if r["stage"]=="screen"
                            and r["status"]!="INTERRUPTED"],spec["family"])
-            promoted = {"control", *[s["candidate"] for s in scores
-                                     if s["valid"] and s["candidate"]!="control"][:2]}
+            promoted = anchors | {s["candidate"] for s in
+                                  [s for s in scores if s["valid"] and s["candidate"] not in anchors]
+                                  [:1 if args.dense else 2]}
             selected = [c for c in cfg["candidates"] if c["id"] in promoted]
-        for candidate,seed,repeat,phase in trials(cfg,stage,selected):
+        schedule = paired_trials if args.dense else trials
+        for candidate,seed,repeat,phase in schedule(cfg,stage,selected):
             if (root/"STOP").exists():
                 return
             checkpoint(stage,candidate,seed,repeat,phase,solve)
         if stage=="confirm":
             scores = rank([r for r in records(root) if r["stage"]=="confirm" and
                            r["phase"]=="measurement" and r["status"]!="INTERRUPTED"],spec["family"])
-            control_valid = any(s["candidate"]=="control" and s["valid"]==6 for s in scores)
+            control_valid = any(s["candidate"]==control["id"] and s["valid"]==6 for s in scores)
             winner = next((s["candidate"] for s in scores if s["valid"]==6),None) if control_valid else None
-            atomic(root/"selection.json",{"scores":scores,"winner":winner})
+            decision = {"scores":scores,"winner":winner,"reference":control["id"]}
+            selection = root/"selection.json"
+            if args.dense and selection.exists() and read_json(selection)!=decision:
+                raise ValueError("Dense selection changed after freezing")
+            atomic(selection,decision)
 
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("output",nargs="?",type=Path)
     parser.add_argument("--case")
-    parser.add_argument("--mode",choices=["prepare","qualify","tune","profile","heldout","verify"],default="qualify")
+    parser.add_argument("--mode",choices=["prepare","qualify","tune","profile","heldout","verify","recovery"],default="qualify")
     parser.add_argument("--data",type=Path,default=Path("artifacts/application-inputs"))
     parser.add_argument("--candidate")
+    parser.add_argument("--recovery-source",type=Path)
     parser.add_argument("--resume",action="store_true")
+    parser.add_argument("--dense",action="store_true")
+    parser.add_argument("--continue-from",type=Path)
     parser.add_argument("--plan",action="store_true")
     args=parser.parse_args()
     cfg=read_json(CONFIG)
+    if args.dense:
+        if args.mode=="recovery":
+            parser.error("Historical recovery is separate from the dense campaign")
+        dense = read_json(CONFIG.with_name("dense.json"))
+        cfg.update(dense)
+        allowed = {*dense["development"],dense["heldout"],dense["stress"]}
+        cfg["workloads"] = [s for s in cfg["workloads"] if s["id"] in allowed]
+    ratio = max(c["ratio"] for c in cfg["candidates"])
     cases=[s for s in cfg["workloads"] if args.case in (None,s["id"])]
     if not cases:
         parser.error("Unknown case")
+    args.continuation = None
+    if args.continue_from is not None:
+        if not args.dense or args.mode!="heldout" or args.case!="fashion8192" or args.candidate:
+            parser.error("Continuation requires dense Fashion 8192 heldout mode and uses its frozen candidate")
+        if args.output and args.output.resolve().is_relative_to(args.continue_from.resolve()):
+            parser.error("Continuation output must be outside the historical campaign")
+        args.continuation = continuation(args.continue_from,cfg,cases[0],
+                                         read_json(BASELINE_CONFIG)["independent_validation"])
+        args.candidate = args.continuation["frozen_candidate"]
     if args.plan:
-        print(json.dumps(dict(config=cfg, limits=read_json(BASELINE_CONFIG)["independent_validation"],
-                              estimates={s["id"]:estimate(s) for s in cases}),indent=2))
+        print(json.dumps(dict(config=cfg, continuation=args.continuation, recovery=read_json(CONFIG.with_name("recovery.json")) if args.mode=="recovery" else None,
+                              limits=read_json(BASELINE_CONFIG)["independent_validation"],
+                              estimates={s["id"]:estimate(s, ratio) for s in cases}),indent=2))
         return
     if not args.output or len(cases)!=1:
         parser.error("Select a case and output directory")
+    if args.mode=="recovery" and (args.recovery_source is None or
+            args.case!=read_json(CONFIG.with_name("recovery.json"))["case"]):
+        parser.error("Recovery requires the configured case and --recovery-source")
+    if args.recovery_source is not None and not (args.mode=="recovery" or args.dense and args.case=="fashion2048"):
+        parser.error("Archived fixture is only supported by recovery and dense fashion2048")
+    if args.dense and args.case=="fashion2048" and args.mode in ("prepare","qualify","tune") and args.recovery_source is None:
+        parser.error("The dense 2048 comparison requires its archived fixture via --recovery-source")
     if args.mode=="heldout" and args.candidate not in {c["id"] for c in cfg["candidates"]}:
         parser.error("Select a frozen candidate from the configuration")
     if cases[0].get("heldout") and args.mode in ("qualify","tune","profile"):
@@ -369,6 +465,3 @@ def main():
 
 if __name__=="__main__":
     main()
-
-
-

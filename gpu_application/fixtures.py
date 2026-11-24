@@ -11,9 +11,10 @@ from scipy.linalg import eigh
 from scipy.sparse.linalg import eigsh
 from scipy.spatial.distance import cdist
 
+# Archive MD5s from https://github.com/zalandoresearch/fashion-mnist#get-the-data
 FASHION = {
     "train": ("train-images-idx3-ubyte.gz", "8d4fb7e6c68d591d4c3dfef9ec88bf0d", 60000),
-    "test": ("t10k-images-idx3-ubyte.gz", "5c965bf0a639b31b8f53240b1b52f4d7", 10000),
+    "test": ("t10k-images-idx3-ubyte.gz", "bef4ecab320f06d8554ea6380940ec79", 10000),
 }
 
 
