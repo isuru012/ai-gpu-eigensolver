@@ -1,0 +1,29 @@
+{
+  "torch": "2.11.0+cu126",
+  "reserve_mib": 512,
+  "matrix_seed": 42,
+  "workloads": [
+    {"id":"grid-32x40","family":"grid","grid":[32,40],"k":8,"group":"small","role":"screen"},
+    {"id":"grid-48x60","family":"grid","grid":[48,60],"k":8,"group":"medium","role":"screen","archived":true},
+    {"id":"gaussian-1024","family":"gaussian","dimension":1024,"features":8,"k":5,"group":"small","role":"screen"},
+    {"id":"grid-64x80","family":"grid","grid":[64,80],"k":8,"group":"medium","role":"confirm"},
+    {"id":"gaussian-2048","family":"gaussian","dimension":2048,"features":8,"k":10,"group":"medium","role":"confirm"},
+    {"id":"grid-128x128","family":"grid","grid":[128,128],"k":17,"group":"larger","role":"holdout"},
+    {"id":"gaussian-4096","family":"gaussian","dimension":4096,"features":8,"k":20,"group":"larger","role":"holdout"}
+  ],
+  "candidates": [
+    {"id":"control","method":"ortho","cap":900,"width":"k","tol":"historical"},
+    {"id":"cap300","method":"ortho","cap":300,"width":"k","tol":"historical"},
+    {"id":"cap1800","method":"ortho","cap":1800,"width":"k","tol":"historical"},
+    {"id":"scaled","method":"ortho","cap":900,"width":"k","tol":"scaled"},
+    {"id":"padded","method":"ortho","cap":900,"width":"padded","tol":"historical"},
+    {"id":"padded-scaled","method":"ortho","cap":900,"width":"padded","tol":"scaled"},
+    {"id":"basic","method":"basic","cap":900,"width":"k","tol":"historical","grid_only":true},
+    {"id":"basic-neumann3","method":"basic","cap":900,"width":"k","tol":"historical","grid_only":true,"preconditioner":"neumann3"}
+  ],
+  "stages": {
+    "screen":{"seeds":[43],"repeats":1},
+    "confirm":{"seeds":[42,44],"repeats":3,"promote":2},
+    "holdout":{"seeds":[45,46],"repeats":3}
+  }
+}

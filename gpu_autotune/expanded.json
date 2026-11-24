@@ -1,0 +1,31 @@
+{
+  "torch":"2.11.0+cu126",
+  "reserve_mib":512,
+  "matrix_seed":42,
+  "anchors":["control","padded-scaled"],
+  "workloads":[
+    {"id":"grid-48x60","family":"grid","grid":[48,60],"k":8,"role":"screen","archived":true},
+    {"id":"grid-96x120","family":"grid","grid":[96,120],"k":16,"role":"screen"},
+    {"id":"grid-128x128","family":"grid","grid":[128,128],"k":17,"role":"screen"},
+    {"id":"grid-192x240","family":"grid","grid":[192,240],"k":32,"role":"confirm"},
+    {"id":"grid-160x200","family":"grid","grid":[160,200],"k":24,"role":"holdout"},
+    {"id":"grid-256x256","family":"grid","grid":[256,256],"k":33,"role":"holdout"}
+  ],
+  "candidates":[
+    {"id":"control","method":"ortho","cap":900,"width":"k","tol":"historical"},
+    {"id":"padded-scaled","method":"ortho","cap":900,"width":"padded","tol":"scaled"},
+    {"id":"width125","method":"ortho","cap":900,"width":"padded","width_ratio":1.25,"tol":"scaled"},
+    {"id":"width200","method":"ortho","cap":900,"width":"padded","width_ratio":2,"tol":"scaled"},
+    {"id":"cap450","method":"ortho","cap":450,"width":"padded","tol":"scaled"},
+    {"id":"cap1800","method":"ortho","cap":1800,"width":"padded","tol":"scaled"},
+    {"id":"tight","method":"ortho","cap":900,"width":"padded","tol":"scaled","tolerance_factor":0.1},
+    {"id":"wide-tight","method":"ortho","cap":900,"width":"padded","width_ratio":2,"tol":"scaled","tolerance_factor":0.1},
+    {"id":"basic-padded","method":"basic","cap":900,"width":"padded","tol":"scaled"},
+    {"id":"basic-neumann3-padded","method":"basic","cap":900,"width":"padded","tol":"scaled","preconditioner":"neumann3"}
+  ],
+  "stages":{
+    "screen":{"seeds":[43,47],"repeats":1},
+    "confirm":{"seeds":[48,49,50],"repeats":3,"promote":2},
+    "holdout":{"seeds":[51,52,53],"repeats":3}
+  }
+}
