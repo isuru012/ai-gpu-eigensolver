@@ -1,0 +1,14 @@
+{
+  "reference":"dense-reference",
+  "anchors":["dense-reference","dense-reference-padded"],
+  "development":["fashion2048","fashion4096","rotated2048","rotated4096"],
+  "heldout":"fashion8192",
+  "stress":"fashion16384",
+  "seeds":{"qualify":[43],"screen":[47],"confirm":[54,55],"heldout":[61,62]},
+  "candidates":[
+    {"id":"dense-reference","ratio":1,"cap":900,"tol":5e-9,"scaled":true,"tolerance_factor":0.5},
+    {"id":"dense-reference-padded","ratio":1.6,"cap":900,"tol":5e-9,"scaled":true,"tolerance_factor":0.5},
+    {"id":"dense-width125","ratio":1.25,"cap":900,"tol":5e-9,"scaled":true,"tolerance_factor":0.5},
+    {"id":"dense-width200","ratio":2,"cap":900,"tol":5e-9,"scaled":true,"tolerance_factor":0.5}
+  ]
+}

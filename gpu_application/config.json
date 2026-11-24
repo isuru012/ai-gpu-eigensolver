@@ -1,0 +1,22 @@
+{
+ "torch":"2.11.0+cu126",
+ "seeds":{"qualify":[43],"screen":[47],"confirm":[54,55],"heldout":[61,62]},
+ "workloads":[
+  {"id":"bcsstk25","family":"sparse","group":"HB","n":15439,"nnz":252241,"k":8},
+  {"id":"thermal1","family":"sparse","group":"Schmid","n":82654,"nnz":574458,"k":8},
+  {"id":"thermomech_TK","family":"sparse","group":"Botonakis","n":102158,"nnz":711558,"k":8,"heldout":true},
+  {"id":"rotated2048","family":"rotated","n":2048,"k":8},
+  {"id":"rotated4096","family":"rotated","n":4096,"k":8},
+  {"id":"rotated8192","family":"rotated","n":8192,"k":8,"heldout":true},
+  {"id":"fashion2048","family":"kernel","n":2048,"k":8,"split":"train"},
+  {"id":"fashion4096","family":"kernel","n":4096,"k":8,"split":"train"},
+  {"id":"fashion8192","family":"kernel","n":8192,"k":8,"split":"test","heldout":true},
+  {"id":"fashion16384","family":"kernel","n":16384,"k":8,"split":"train","optional":true}
+ ],
+ "candidates":[
+  {"id":"control","ratio":1,"cap":900,"tol":5e-9},
+  {"id":"padded","ratio":1.6,"cap":900,"tol":5e-9},
+  {"id":"tight","ratio":1.6,"cap":900,"tol":5e-9,"scaled":true},
+  {"id":"long","ratio":1.6,"cap":1800,"tol":5e-9,"scaled":true}
+ ]
+}
