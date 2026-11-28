@@ -1,0 +1,11 @@
+{
+  "grid_archive":"artifacts/gpu-autotune/20261124-112834-dc7b0bd621b3407f85f436b6c79fa175",
+  "fashion_archive":"artifacts/gpu-application-dense/20261124-175120-c89692f5bfe749659220531f2b711115",
+  "development":["grid-128x128","fashion2048","fashion4096"],
+  "seeds":[71,72],
+  "warmups":1,
+  "repeats":3,
+  "proposals":10,
+  "gpu_seconds":1800,
+  "proposal_seconds":900
+}
