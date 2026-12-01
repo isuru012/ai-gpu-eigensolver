@@ -104,6 +104,29 @@ The reproduction runs upstream and vendored implementations on the same archived
 
 Next launch each arm separately in its protected workspace. The common first hypothesis is operator-product reuse and the prompt is identical. On a subsequent slot, supply only that arm's released feedback and the exact parent source. Match model ID and invocation policy.
 
+For the runtime-v2 continuation, distribute `pilot_adapter/propose.py` to each protected agent workspace as `propose.py`. Keep the original package-level `propose.py` at its certified bytes. The broker still checks the historical baseline identity exactly. The corrected adapter has its own provenance record with both source hashes, the precise diff and the baseline certificate hash. From the researcher account, set `LOBPCG_RUNTIME_SHA256` to the registered runtime pin and run `python -B -m ai_lobpcg.pilot_adapter.verify BASELINE AGENT_A_ADAPTER AGENT_B_ADAPTER`. This command uses no GPU. On submission from a fresh private directory, specify `-BaselineReference` with the original certified reproduction directory. The launcher verifies both installed copies before calling the broker.
+
+The runtime-v2 feasibility run used `pilot_adapter/propose_mxc.py` instead, after matched live MXC checks. The named profile extends `:workspace`, explicitly denies credential and protected paths, and disables command networking. Keep `propose.py` and its earlier provenance for the historical record. For the registered MXC run, verify using `ai_lobpcg.pilot_adapter.verify --mxc` and submit with `-MxcAdapter -BaselineReference`. Only use this backend after both actual agent accounts pass an access-only profile probe and an authenticated workspace-edit canary. Record the profile options with each transcript.
+
+### Reuse Windows credentials for one researcher session
+
+From elevated Windows PowerShell as the registered researcher, open a fresh private session:
+
+```powershell
+$Session = 'C:\LOBPCG-Pilot\private\research-' + [guid]::NewGuid().ToString('N')
+.\ai_lobpcg\Start-ResearchSession.ps1 -Private $Session
+```
+
+Enter one password per account. The launcher holds the three PSCredential objects in that PowerShell process and disposes of them on exit. The broker requests worker launches through a local named pipe restricted to the researcher SID. Requests contain launch metadata only. Agent and worker launches remove inherited researcher environment variables.
+
+Use `agent A` or `agent B` with that account's fresh slot directory, registered parent and released feedback. A launch that exits before creating a slot is automatically retried once. Preserve any created slot, including failures, to avoid spending a second proposal on the same slot. After manual review, stage the immutable candidate and its transcript inside the private session directory and use `submit A` or `submit B`. The existing broker applies the same CPU and GPU gates. Use `verify` to verify ledgers and `quit` to close the session. Keep the session window open across both rounds.
+
+Use `-OfflineCpuCheck` with a different fresh private directory to test the real broker-to-worker route twice using one LobWorker prompt. This mode runs only the CPU reproduction and verifies its manifests.
+
+Use `-VerifyLaunches` with a fresh private directory to run two authenticated MXC edit canaries and one protected FP64 CUDA solve on the 48-dimensional diagonal smoke fixture. This is a launch-path check. It does not run the certified GPU workloads or consume proposal slots.
+
+If interrupted, retain the session directory. Wait for the broker and restricted processes to exit. Inspect any `STOP` marker and incomplete slot before continuing. From elevated researcher PowerShell, reopen the same directory with `Start-ResearchSession.ps1 -Private $Session -Resume`. The launcher verifies the same baseline hash, runtime pin and existing ledgers before collecting three fresh credentials for the new process. If a ledger cannot verify, stop and reconcile the interrupted slot from the retained records. Never delete a completed slot to rerun it. Clear a deliberate stop marker only after confirming process cleanup and deciding to proceed.
+
 ```powershell
 # In each agent account, from its workspace. Run only after approving inference.
 python .\propose.py .\slot-001 --start .\solver.py --model $Model --effort medium

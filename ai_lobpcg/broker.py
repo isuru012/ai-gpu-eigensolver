@@ -101,7 +101,7 @@ def evaluate(output, candidate, config, limits, device, budget, upstream=False, 
                                             "revision":read_json(VENDOR/"source.json")["revision"],
                                             "jobs":jobs})
             state,elapsed = child(worker,"upstream" if upstream else "local",budget,output.parent/"STOP")
-            for name in ("stdout.txt","stderr.txt","worker-rows.jsonl","environment.json"):
+            for name in ("stdout.txt","stderr.txt","worker-rows.jsonl","environment.json","integrity.json"):
                 if (worker/name).exists():
                     shutil.copyfile(worker/name,output/name)
             raw = {}
@@ -198,6 +198,7 @@ def baseline(root, args, config, limits):
 
 def identity(config, limits):
     return {"protocol":config,"limits":limits,
+            "protected_runtime_sha256":os.environ.get("LOBPCG_RUNTIME_SHA256"),
             "git":subprocess.check_output(["git","--git-dir=.git","--work-tree=.","rev-parse","HEAD"],text=True).strip(),
             "sources":{str(p):digest(p) for folder in ("ai_lobpcg","gpu_application","gpu_autotune",
                     "gpu_baseline","gpu_performance","gpu_convergence","validation")
