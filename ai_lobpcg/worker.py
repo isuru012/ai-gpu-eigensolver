@@ -1,11 +1,28 @@
 """Isolated solver worker. Receives operators and starting blocks only."""
 import importlib.util
 import json
+import os
 from pathlib import Path
 import sys
 import subprocess
 from time import perf_counter, sleep
 import warnings
+
+
+def resolve_device(request):
+    import torch
+
+    device = torch.device(request)
+    if device.type == "cuda" and device.index is None:
+        return torch.device("cuda", torch.cuda.current_device())
+    return device
+
+
+def validate_result_device(values, vectors, expected):
+    if values.device != expected or vectors.device != expected:
+        raise ValueError(
+            f"Unexpected result devices: values={values.device}, vectors={vectors.device}, expected={expected}"
+        )
 
 
 def main(root):
@@ -20,10 +37,19 @@ def main(root):
             if (root/"STOP").exists() or perf_counter()>=deadline:
                 raise RuntimeError("Worker startup cancelled")
             sleep(.1)
+        for key in ("TEMP","TMP","TMPDIR","TORCH_HOME","TRITON_CACHE_DIR",
+                    "TORCHINDUCTOR_CACHE_DIR","CUDA_CACHE_PATH","XDG_CACHE_HOME"):
+            directory=root/"state"/key
+            directory.mkdir(parents=True,exist_ok=False)
+            os.environ[key]=str(directory)
+        os.environ["PATH"]=os.pathsep.join((str(Path(sys.base_prefix)),str(Path(sys.executable).parent),
+                                          str(Path(os.environ["SystemRoot"])/"System32")))
     import numpy as np
     import torch
 
     task = json.loads((root/"worker.json").read_text(encoding="utf-8"))
+    if account is not None:
+        os.chdir(root)
     if sys.argv[2]=="upstream":
         lobpcg = torch.lobpcg
     else:
@@ -31,7 +57,7 @@ def main(root):
         module = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(module)
         lobpcg = module.lobpcg
-    device = torch.device(task["device"])
+    device = resolve_device(task["device"])
     cuda = device.type=="cuda"
     if torch.__version__!=task["torch"] or torch.version.git_version!=task["revision"]:
         raise RuntimeError("Pinned PyTorch version required")
@@ -89,8 +115,7 @@ def main(root):
                                                niter=job["cap"],tol=job["tol"],method="ortho",tracker=track)
                     sync()
                     row.update(counts,solver_seconds=perf_counter()-begin)
-                    if values.device!=device or vectors.device!=device:
-                        raise ValueError("Unexpected result device")
+                    validate_result_device(values, vectors, device)
                     values,vectors = values.cpu().numpy(),vectors.cpu().numpy()
                     row["total_seconds"] = perf_counter()-start
                     np.savez(root/(job["id"]+".npz"),values=values,vectors=vectors)

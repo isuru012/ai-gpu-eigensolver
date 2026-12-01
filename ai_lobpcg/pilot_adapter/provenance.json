@@ -1,0 +1,7 @@
+{
+  "baseline_sha256": "3dbbafd78d093e124aeb8d3e812ae7928043e6b1c7927b6c26a8365a83b1a6e0",
+  "original_adapter_sha256": "e321f34f40a68f8bd32b0d0a1f15d78510b854c837f35e3532f5f78b9eaeaf96",
+  "corrected_adapter_sha256": "cd2b63b820951f664b6fa8e3eb74010c5371301cc5f0c100b42193c89587a325",
+  "reason": "Select the verified unelevated Windows backend for the workspace-write proposal sandbox.",
+  "source_diff": "--- baseline/propose.py\n+++ pilot_adapter/propose.py\n@@ -48,7 +48,7 @@\n     transcript.mkdir()\n     prompt=PROMPT+json.dumps(previous,indent=2)\n     (transcript/\"prompt.txt\").write_text(prompt,encoding=\"utf-8\")\n-    argv=[str(cli),\"exec\",\"--json\",\"--ephemeral\",\"--skip-git-repo-check\",\"--sandbox\",\"workspace-write\",\n+    argv=[str(cli),\"exec\",\"--json\",\"--ephemeral\",\"--skip-git-repo-check\",\"--sandbox\",\"workspace-write\",\"-c\",'windows.sandbox=\"unelevated\"',\n           *options,\"-c\",'approval_policy=\"never\"',\"-c\",f'model_reasoning_effort=\"{args.effort}\"',\n           \"--model\",args.model,\"-\"]\n     version=subprocess.check_output([str(cli),\"--version\"],text=True,env=environment).strip()\n"
+}
