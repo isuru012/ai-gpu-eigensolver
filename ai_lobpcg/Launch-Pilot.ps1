@@ -12,7 +12,8 @@ param(
  [string]$Intake,
  [string]$Parent,
  [string]$BaselineReference,
- [switch]$MxcAdapter
+ [switch]$MxcAdapter,
+ [switch]$MainProtocol
 )
 $ErrorActionPreference='Stop'
 if ($Stage -eq 'Plan') {
@@ -24,6 +25,8 @@ if ($Stage -eq 'Plan') {
 if (!$Private) { throw 'Supply -Private as the ACL-protected researcher path.' }
 $Root=[IO.Path]::GetFullPath($Private)
 $Baseline=Join-Path $Root 'reproduction'
+$BrokerProtocol=@()
+if (!$MainProtocol) { $BrokerProtocol=@('--pilot') }
 if ($Stage -eq 'Verify') {
     foreach ($Name in @('protected-cpu-check','reproduction','A','B')) {
         $Target=Join-Path $Root $Name
@@ -45,22 +48,26 @@ try {
     if ($Stage -eq 'CpuCheck') {
         & $Python -m ai_lobpcg.broker baseline (Join-Path $Root 'protected-cpu-check') --device cpu --pilot
     } elseif ($Stage -eq 'Baseline') {
-        & $Python -m ai_lobpcg.broker baseline $Baseline --device cuda --approve-gpu --pilot
+        & $Python -m ai_lobpcg.broker baseline $Baseline --device cuda --approve-gpu @BrokerProtocol
     } else {
         if (!$Intake -or !$Model) { throw 'Submit requires a reviewed intake folder and the registered model ID.' }
         if ($MxcAdapter -and !$BaselineReference) { throw 'Supply the certified baseline reference for MXC.' }
+        if ($MainProtocol -and !$MxcAdapter) { throw 'Main submissions require the registered MXC adapter.' }
         if ($BaselineReference) {
             $Baseline=[IO.Path]::GetFullPath($BaselineReference)
             if ($MxcAdapter) {
-                & $Python -B -m ai_lobpcg.pilot_adapter.verify --mxc $Baseline 'C:\LOBPCG-Pilot\LobAgentA\propose_mxc.py' 'C:\LOBPCG-Pilot\LobAgentB\propose_mxc.py'
+                $Profile=@('--mxc')
+                if($MainProtocol){$Profile+=@('--main-protocol')}
+                & $Python -B -m ai_lobpcg.pilot_adapter.verify @Profile $Baseline 'C:\LOBPCG-Pilot\LobAgentA\propose_mxc.py' 'C:\LOBPCG-Pilot\LobAgentB\propose_mxc.py'
             } else {
                 & $Python -B -m ai_lobpcg.pilot_adapter.verify $Baseline 'C:\LOBPCG-Pilot\LobAgentA\propose.py' 'C:\LOBPCG-Pilot\LobAgentB\propose.py'
             }
             if ($LASTEXITCODE) { throw 'Registered proposal adapter provenance verification failed.' }
         }
-        $ArgsForBroker=@('submit',(Join-Path $Root $Condition),'--device','cuda','--approve-gpu','--pilot',
+        $ArgsForBroker=@('submit',(Join-Path $Root $Condition),'--device','cuda','--approve-gpu',
                          '--condition',$Condition,'--model',$Model,'--baseline',$Baseline,
                          '--candidate',(Join-Path $Intake 'solver.py'))
+        $ArgsForBroker+=$BrokerProtocol
         $Transcript = Join-Path $Intake 'transcript'
         if (Test-Path -LiteralPath $Transcript) { $ArgsForBroker+=@('--transcript',$Transcript) }
         if ($Parent) { $ArgsForBroker+=@('--parent',$Parent) }

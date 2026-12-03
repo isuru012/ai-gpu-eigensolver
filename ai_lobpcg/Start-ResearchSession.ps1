@@ -4,7 +4,11 @@ param(
     [string]$BaselineReference='C:\LOBPCG-Pilot\private\runtime-v2-b9f5019197ef4585b4399f3a2df3408d\reproduction',
     [switch]$OfflineCpuCheck,
     [switch]$VerifyLaunches,
-    [switch]$Resume
+    [switch]$Resume,
+    [switch]$MainProtocol,
+    [switch]$RunMainReference,
+    [switch]$ExecuteMainCampaign,
+    [string]$SealedHoldout
 )
 $ErrorActionPreference='Stop'
 $repo=(Resolve-Path (Join-Path $PSScriptRoot '..')).Path
@@ -38,6 +42,17 @@ $credentials=@{}
 $agents=@{}
 $sessionLock=$null
 $pipeName='lobpcg-research-'+[guid]::NewGuid().ToString('N')
+$mainReference=Join-Path $Private 'reproduction'
+if ($ExecuteMainCampaign -and (!$MainProtocol -or !$Resume -or $RunMainReference -or !$SealedHoldout)) {
+    throw 'Execution requires the registered main reference, explicit resume, and the sealed holdout path.'
+}
+if ($RunMainReference -and !$MainProtocol) { throw 'RunMainReference requires MainProtocol.' }
+if ($MainProtocol) {
+    if ($OfflineCpuCheck -or $VerifyLaunches -or $PSBoundParameters.ContainsKey('BaselineReference')) {
+        throw 'Main mode uses its own certified reference and cannot be combined with smoke options.'
+    }
+    $BaselineReference=$mainReference
+}
 $security=[IO.Pipes.PipeSecurity]::new()
 $security.SetAccessRuleProtection($true,$false)
 $security.AddAccessRule([IO.Pipes.PipeAccessRule]::new(
@@ -158,10 +173,12 @@ function Update-Agents {
 }
 
 try {
-    if (!$OfflineCpuCheck) {
+    if (!$OfflineCpuCheck -and (!$MainProtocol -or (Test-Path -LiteralPath $mainReference))) {
         $env:LOBPCG_RUNTIME_SHA256=$pin
         try {
-            & '.\.venv\Scripts\python.exe' -B -m ai_lobpcg.pilot_adapter.verify --mxc $BaselineReference 'C:\LOBPCG-Pilot\LobAgentA\propose_mxc.py' 'C:\LOBPCG-Pilot\LobAgentB\propose_mxc.py'
+            $profile=@('--mxc')
+            if ($MainProtocol) { $profile+=@('--main-protocol') }
+            & '.\.venv\Scripts\python.exe' -B -m ai_lobpcg.pilot_adapter.verify @profile $BaselineReference 'C:\LOBPCG-Pilot\LobAgentA\propose_mxc.py' 'C:\LOBPCG-Pilot\LobAgentB\propose_mxc.py'
             if ($LASTEXITCODE) { throw 'MXC adapter provenance or baseline check failed.' }
         } finally { Remove-Item Env:LOBPCG_RUNTIME_SHA256 -ErrorAction SilentlyContinue }
     }
@@ -170,7 +187,8 @@ try {
     if (!$OfflineCpuCheck -and !$VerifyLaunches) {
         $sessionLock=[IO.File]::Open((Join-Path $Private '.research-session.lock'),'OpenOrCreate','ReadWrite','None')
         $receipt=Join-Path $Private 'research-session.json'
-        $baselineHash=(Get-FileHash -LiteralPath (Join-Path $BaselineReference 'baseline.json')).Hash
+        $baselineFile=Join-Path $BaselineReference 'baseline.json'
+        $baselineHash=if (Test-Path -LiteralPath $baselineFile) { (Get-FileHash -LiteralPath $baselineFile).Hash }
         if ($Resume) {
             $previous=Get-Content -Raw -LiteralPath $receipt | ConvertFrom-Json
             if ($previous.runtime_sha256 -ne $pin -or $previous.baseline_sha256 -ne $baselineHash) {
@@ -181,7 +199,7 @@ try {
             }
             & $launch -Stage Verify -Private $Private
         } else {
-            [pscustomobject]@{runtime_sha256=$pin;baseline_sha256=$baselineHash} | ConvertTo-Json |
+            [pscustomobject]@{runtime_sha256=$pin;baseline_sha256=$baselineHash;main_protocol=[bool]$MainProtocol} | ConvertTo-Json |
                 Set-Content -LiteralPath $receipt
         }
     }
@@ -240,6 +258,21 @@ exit `$LASTEXITCODE
     if ($OfflineCpuCheck) {
         Invoke-Broker ($common+@('-Stage','CpuCheck'))
         & $launch -Stage Verify -Private $Private
+        return
+    }
+    if ($MainProtocol) {
+        if ($ExecuteMainCampaign) {
+            . (Join-Path $PSScriptRoot 'Invoke-MainCampaign.ps1')
+            Invoke-MainCampaign
+            return
+        }
+        Write-Host 'Main reference preparation only. The trajectory isolation and holdout registration gate is pending.'
+        if ($RunMainReference -and !(Test-Path -LiteralPath $mainReference)) {
+            Invoke-Broker ($common+@('-Stage','Baseline','-MainProtocol'))
+            & $launch -Stage Verify -Private $Private
+            [pscustomobject]@{runtime_sha256=$pin;baseline_sha256=(Get-FileHash -LiteralPath $baselineFile).Hash;
+                main_protocol=$true} | ConvertTo-Json | Set-Content -LiteralPath $receipt
+        }
         return
     }
     Write-Host 'Commands: agent A|B, submit A|B, status, verify, quit. Inputs use full absolute paths.'
