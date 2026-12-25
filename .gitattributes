@@ -1,0 +1,13 @@
+# Byte identities are part of the ROCm experiment. Preserve the registered source bytes.
+ai_lobpcg/vendor/solver.py -text
+ai_lobpcg/vendor/LICENSE -text
+phase3_mixed_precision/engine.py -text
+phase3_review/policies.py -text
+phase3_review/profile_payload.py -text
+phase3_screen/adapter.py -text
+phase3_calibrate/probes.py -text
+gpu_application/fixtures.py -text
+gpu_convergence/analysis.py -text
+gpu_performance/cases.py -text
+validation/backward_error.py -text
+amd_rocm/** text eol=lf

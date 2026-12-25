@@ -1,0 +1,7 @@
+{
+ "modes":["M0","M1","M2","M3"],
+ "qualification":{"sizes":[128,512],"gaps":[[0.1,0.1]],"seeds":[171],"reps":2},
+ "benchmark":{"sizes":[512,2048],"gaps":[[0.1,0.1],[0.0001,0.1],[0.1,0.0001],[0.0001,0.0001]],"seeds":[171,172],"reps":3},
+ "orientation":317,"block":13,"k":8,"tol":5e-9,"cap":900,
+ "policy_interfaces":{"M4":"runtime","M5":"runtime+numerical"}
+}

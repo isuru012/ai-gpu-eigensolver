@@ -1,0 +1,52 @@
+{
+  "cases": {
+    "controlled512": {
+      "tol": 5E-09,
+      "gap": 9.999999999998899E-05,
+      "norm": 2.0
+    },
+    "fashion8192": {
+      "tol": 7.23078569344174E-11,
+      "gap": 18.26520220930324,
+      "norm": 691.4877838980841
+    },
+    "fashion2048": {
+      "tol": 2.7990545272823963E-10,
+      "gap": 4.734802507589354,
+      "norm": 178.63174605085322
+    },
+    "grid48x60": {
+      "tol": 5E-09,
+      "gap": 0.0010840904800795692,
+      "norm": 7.993238965270333
+    },
+    "thermal1": {
+      "tol": 5E-09,
+      "gap": 0.0016039808890075946,
+      "norm": 7.593950104192956
+    }
+  },
+  "manifest_sha256": "e1e007be4d8fd3d9e73468ca11347ad516bc36d3f324ab45a0e7a105a30010a7",
+  "files": {
+    "fashion2048/a.npz": "e4d447da7788a14e561042288c9989c307c376baff9d04ef3c0b0f15d50634c0",
+    "fashion2048/x.npy": "f2de5b1be770a1dd7cf0b364362fd251cf596d75b72748ad5f578429bd9f2f9b",
+    "fashion2048/reference.npz": "9be9f0734aeb957ff7814011a1090d828f3a782ddafabc2153ff8054b2b15786",
+    "fashion2048/meta.json": "84967e088ab3f554407fe4716235f203c6dc54ee2bbda2483e83f8b6644f8d45",
+    "fashion8192/a.npz": "6697870bfa6cfcc6ad21b16083452f5351c6199326a1900543ac0598f57ceb99",
+    "fashion8192/x.npy": "fb7a56dc3125beaf7f49e83e8388c99e96a937e509d5bf46b165640825d77876",
+    "fashion8192/reference.npz": "3700a701ecf2b350cf5948782eccfb9ab6b872b199895ce667432a3de4e46f13",
+    "fashion8192/meta.json": "70a4a6b24bf85907f3a495f42e813de6f838ef1b480a6275a872185934639f4f",
+    "grid48x60/a.npz": "9fd4eff0c8ad3d00b6368cb65a557525cae5b4a97c075841fee33b3af464e6af",
+    "grid48x60/x.npy": "7a26c8ba285cadcd2edb74eb5055014dcba4cb56f32c7229407aaa10c06405b4",
+    "grid48x60/reference.npz": "ddcded0f2aec2a0f6d9dde325ad670e9d537888f4a2121cb6393d044936d77fc",
+    "grid48x60/meta.json": "5cec92dbb528e4f72e1ad98891f6e1c0ad700b80b9ede986faaad9c664452479",
+    "thermal1/a.npz": "c8a94c8ec97c71daac3031abe2bd6999f649f57998ed7edde5db73438bb0ca2a",
+    "thermal1/x.npy": "db8aacfeaed6016487997086cd42eab1ebbd5cf388230c325a5bb00f5416ffb4",
+    "thermal1/reference.npz": "87790c95902db4dce00f58ae75b382fba26d935c253dc11f094d01aff677465d",
+    "thermal1/meta.json": "0654efe20b5bd0c1819887427dc45253e7d945b41155a207b21b4f0eeeac648c",
+    "controlled512/a.npz": "e1cb3cdf18c39c489a0d083986cfb17f820c379c8f7fa3afb2442cf698392036",
+    "controlled512/x.npy": "3245e868604c89a22891da5db36180435397b9e85320992df4493d2663cd3e89",
+    "controlled512/reference.npz": "fc5de661a92e5e4a632f26c15ac37039e6d9d8cec3219187e1f4a6db21725509",
+    "controlled512/meta.json": "ce553854b64529e7eb12e299d7f24ddfdbede8607e2fa6a70405c488829ec962"
+  }
+}
