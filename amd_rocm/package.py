@@ -17,9 +17,9 @@ AMD_CROSS_PLATFORM_PROTOCOL.md AMD_CLOUD_RUNBOOK.md""".split()
 
 
 def files():
-    portable = """__init__.py bootstrap.sh common.py fixtures.py nvidia_payloads.json
+    portable = """__init__.py bootstrap.sh cloud_checkpoint.py cloud_remote.sh common.py fixtures.py nvidia_payloads.json
     package.py plans.py policy.py qualification.py render.py report.py run.py session.sh stage_h_reference.json
-    staging.py test_portable.py transfer.py validation.py worker.py"""
+    staging.py test_portable.py transfer.py validation.py wheel_lock.py worker.py"""
     return sorted(FILES + ["amd_rocm/" + name for name in portable.split()])
 
 
