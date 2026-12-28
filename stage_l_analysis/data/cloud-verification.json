@@ -1,0 +1,11 @@
+{
+  "archive": "8360a6d48e492efe9e74f9ad343436ac646237959b9ee418501aa2eecb8bc5da",
+  "batches": 64,
+  "fixture_files": 41,
+  "models": {
+    "2048": "7cc48c1de8528cdb5dcdf4f9426defd64dea30d93233f4c97ef69858ecc86f45",
+    "8192": "fa1daaa7eac5c81416bc6f241a4ea9cfefae091a0ad02f4c5c12f4a3664ffc7f"
+  },
+  "package": "822c769228b52292eeec5603edfba18d8cf8aea45f87b7cfaaccde72f52e0bba",
+  "valid_calls": 256
+}
