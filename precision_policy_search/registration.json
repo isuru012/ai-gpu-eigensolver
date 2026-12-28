@@ -1,0 +1,393 @@
+{
+  "kind": "offline design registration",
+  "runtime": "80722802e9e80407589fa99b57c59fbed36d148874fcbe7a4aa7cf0d317f812e",
+  "validators": {
+    "ai_lobpcg\\broker.py": "ddc723e99893f2bec2fd17fabf3e08272772aca132341b03e6a0d0ceff8bd38b",
+    "gpu_application\\analyze_dense.py": "830c5e8ba91e198c00b53ddf912e7b8010c2e41049765d0f0b58d14d46bb07d3",
+    "gpu_application\\audit_checkpoint.py": "98e7128c4c246c8e1136ccb5fa0f955e60d9b0358cd2fc7f72570c351d015421",
+    "gpu_application\\continuation.py": "4446334aa53810f18c2a09e00ca71a9a7dcfe32d489d341628df77b68b28a9e0",
+    "gpu_application\\dataset.py": "abfaaf886ea9d6c547cb03e6c63b7a3b3a1cc3b699d1aceed8976336734e4b57",
+    "gpu_application\\fixtures.py": "67b688a2f5ab4d3c8bfb48d030b01a881d327999bcd6e8f761682a9ba3a2df16",
+    "gpu_application\\profile_dense.py": "84e69a8abe87aa3f6a18d5f33d6f94c889892d6eacd032d2b70b1b23416e3985",
+    "gpu_application\\profile_grid.py": "b27e49fccabad02aa19daa63c7d13e129347b3609d48ede8aaa25e2823cb7f2b",
+    "gpu_application\\run.py": "1c370b4e3ebbdcb518a40c27d17a5c8786b89f3a91825662209db967c81869e8",
+    "gpu_autotune\\dataset.py": "79b01223f9c43a7631262e8e6077c1a41024c6449224fe747608e876756498cb",
+    "gpu_autotune\\plan.py": "ff14ec8046f47ec80694b7a497e7ea1a96379e7acee3b946992407eb370846c6",
+    "gpu_autotune\\run.py": "20876287f53e1040cca416149b60a508a4932b525d5fb50ef0fcc357bb60e88d",
+    "gpu_baseline\\benchmark.json": "b62ed82bce9b63479e9dbe4165ef7d2247ba265207b94b0338419663e329860f",
+    "gpu_convergence\\analysis.py": "8b38ef4ff4abd7dd0abdecaa4e1c3d1754ed94e863599aac346d09fdf22db2ca",
+    "gpu_convergence\\run.py": "d1b0eec21314a4170f02837d01c0ed976d92a81f2d0e2899d6cf9871ee178283",
+    "gpu_performance\\cases.py": "4b8277f394df7164df2fa1d6726b1b9243adf2b8e2378113ef123a85fb9ce476",
+    "gpu_performance\\run.py": "2f77a0dc4b68e046c64f8d615be9f02627c284b9c0677af631e9742c4d543f68",
+    "validation\\backward_error.py": "7c638f3883da4441d67f7a90de94c7f0bfa7d5c01583b68c890e1efb23312b8f",
+    "validation\\eigenpair_checks.py": "f13774932e2485b874aab7e82a6e65d0690e7329dbf6887d460e5a52a69b932e"
+  },
+  "limits": {
+    "maximum_absolute_residual": 1e-07,
+    "maximum_absolute_eigenvalue_error": 1e-05,
+    "orthogonality_error_frobenius": 1e-08
+  },
+  "parent": "cd4d18baec923bbe05a3c09b114e0bb906c9c05d98d4f98c7334e898b71e85bd",
+  "stage_i_manifests": [
+    "5cb4848284e19f4121ef4393b64bb31da6d7ab37d0319934d51d6649e65e1d2f",
+    "befbd449ce56358a57c7020936d2543cc00f6e603ac3203b53bf5442c4776a3b",
+    "8b08abe4e04c425047578e2de646ea31825e728f4d5b1f71c7f80cd82090ebc2",
+    "7dc51e7393d0d666ffe316812679d05041f8406948e8dfb1681a0e92101560c9",
+    "c6f1f2832e2241f9dc1b380ef69466e39193d18868919ea8de5a9feb6cb3c333",
+    "feb3b588dbd6507d23e05f9c1c96944259dddffaf648dd84fb75f092bc64384e",
+    "0c6a048c955442685bd5f6761271020e4d265ac3c4ee8811d6a5e5f505add80b",
+    "58259c8c88cf20e497c7dd376e38baf7982a7feba05be5d4a97754ef98a30aff"
+  ],
+  "sources": {
+    "precision_policy_search\\config.py": "682956d2e1685ea25c92a362f7c5f7a5f551420f59b914860878f15275794491",
+    "precision_policy_search\\experiment.py": "2967a3e76b181d1167d845d4e74dfe1b2eca2e05d42c6863b566f0abbe16e74e",
+    "precision_policy_search\\policy.py": "67ccc833e7770840732e25c3022de88e0bec35f05f902cf73a193f1f50579517",
+    "precision_policy_search\\Start.ps1": "8b84a8765ea9fce85aae073ab17f748fe5a27cf4883b92bb7e680c75c57bfc9b",
+    "STAGE_J_POLICY_DISCOVERY_PROTOCOL.md": "0aef812e002ab3854160703edb25b7530aaf30285b95cf71420a757bd365551b",
+    "stage_i_results\\predict.py": "b32b532857769cf3ffc1f43349ba916eab7bfc1b09debae76f0d4ff99ab490d3"
+  },
+  "jobs": [
+    {
+      "trajectory": 1,
+      "round": 1,
+      "arm": "deterministic"
+    },
+    {
+      "trajectory": 1,
+      "round": 1,
+      "arm": "runtime_only"
+    },
+    {
+      "trajectory": 1,
+      "round": 1,
+      "arm": "correctness_aware"
+    },
+    {
+      "trajectory": 1,
+      "round": 2,
+      "arm": "runtime_only"
+    },
+    {
+      "trajectory": 1,
+      "round": 2,
+      "arm": "correctness_aware"
+    },
+    {
+      "trajectory": 1,
+      "round": 2,
+      "arm": "deterministic"
+    },
+    {
+      "trajectory": 1,
+      "round": 3,
+      "arm": "correctness_aware"
+    },
+    {
+      "trajectory": 1,
+      "round": 3,
+      "arm": "deterministic"
+    },
+    {
+      "trajectory": 1,
+      "round": 3,
+      "arm": "runtime_only"
+    },
+    {
+      "trajectory": 1,
+      "round": 4,
+      "arm": "deterministic"
+    },
+    {
+      "trajectory": 1,
+      "round": 4,
+      "arm": "runtime_only"
+    },
+    {
+      "trajectory": 1,
+      "round": 4,
+      "arm": "correctness_aware"
+    },
+    {
+      "trajectory": 2,
+      "round": 1,
+      "arm": "runtime_only"
+    },
+    {
+      "trajectory": 2,
+      "round": 1,
+      "arm": "correctness_aware"
+    },
+    {
+      "trajectory": 2,
+      "round": 1,
+      "arm": "deterministic"
+    },
+    {
+      "trajectory": 2,
+      "round": 2,
+      "arm": "correctness_aware"
+    },
+    {
+      "trajectory": 2,
+      "round": 2,
+      "arm": "deterministic"
+    },
+    {
+      "trajectory": 2,
+      "round": 2,
+      "arm": "runtime_only"
+    },
+    {
+      "trajectory": 2,
+      "round": 3,
+      "arm": "deterministic"
+    },
+    {
+      "trajectory": 2,
+      "round": 3,
+      "arm": "runtime_only"
+    },
+    {
+      "trajectory": 2,
+      "round": 3,
+      "arm": "correctness_aware"
+    },
+    {
+      "trajectory": 2,
+      "round": 4,
+      "arm": "runtime_only"
+    },
+    {
+      "trajectory": 2,
+      "round": 4,
+      "arm": "correctness_aware"
+    },
+    {
+      "trajectory": 2,
+      "round": 4,
+      "arm": "deterministic"
+    }
+  ],
+  "policy_space": [
+    {
+      "family": "fp64"
+    },
+    {
+      "family": "fixed",
+      "step": 8
+    },
+    {
+      "family": "size"
+    },
+    {
+      "family": "cost",
+      "cadence": 5,
+      "horizon": 3,
+      "floor_multiplier": 1,
+      "margin_percent": 0
+    },
+    {
+      "family": "fixed",
+      "step": 17
+    },
+    {
+      "family": "cost",
+      "cadence": 5,
+      "horizon": 3,
+      "floor_multiplier": 1,
+      "margin_percent": 10
+    },
+    {
+      "family": "fixed",
+      "step": 25
+    },
+    {
+      "family": "cost",
+      "cadence": 5,
+      "horizon": 3,
+      "floor_multiplier": 1,
+      "margin_percent": 25
+    },
+    {
+      "family": "cost",
+      "cadence": 5,
+      "horizon": 3,
+      "floor_multiplier": 4,
+      "margin_percent": 0
+    },
+    {
+      "family": "cost",
+      "cadence": 5,
+      "horizon": 3,
+      "floor_multiplier": 4,
+      "margin_percent": 10
+    },
+    {
+      "family": "cost",
+      "cadence": 5,
+      "horizon": 3,
+      "floor_multiplier": 4,
+      "margin_percent": 25
+    },
+    {
+      "family": "cost",
+      "cadence": 5,
+      "horizon": 8,
+      "floor_multiplier": 1,
+      "margin_percent": 0
+    },
+    {
+      "family": "cost",
+      "cadence": 5,
+      "horizon": 8,
+      "floor_multiplier": 1,
+      "margin_percent": 10
+    },
+    {
+      "family": "cost",
+      "cadence": 5,
+      "horizon": 8,
+      "floor_multiplier": 1,
+      "margin_percent": 25
+    },
+    {
+      "family": "cost",
+      "cadence": 5,
+      "horizon": 8,
+      "floor_multiplier": 4,
+      "margin_percent": 0
+    },
+    {
+      "family": "cost",
+      "cadence": 5,
+      "horizon": 8,
+      "floor_multiplier": 4,
+      "margin_percent": 10
+    },
+    {
+      "family": "cost",
+      "cadence": 5,
+      "horizon": 8,
+      "floor_multiplier": 4,
+      "margin_percent": 25
+    },
+    {
+      "family": "cost",
+      "cadence": 10,
+      "horizon": 3,
+      "floor_multiplier": 1,
+      "margin_percent": 0
+    },
+    {
+      "family": "cost",
+      "cadence": 10,
+      "horizon": 3,
+      "floor_multiplier": 1,
+      "margin_percent": 10
+    },
+    {
+      "family": "cost",
+      "cadence": 10,
+      "horizon": 3,
+      "floor_multiplier": 1,
+      "margin_percent": 25
+    },
+    {
+      "family": "cost",
+      "cadence": 10,
+      "horizon": 3,
+      "floor_multiplier": 4,
+      "margin_percent": 0
+    },
+    {
+      "family": "cost",
+      "cadence": 10,
+      "horizon": 3,
+      "floor_multiplier": 4,
+      "margin_percent": 10
+    },
+    {
+      "family": "cost",
+      "cadence": 10,
+      "horizon": 3,
+      "floor_multiplier": 4,
+      "margin_percent": 25
+    },
+    {
+      "family": "cost",
+      "cadence": 10,
+      "horizon": 8,
+      "floor_multiplier": 1,
+      "margin_percent": 0
+    },
+    {
+      "family": "cost",
+      "cadence": 10,
+      "horizon": 8,
+      "floor_multiplier": 1,
+      "margin_percent": 10
+    },
+    {
+      "family": "cost",
+      "cadence": 10,
+      "horizon": 8,
+      "floor_multiplier": 1,
+      "margin_percent": 25
+    },
+    {
+      "family": "cost",
+      "cadence": 10,
+      "horizon": 8,
+      "floor_multiplier": 4,
+      "margin_percent": 0
+    },
+    {
+      "family": "cost",
+      "cadence": 10,
+      "horizon": 8,
+      "floor_multiplier": 4,
+      "margin_percent": 10
+    },
+    {
+      "family": "cost",
+      "cadence": 10,
+      "horizon": 8,
+      "floor_multiplier": 4,
+      "margin_percent": 25
+    }
+  ],
+  "development": [
+    "fashion8192",
+    "grid48x60",
+    "thermal1"
+  ],
+  "development_seeds": [
+    9921,
+    9922
+  ],
+  "trajectory_count": 2,
+  "slots_per_arm": 4,
+  "repetitions": {
+    "warmups": 1,
+    "measured": 3
+  },
+  "holdout_baselines": [
+    "M0",
+    "F17",
+    "F25"
+  ],
+  "holdout_definitions": [
+    "KMNIST 4096 leading",
+    "thermomech_TK leading",
+    "rotated-3072 smallest"
+  ],
+  "costs": {
+    "candidate_calls": 288,
+    "development_reference_calls": 24,
+    "holdout_nominee_calls": 72,
+    "holdout_reference_calls": 36,
+    "total_maximum_calls": 420
+  },
+  "holdout_commitment": null,
+  "live_enabled": false
+}

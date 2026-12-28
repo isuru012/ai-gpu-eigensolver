@@ -1,0 +1,134 @@
+{
+  "readiness": "4277fd9280632adabe9aa88c9e7cdb72b38a84565a8e072c8847891440fa5e9e",
+  "design": "dfeb85d9545824d54958f0965290b97584ac8d936ab8971c156c41a1bf7b8cc1",
+  "holdout": "af85d2d0bae5a391649c8b0cfd8d53e0bde861794a724bc806839a4c3ed24fc5",
+  "runtime": "80722802e9e80407589fa99b57c59fbed36d148874fcbe7a4aa7cf0d317f812e",
+  "validators": {
+    "ai_lobpcg\\broker.py": "ddc723e99893f2bec2fd17fabf3e08272772aca132341b03e6a0d0ceff8bd38b",
+    "gpu_application\\analyze_dense.py": "830c5e8ba91e198c00b53ddf912e7b8010c2e41049765d0f0b58d14d46bb07d3",
+    "gpu_application\\audit_checkpoint.py": "98e7128c4c246c8e1136ccb5fa0f955e60d9b0358cd2fc7f72570c351d015421",
+    "gpu_application\\continuation.py": "4446334aa53810f18c2a09e00ca71a9a7dcfe32d489d341628df77b68b28a9e0",
+    "gpu_application\\dataset.py": "abfaaf886ea9d6c547cb03e6c63b7a3b3a1cc3b699d1aceed8976336734e4b57",
+    "gpu_application\\fixtures.py": "67b688a2f5ab4d3c8bfb48d030b01a881d327999bcd6e8f761682a9ba3a2df16",
+    "gpu_application\\profile_dense.py": "84e69a8abe87aa3f6a18d5f33d6f94c889892d6eacd032d2b70b1b23416e3985",
+    "gpu_application\\profile_grid.py": "b27e49fccabad02aa19daa63c7d13e129347b3609d48ede8aaa25e2823cb7f2b",
+    "gpu_application\\run.py": "1c370b4e3ebbdcb518a40c27d17a5c8786b89f3a91825662209db967c81869e8",
+    "gpu_autotune\\dataset.py": "79b01223f9c43a7631262e8e6077c1a41024c6449224fe747608e876756498cb",
+    "gpu_autotune\\plan.py": "ff14ec8046f47ec80694b7a497e7ea1a96379e7acee3b946992407eb370846c6",
+    "gpu_autotune\\run.py": "20876287f53e1040cca416149b60a508a4932b525d5fb50ef0fcc357bb60e88d",
+    "gpu_baseline\\benchmark.json": "b62ed82bce9b63479e9dbe4165ef7d2247ba265207b94b0338419663e329860f",
+    "gpu_convergence\\analysis.py": "8b38ef4ff4abd7dd0abdecaa4e1c3d1754ed94e863599aac346d09fdf22db2ca",
+    "gpu_convergence\\run.py": "d1b0eec21314a4170f02837d01c0ed976d92a81f2d0e2899d6cf9871ee178283",
+    "gpu_performance\\cases.py": "4b8277f394df7164df2fa1d6726b1b9243adf2b8e2378113ef123a85fb9ce476",
+    "gpu_performance\\run.py": "2f77a0dc4b68e046c64f8d615be9f02627c284b9c0677af631e9742c4d543f68",
+    "validation\\backward_error.py": "7c638f3883da4441d67f7a90de94c7f0bfa7d5c01583b68c890e1efb23312b8f",
+    "validation\\eigenpair_checks.py": "f13774932e2485b874aab7e82a6e65d0690e7329dbf6887d460e5a52a69b932e"
+  },
+  "limits": {
+    "maximum_absolute_residual": 1e-07,
+    "maximum_absolute_eigenvalue_error": 1e-05,
+    "orthogonality_error_frobenius": 1e-08
+  },
+  "costs": {
+    "fashion8192": {
+      "costs": {
+        "fp64_step": 0.039363300005788915,
+        "mixed_step": 0.00406025999924168,
+        "cast": 0.0019637333462014794,
+        "repair": 0.002139166676594565,
+        "monitor": 0.019884974994056392,
+        "margin": 0.0
+      },
+      "baseline_steps": 18,
+      "finish17": 4,
+      "finish25": 4,
+      "rho64": 0.307935868252078
+    },
+    "grid48x60": {
+      "costs": {
+        "fp64_step": 0.013549036842235188,
+        "mixed_step": 0.013769499999471009,
+        "cast": 5.960000756507119e-05,
+        "repair": 0.0016751666747344036,
+        "monitor": 0.00026752499979920685,
+        "margin": 0.0
+      },
+      "baseline_steps": 133,
+      "finish17": 107,
+      "finish25": 93,
+      "rho64": 0.8804806377971915
+    },
+    "thermal1": {
+      "costs": {
+        "fp64_step": 0.004099852517716211,
+        "mixed_step": 0.004369872000534087,
+        "cast": 8.960000316922863e-05,
+        "repair": 0.005788899996938805,
+        "monitor": 0.0007005750012467615,
+        "margin": 0.0
+      },
+      "baseline_steps": 139,
+      "finish17": 125,
+      "finish25": 118,
+      "rho64": 0.8778586974022087
+    }
+  },
+  "queue": {
+    "1": [
+      {
+        "family": "fixed",
+        "step": 17
+      },
+      {
+        "family": "size"
+      },
+      {
+        "cadence": 10,
+        "family": "cost",
+        "floor_multiplier": 1,
+        "horizon": 3,
+        "margin_percent": 0
+      },
+      {
+        "family": "fp64"
+      }
+    ],
+    "2": [
+      {
+        "family": "size"
+      },
+      {
+        "family": "fixed",
+        "step": 25
+      },
+      {
+        "cadence": 10,
+        "family": "cost",
+        "floor_multiplier": 1,
+        "horizon": 8,
+        "margin_percent": 0
+      },
+      {
+        "family": "fp64"
+      }
+    ]
+  },
+  "slots": 24,
+  "maximum_calls": 420,
+  "agent_model": "gpt-6.2-sol",
+  "agent_effort": "medium",
+  "timeout": 900,
+  "agent_tools": {
+    "codex-0.172.0/bin/codex.exe": "3f42b12274b353ecb3ec555e6c8d0a43f6c6cb29c3a546179bc12dee4855deb6",
+    "python3106/python.exe": "32ce1d2650ea8b9d394f5b8f94677d27888dccdc3713365bf903a8c465c9d776"
+  },
+  "sources": {
+    "stage_j_execution\\controller.py": "4db524cdd9ba8545ce1ed04175b70babb32d9b8c9f0fc551439e5e6e5916e00d",
+    "stage_j_execution\\dispatch.py": "85bfb4f054d29e0b56048e633d07d417924d1426b78faee2dcfb9a96f706e5e3",
+    "stage_j_execution\\live.py": "632ae323a87d9e6762055a9b2ffcd5b9003e4f6620365271530ce94dff57cd0c",
+    "stage_j_execution\\proposal.py": "231c596398ff114c12c59955200cec6ca4e5595ee2508c57e0fe56a36eb7a516",
+    "stage_j_execution\\ProposalClient.ps1": "1052fba06e3535438b13ecc1f650ef50afd1713835fc0d1df56e57b351c002db",
+    "stage_j_execution\\Start.ps1": "ba4db451aeb33fe852b42b3b878c13b66df830eafefc795674cd8058749b2b75",
+    "STAGE_J_LIVE_PROTOCOL_ADDENDUM.md": "2c0ca918bb43e3f6e5ed9daf43c07e24fb4b390281a101666decfd7141aa2574"
+  }
+}

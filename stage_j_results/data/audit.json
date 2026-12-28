@@ -1,0 +1,21 @@
+{
+  "terminal_sha256": "55e1753bcaae1d85aafe1d6a9d2e23f938ca0f47f7bf2b3255868691861fe15c",
+  "continuation_sha256": "5702ca817bda94980f1dc7816e9604769bb11a6efb1e7581af4c7ad178407182",
+  "holdout_commitment": "af85d2d0bae5a391649c8b0cfd8d53e0bde861794a724bc806839a4c3ed24fc5",
+  "counts": {
+    "reference": 24,
+    "development": 224,
+    "valid": 224,
+    "unscored": 4
+  },
+  "slot_dispositions": {
+    "evaluated": 19,
+    "invalid_submission": 2,
+    "duplicate": 3
+  },
+  "final_calls": 84,
+  "final_valid": 84,
+  "final_batches": 21,
+  "final_pairs": 672,
+  "frozen_nominations": 6
+}
