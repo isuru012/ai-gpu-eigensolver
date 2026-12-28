@@ -1,0 +1,1646 @@
+{
+  "runtime": "80722802e9e80407589fa99b57c59fbed36d148874fcbe7a4aa7cf0d317f812e",
+  "validators": {
+    "ai_lobpcg\\broker.py": "ddc723e99893f2bec2fd17fabf3e08272772aca132341b03e6a0d0ceff8bd38b",
+    "gpu_application\\analyze_dense.py": "830c5e8ba91e198c00b53ddf912e7b8010c2e41049765d0f0b58d14d46bb07d3",
+    "gpu_application\\audit_checkpoint.py": "98e7128c4c246c8e1136ccb5fa0f955e60d9b0358cd2fc7f72570c351d015421",
+    "gpu_application\\continuation.py": "4446334aa53810f18c2a09e00ca71a9a7dcfe32d489d341628df77b68b28a9e0",
+    "gpu_application\\dataset.py": "abfaaf886ea9d6c547cb03e6c63b7a3b3a1cc3b699d1aceed8976336734e4b57",
+    "gpu_application\\fixtures.py": "67b688a2f5ab4d3c8bfb48d030b01a881d327999bcd6e8f761682a9ba3a2df16",
+    "gpu_application\\profile_dense.py": "84e69a8abe87aa3f6a18d5f33d6f94c889892d6eacd032d2b70b1b23416e3985",
+    "gpu_application\\profile_grid.py": "b27e49fccabad02aa19daa63c7d13e129347b3609d48ede8aaa25e2823cb7f2b",
+    "gpu_application\\run.py": "1c370b4e3ebbdcb518a40c27d17a5c8786b89f3a91825662209db967c81869e8",
+    "gpu_autotune\\dataset.py": "79b01223f9c43a7631262e8e6077c1a41024c6449224fe747608e876756498cb",
+    "gpu_autotune\\plan.py": "ff14ec8046f47ec80694b7a497e7ea1a96379e7acee3b946992407eb370846c6",
+    "gpu_autotune\\run.py": "20876287f53e1040cca416149b60a508a4932b525d5fb50ef0fcc357bb60e88d",
+    "gpu_baseline\\benchmark.json": "b62ed82bce9b63479e9dbe4165ef7d2247ba265207b94b0338419663e329860f",
+    "gpu_convergence\\analysis.py": "8b38ef4ff4abd7dd0abdecaa4e1c3d1754ed94e863599aac346d09fdf22db2ca",
+    "gpu_convergence\\run.py": "d1b0eec21314a4170f02837d01c0ed976d92a81f2d0e2899d6cf9871ee178283",
+    "gpu_performance\\cases.py": "4b8277f394df7164df2fa1d6726b1b9243adf2b8e2378113ef123a85fb9ce476",
+    "gpu_performance\\run.py": "2f77a0dc4b68e046c64f8d615be9f02627c284b9c0677af631e9742c4d543f68",
+    "validation\\backward_error.py": "7c638f3883da4441d67f7a90de94c7f0bfa7d5c01583b68c890e1efb23312b8f",
+    "validation\\eigenpair_checks.py": "f13774932e2485b874aab7e82a6e65d0690e7329dbf6887d460e5a52a69b932e"
+  },
+  "hashes": {
+    "phase3_profile\\trace.py": "80d15b29c814c607d51bbea80284c9424a90fc326bef0e1fb7b187fd86cc4d79",
+    "phase3_screen\\adapter.py": "a99c879108aea86479c83a01713bfddac73a3c401d8c35e5da94498920bb8eec",
+    "phase3_screen\\broker.py": "568fe68a1141d43b9455a4e4b7d78f917aefeedde7bce114df63606dd286095d",
+    "phase3_screen\\selection.py": "11df8be5829a1cbbe98af0579b7db7c5d0040c661e9768513af95784a05e528f",
+    "phase3_screen\\test_screen.py": "93c6cdc0cca2103cf289ee2aebaa4ea03425b1e4449a77bc43786124fea4dc9c",
+    "phase3_screen\\Start.ps1": "4bf113ff22a1266842727762a24cbe9aaa0203544cf8f420309c6d4ecb20bde3",
+    "phase3_review\\design.json": "1633b8b03e7c82215cdc05c391f3dcf395d99128c8875dead2ea99fa1424502f",
+    "phase3_review\\prepare.py": "9f009c847870344e7de1d906ab04d567ea04ac1379cd36bfd6c486170ac21532",
+    "phase3_review\\policies.py": "77e10b5f8aaf777b56eb68fc563aff7962057f5e75b3eac6e957e763cc9af57e",
+    "phase3_review\\profile_payload.py": "77d545b4823363e2ee34e1f3c70e6d3748fb1200ac36ef56fa5b37ef998ad8e0",
+    "phase3_mixed_precision\\study.py": "e07e930e17464c6cb11291bf687727058e3e14f6ae8fb693eb3e866fe175d9cb",
+    "phase3_mixed_precision\\config.json": "6e88393afe7bc59e1683da83655fab4ea07892108203f729f5021e30dc7c4fc3",
+    "phase3_mixed_precision\\engine.py": "1e3715b3e429707f4c2d34a9997e23a5dc2ff4b478dd1025f3bc3108001e9ee9",
+    "phase2\\run.py": "95a897c5f994643e467c353e953644ab88e09a45a53b71aefd5dc70e7dfbcd03",
+    "ai_lobpcg\\vendor\\solver.py": "a26a20a42eab31cf2fedbbe70a94bb90249941d50965c24348775df0a754bff2",
+    "ai_lobpcg\\vendor\\source.json": "33e6bac7a08a6eb46f52b6ff83c8f432a430335e35a20af0a89a799bfb5599c4",
+    "ai_lobpcg\\Start-ResearchSession.ps1": "eda77b01d5406bcead1835dbe4f0eba623bfe7394127a005cfb2c47439af0118",
+    "ai_lobpcg\\restricted.py": "152a02ead68f5c1158cd779e9f5495eef6e5aa62dfd93357427d6bbd994216dc",
+    "ai_lobpcg\\Start-RestrictedWorker.ps1": "b560ba692690f39042ebf72007ec3df66ac38fe998f46cd304121b302a16b435",
+    "ai_lobpcg\\worker.py": "93d7c7c9c4420f98872bdbea99afcd1fdaa28fcf4f849059afbdcba6ca64121c",
+    "ai_lobpcg\\runtime_integrity.py": "e5f4fedc76600ef5db9bff245e5a31b24d31e83d2fe56dad62d7437165ff706f"
+  },
+  "payloads": {
+    "M0": "7e1f9183626cd26b05c77335e1ae3f11f93bf99ba1c94c9cdf16923d87388fca",
+    "M3a": "eec74a6bc7c42a047b0bd01fdc52464801affb32ddac7837ceb1c2549b4c469c",
+    "M3b": "594a5c52d037d4b5065c6507eeeedc0aa3e12d793e75532b022b19e71f253395",
+    "M3c": "cf7f83ea6093df1faff053c3d12a9ffdda5c4b43722c192655344aef26b1e987",
+    "M3d": "03f035ad707f458a8ffbdd8ac662a58244fa034c6694741fc08637b8643628f3",
+    "M3e": "687743a7faed1d23f6bed1cd909afab25f585bd92f111b55e30c781742d2ac3f",
+    "M3f": "068ceab3850dbba47968054950c7567f62a7ce1e163fb7aee7d3869aa7dfcec8",
+    "Pair2": "303a14df4c7882cdb43c3b1e894cd366b21360bc65a75dd0c9438ee60efac5fd",
+    "F8": "84780e09009d82b659e26ed11e4d179d870577cf43c5358b54f7239c764c7d39",
+    "F17": "85c38ce07234127a414f5081e9bece19a2ae134f13ec2a308b68b204c7174de7",
+    "F25": "1a76602d65f94af492278f6548dad353a4be5abd56f0392941a5d794e76fb627",
+    "Cold17": "086027aa8e4df12ce7784fd77cc89152f94fab328e707a134ff9d154cb78693d",
+    "Cold2": "d1ad4f6c2ef961f81453173dcb1abfee25fdc9f0451b4a86733ff08fb3ed515f"
+  },
+  "jobs": [
+    {
+      "n": 512,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "M3d"
+    },
+    {
+      "n": 512,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "M3b"
+    },
+    {
+      "n": 512,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "F17"
+    },
+    {
+      "n": 512,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "M3f"
+    },
+    {
+      "n": 512,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "M3e"
+    },
+    {
+      "n": 512,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "M3a"
+    },
+    {
+      "n": 512,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "Cold17"
+    },
+    {
+      "n": 512,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "M3c"
+    },
+    {
+      "n": 512,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "F25"
+    },
+    {
+      "n": 512,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "M0"
+    },
+    {
+      "n": 512,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "F8"
+    },
+    {
+      "n": 512,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "Cold2"
+    },
+    {
+      "n": 512,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "Pair2"
+    },
+    {
+      "n": 512,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "Pair2"
+    },
+    {
+      "n": 512,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "Cold2"
+    },
+    {
+      "n": 512,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "F8"
+    },
+    {
+      "n": 512,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "M0"
+    },
+    {
+      "n": 512,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "F25"
+    },
+    {
+      "n": 512,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "M3c"
+    },
+    {
+      "n": 512,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "Cold17"
+    },
+    {
+      "n": 512,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "M3a"
+    },
+    {
+      "n": 512,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "M3e"
+    },
+    {
+      "n": 512,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "M3f"
+    },
+    {
+      "n": 512,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "F17"
+    },
+    {
+      "n": 512,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "M3b"
+    },
+    {
+      "n": 512,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "M3d"
+    },
+    {
+      "n": 2048,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "M3c"
+    },
+    {
+      "n": 2048,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "F8"
+    },
+    {
+      "n": 2048,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "M3d"
+    },
+    {
+      "n": 2048,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "M3b"
+    },
+    {
+      "n": 2048,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "F25"
+    },
+    {
+      "n": 2048,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "F17"
+    },
+    {
+      "n": 2048,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "Cold2"
+    },
+    {
+      "n": 2048,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "M3f"
+    },
+    {
+      "n": 2048,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "M0"
+    },
+    {
+      "n": 2048,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "M3e"
+    },
+    {
+      "n": 2048,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "Cold17"
+    },
+    {
+      "n": 2048,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "Pair2"
+    },
+    {
+      "n": 2048,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "M3a"
+    },
+    {
+      "n": 2048,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "M3a"
+    },
+    {
+      "n": 2048,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "Pair2"
+    },
+    {
+      "n": 2048,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "Cold17"
+    },
+    {
+      "n": 2048,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "M3e"
+    },
+    {
+      "n": 2048,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "M0"
+    },
+    {
+      "n": 2048,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "M3f"
+    },
+    {
+      "n": 2048,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "Cold2"
+    },
+    {
+      "n": 2048,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "F17"
+    },
+    {
+      "n": 2048,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "F25"
+    },
+    {
+      "n": 2048,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "M3b"
+    },
+    {
+      "n": 2048,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "M3d"
+    },
+    {
+      "n": 2048,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "F8"
+    },
+    {
+      "n": 2048,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "M3c"
+    },
+    {
+      "n": 4096,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "M3b"
+    },
+    {
+      "n": 4096,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "M3e"
+    },
+    {
+      "n": 4096,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "F25"
+    },
+    {
+      "n": 4096,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "Pair2"
+    },
+    {
+      "n": 4096,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "M3a"
+    },
+    {
+      "n": 4096,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "F8"
+    },
+    {
+      "n": 4096,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "M3d"
+    },
+    {
+      "n": 4096,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "M0"
+    },
+    {
+      "n": 4096,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "F17"
+    },
+    {
+      "n": 4096,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "M3c"
+    },
+    {
+      "n": 4096,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "Cold2"
+    },
+    {
+      "n": 4096,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "M3f"
+    },
+    {
+      "n": 4096,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "Cold17"
+    },
+    {
+      "n": 4096,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "Cold17"
+    },
+    {
+      "n": 4096,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "M3f"
+    },
+    {
+      "n": 4096,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "Cold2"
+    },
+    {
+      "n": 4096,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "M3c"
+    },
+    {
+      "n": 4096,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "F17"
+    },
+    {
+      "n": 4096,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "M0"
+    },
+    {
+      "n": 4096,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "M3d"
+    },
+    {
+      "n": 4096,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "F8"
+    },
+    {
+      "n": 4096,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "M3a"
+    },
+    {
+      "n": 4096,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "Pair2"
+    },
+    {
+      "n": 4096,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "F25"
+    },
+    {
+      "n": 4096,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "M3e"
+    },
+    {
+      "n": 4096,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.1,
+        0.1
+      ],
+      "mode": "M3b"
+    },
+    {
+      "n": 4096,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.1,
+        0.0001
+      ],
+      "mode": "M3e"
+    },
+    {
+      "n": 4096,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.1,
+        0.0001
+      ],
+      "mode": "Pair2"
+    },
+    {
+      "n": 4096,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.1,
+        0.0001
+      ],
+      "mode": "Cold17"
+    },
+    {
+      "n": 4096,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.1,
+        0.0001
+      ],
+      "mode": "M3f"
+    },
+    {
+      "n": 4096,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.1,
+        0.0001
+      ],
+      "mode": "M0"
+    },
+    {
+      "n": 4096,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.1,
+        0.0001
+      ],
+      "mode": "M3b"
+    },
+    {
+      "n": 4096,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.1,
+        0.0001
+      ],
+      "mode": "M3a"
+    },
+    {
+      "n": 4096,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.1,
+        0.0001
+      ],
+      "mode": "F17"
+    },
+    {
+      "n": 4096,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.1,
+        0.0001
+      ],
+      "mode": "M3d"
+    },
+    {
+      "n": 4096,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.1,
+        0.0001
+      ],
+      "mode": "M3c"
+    },
+    {
+      "n": 4096,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.1,
+        0.0001
+      ],
+      "mode": "Cold2"
+    },
+    {
+      "n": 4096,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.1,
+        0.0001
+      ],
+      "mode": "F8"
+    },
+    {
+      "n": 4096,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.1,
+        0.0001
+      ],
+      "mode": "F25"
+    },
+    {
+      "n": 4096,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.1,
+        0.0001
+      ],
+      "mode": "F25"
+    },
+    {
+      "n": 4096,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.1,
+        0.0001
+      ],
+      "mode": "F8"
+    },
+    {
+      "n": 4096,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.1,
+        0.0001
+      ],
+      "mode": "Cold2"
+    },
+    {
+      "n": 4096,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.1,
+        0.0001
+      ],
+      "mode": "M3c"
+    },
+    {
+      "n": 4096,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.1,
+        0.0001
+      ],
+      "mode": "M3d"
+    },
+    {
+      "n": 4096,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.1,
+        0.0001
+      ],
+      "mode": "F17"
+    },
+    {
+      "n": 4096,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.1,
+        0.0001
+      ],
+      "mode": "M3a"
+    },
+    {
+      "n": 4096,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.1,
+        0.0001
+      ],
+      "mode": "M3b"
+    },
+    {
+      "n": 4096,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.1,
+        0.0001
+      ],
+      "mode": "M0"
+    },
+    {
+      "n": 4096,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.1,
+        0.0001
+      ],
+      "mode": "M3f"
+    },
+    {
+      "n": 4096,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.1,
+        0.0001
+      ],
+      "mode": "Cold17"
+    },
+    {
+      "n": 4096,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.1,
+        0.0001
+      ],
+      "mode": "Pair2"
+    },
+    {
+      "n": 4096,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.1,
+        0.0001
+      ],
+      "mode": "M3e"
+    },
+    {
+      "n": 4096,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.0001,
+        0.1
+      ],
+      "mode": "F17"
+    },
+    {
+      "n": 4096,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.0001,
+        0.1
+      ],
+      "mode": "M3c"
+    },
+    {
+      "n": 4096,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.0001,
+        0.1
+      ],
+      "mode": "F25"
+    },
+    {
+      "n": 4096,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.0001,
+        0.1
+      ],
+      "mode": "M3d"
+    },
+    {
+      "n": 4096,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.0001,
+        0.1
+      ],
+      "mode": "M3e"
+    },
+    {
+      "n": 4096,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.0001,
+        0.1
+      ],
+      "mode": "Cold17"
+    },
+    {
+      "n": 4096,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.0001,
+        0.1
+      ],
+      "mode": "Cold2"
+    },
+    {
+      "n": 4096,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.0001,
+        0.1
+      ],
+      "mode": "M3b"
+    },
+    {
+      "n": 4096,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.0001,
+        0.1
+      ],
+      "mode": "Pair2"
+    },
+    {
+      "n": 4096,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.0001,
+        0.1
+      ],
+      "mode": "M3f"
+    },
+    {
+      "n": 4096,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.0001,
+        0.1
+      ],
+      "mode": "M0"
+    },
+    {
+      "n": 4096,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.0001,
+        0.1
+      ],
+      "mode": "M3a"
+    },
+    {
+      "n": 4096,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.0001,
+        0.1
+      ],
+      "mode": "F8"
+    },
+    {
+      "n": 4096,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.0001,
+        0.1
+      ],
+      "mode": "F8"
+    },
+    {
+      "n": 4096,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.0001,
+        0.1
+      ],
+      "mode": "M3a"
+    },
+    {
+      "n": 4096,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.0001,
+        0.1
+      ],
+      "mode": "M0"
+    },
+    {
+      "n": 4096,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.0001,
+        0.1
+      ],
+      "mode": "M3f"
+    },
+    {
+      "n": 4096,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.0001,
+        0.1
+      ],
+      "mode": "Pair2"
+    },
+    {
+      "n": 4096,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.0001,
+        0.1
+      ],
+      "mode": "M3b"
+    },
+    {
+      "n": 4096,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.0001,
+        0.1
+      ],
+      "mode": "Cold2"
+    },
+    {
+      "n": 4096,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.0001,
+        0.1
+      ],
+      "mode": "Cold17"
+    },
+    {
+      "n": 4096,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.0001,
+        0.1
+      ],
+      "mode": "M3e"
+    },
+    {
+      "n": 4096,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.0001,
+        0.1
+      ],
+      "mode": "M3d"
+    },
+    {
+      "n": 4096,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.0001,
+        0.1
+      ],
+      "mode": "F25"
+    },
+    {
+      "n": 4096,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.0001,
+        0.1
+      ],
+      "mode": "M3c"
+    },
+    {
+      "n": 4096,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.0001,
+        0.1
+      ],
+      "mode": "F17"
+    },
+    {
+      "n": 4096,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.0001,
+        0.0001
+      ],
+      "mode": "M3b"
+    },
+    {
+      "n": 4096,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.0001,
+        0.0001
+      ],
+      "mode": "F17"
+    },
+    {
+      "n": 4096,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.0001,
+        0.0001
+      ],
+      "mode": "F25"
+    },
+    {
+      "n": 4096,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.0001,
+        0.0001
+      ],
+      "mode": "M3f"
+    },
+    {
+      "n": 4096,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.0001,
+        0.0001
+      ],
+      "mode": "M3d"
+    },
+    {
+      "n": 4096,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.0001,
+        0.0001
+      ],
+      "mode": "Cold17"
+    },
+    {
+      "n": 4096,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.0001,
+        0.0001
+      ],
+      "mode": "Pair2"
+    },
+    {
+      "n": 4096,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.0001,
+        0.0001
+      ],
+      "mode": "M0"
+    },
+    {
+      "n": 4096,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.0001,
+        0.0001
+      ],
+      "mode": "M3e"
+    },
+    {
+      "n": 4096,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.0001,
+        0.0001
+      ],
+      "mode": "M3a"
+    },
+    {
+      "n": 4096,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.0001,
+        0.0001
+      ],
+      "mode": "M3c"
+    },
+    {
+      "n": 4096,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.0001,
+        0.0001
+      ],
+      "mode": "Cold2"
+    },
+    {
+      "n": 4096,
+      "seed": 181,
+      "orientation": 327,
+      "gaps": [
+        0.0001,
+        0.0001
+      ],
+      "mode": "F8"
+    },
+    {
+      "n": 4096,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.0001,
+        0.0001
+      ],
+      "mode": "F8"
+    },
+    {
+      "n": 4096,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.0001,
+        0.0001
+      ],
+      "mode": "Cold2"
+    },
+    {
+      "n": 4096,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.0001,
+        0.0001
+      ],
+      "mode": "M3c"
+    },
+    {
+      "n": 4096,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.0001,
+        0.0001
+      ],
+      "mode": "M3a"
+    },
+    {
+      "n": 4096,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.0001,
+        0.0001
+      ],
+      "mode": "M3e"
+    },
+    {
+      "n": 4096,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.0001,
+        0.0001
+      ],
+      "mode": "M0"
+    },
+    {
+      "n": 4096,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.0001,
+        0.0001
+      ],
+      "mode": "Pair2"
+    },
+    {
+      "n": 4096,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.0001,
+        0.0001
+      ],
+      "mode": "Cold17"
+    },
+    {
+      "n": 4096,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.0001,
+        0.0001
+      ],
+      "mode": "M3d"
+    },
+    {
+      "n": 4096,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.0001,
+        0.0001
+      ],
+      "mode": "M3f"
+    },
+    {
+      "n": 4096,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.0001,
+        0.0001
+      ],
+      "mode": "F25"
+    },
+    {
+      "n": 4096,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.0001,
+        0.0001
+      ],
+      "mode": "F17"
+    },
+    {
+      "n": 4096,
+      "seed": 182,
+      "orientation": 328,
+      "gaps": [
+        0.0001,
+        0.0001
+      ],
+      "mode": "M3b"
+    }
+  ],
+  "calls": [
+    "warmup",
+    "measured",
+    "measured",
+    "measured"
+  ],
+  "cap": 900,
+  "tol": 5e-09,
+  "selection": "All 36 measured valid. Geomean cell median ratios to M0 within size, then equal size weights. ID ties. Cold controls excluded.",
+  "excluded": "Stage C, profiling, 8192 and AI",
+  "parent_profile": "5033ed1212027e4a08a87ca6fa73c2893fcd3c980e8c18214567fd24265b935a",
+  "k": 8,
+  "width": 13,
+  "seconds": 300,
+  "gates": [
+    1e-07,
+    1e-05,
+    1e-08
+  ],
+  "conditional_excluded": [
+    8192
+  ]
+}

@@ -1,0 +1,40 @@
+# Stage I — Hardware and precision calibration
+
+## Budget and prerequisites
+
+Reuse the sealed Stage H inputs for Fashion 2048, Fashion 8192, the 48×60 Dirichlet grid and thermal1. These inputs span two dense dimensions and two sparse structures. The 512 case adds limited discrimination for these probes and its measured Stage H result stays in the comparison. Stage I uses M0 and F25, an instrumented warmup and three ordinary measured calls each, with alternating method order. **32 solver calls in eight protected batches.** F25 provides the longer mixed trajectory. The archived F17 and M3d results provide the same-fixture fixed-switch and monitoring comparisons without new batches. No method is selected using a fresh evaluation fixture here.
+
+Budget before registration. Stage H's median protected batch took about 53 seconds from reservation to seal, with a median restricted process interval of 4.81 seconds. Eight batches extrapolate to about seven minutes at that median. Allow **12–25 minutes** with probes, hash checks and workspace preparation. The 300-second cap per worker batch allocates at most 40 minutes of restricted process time across the eight batches. The limit excludes preparation and integrity checks. CUDA execution and timing are pending.
+
+At 8192, FP64 plus FP32 matrix values occupy 768 MiB, before workspaces. Stage H recorded 785.5 MiB maximum allocated. The largest dense probe block is 8192×39, about 2.44 MiB at FP64. COO indices and rows stay sparse on the thermal case. Index sharing can depend on conversion implementation, so record incremental allocator bytes for instantiating the second operator as well as peak allocated and reserved bytes. Require 2 GiB free device memory per call, 8 GiB available host memory, 5 GiB disk. Full-system GPU memory and allocator counters are distinct measurements.
+
+The protected runtime, one LobWorker password, pinned transport, staged solver and independent CPU validator are reused. FP64 authoritative values and state, width 13, eight requested eigenpairs, saved per-fixture native tolerances, FP32 products only for mixed iterations and 900 cumulative iteration cap. Keep validation thresholds 1e−7 residual, 1e−5 absolute eigenvalue error and 1e−8 Frobenius orthogonality. Rank and native convergence gates also apply. Store all raw warnings and failures. Archival errors preserve partial evidence. Pause between batches and Resume from sealed reservations only.
+
+## Measurements and comparisons
+
+- **Dense and sparse products.** Use the protected PyTorch operator path on each actual matrix warmed on device. Time FP32 and FP64 with preallocated input blocks at widths 8, 13 and 39. A separate FP32 measurement includes block input and output casts. Width 39 is a representative full trial width. The calibration does not claim every actual product has that width.
+- **Monitoring and synchronization.** Time a working-residual norm, an FP64 residual discrepancy check with a device result, the same check with a scalar host read, and a synchronized idle-loop control. Record CUDA-event stream and synchronized wall seconds. The difference between two such measurements estimates incremental overhead under this harness, with launch effects and idle gaps. It is not a pure kernel decomposition. QR and rank check measure a repair proxy on the initial block. The real repair cost comes from the synchronized stage receipt.
+- **Memory and warm restart.** Time FP64-to-FP32 matrix materialization separately. Record allocated bytes before and after retaining the low-precision copy. Record peak allocated and reserved bytes. Use M0 phase and F25 mixed, repair and FP64 finishing fields from the three uninstrumented measured calls. A fresh FP64 replay starts from an approximate block. The experiment does not repeat a cold-start counterfactual beyond the existing M0 and prior Stage S cold controls.
+- **Progress.** Sample per-column native working norm, fresh FP64 residual norm and Ritz values at steps 5, 10, 17 and 25 where reached in the first call. The coordinate is cumulative. On an earlier switch use phase receipt boundaries to locate snapshots. Extra products, copies and timing probes occur only in that excluded diagnostic warmup, whose outputs still pass the independent validator. Warmup peaks include probes. The worker resets allocator peak counters before each measured call and may keep allocator cache. No warmup clocks enter medians.
+
+Each microbench has three samples after short operation warmups. Comparison is descriptive on four calibration operators. Preserve per-call times and variation. Export operations, phases, diagnostic histories and comparison tables after verified results. Compare observed FP64-step savings, precision costs and memory with existing size routing, M0, F17, F25 and M3d. The same-fixture cost replay explicitly uses Stage H work counts as labels and Stage I phases for fit. It measures accounting error and ranking on known fixtures. Stop before deploying a rule if held-out work predictions are absent, residual trends are unstable or model uncertainty covers savings. Prospective utility requires fresh held-out cases.
+
+## Transparent decision rule
+
+For direct FP64 estimate cost C64 = predicted steps × measured FP64 step cost. For switch at s estimate cast(A) + s × mixed step cost + repair(X) + predicted finishing steps × FP64 step cost + monitoring. Use profiles matched on device, dtype, layout, dimensions, nnz, block widths and load conditions. Check available memory against duplicate operator plus conservative workspace. Absent a defensible work or cost calibration, default to M0. Stage I fits phase medians alongside width-specific product measurements. A large discrepancy identifies missing overhead or a poor transfer model. The initial mixed routing decision must be made using independent calibration and public workload descriptors or a charged short pilot. It cannot use hidden references or its future iteration count.
+
+For a continuation of h mixed iterations estimate the finishing steps saved from trustworthy aligned residual histories. With a contraction estimate ρ and per-column target τ, use the maximum over columns of ceil(max(0, log(r/τ))/log(1/ρ)). Forecast reduced precisions using a short-window contraction and a roundoff/discrepancy floor. Clusters, locking and Ritz swaps can invalidate column matching. In that case stop extrapolating and switch conservatively. Continue only if the estimated saved FP64 seconds exceed h mixed steps, another monitor and uncertainty margin. The model assumes the prospective repair cost cancels locally. Charge any measured difference. Native proxies, accuracy fields and independent success gates remain distinct.
+
+The empirical cost-aware selector can be tested only after Stage I records and a separate policy evaluation registration. F17 and the size rule are baselines. Phase residual sampling and work-count replay alone do not establish out-of-family predictive benefit. [Stage H evidence](STAGE_H_RESULTS_AND_DISCUSSION.md) · [Model implementation](phase3_calibrate/model.py) · [CUDA synchronize reference](https://docs.pytorch.org/docs/stable/generated/torch.cuda.synchronize.html)
+
+## Manual operation after Plan passes
+
+Use registered elevated PowerShell. Start takes one LobWorker password. Pause from a second elevated shell. Resume revalidates sealed batches and skips them. Verify is CPU-only. Diagnostic tables are generated with the analysis command after archive completion.
+
+~~~powershell
+powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File C:\Research\ai-gpu-eigensolver\phase3_calibrate\Start.ps1 -Stage Start
+powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File C:\Research\ai-gpu-eigensolver\phase3_calibrate\Start.ps1 -Stage Pause
+powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File C:\Research\ai-gpu-eigensolver\phase3_calibrate\Start.ps1 -Stage Resume
+powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File C:\Research\ai-gpu-eigensolver\phase3_calibrate\Start.ps1 -Stage Verify
+.\.venv\Scripts\python.exe -B -m phase3_calibrate.analyze
+~~~

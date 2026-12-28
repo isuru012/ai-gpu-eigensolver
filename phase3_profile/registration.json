@@ -1,0 +1,126 @@
+{
+  "runtime": "80722802e9e80407589fa99b57c59fbed36d148874fcbe7a4aa7cf0d317f812e",
+  "validators": {
+    "ai_lobpcg\\broker.py": "ddc723e99893f2bec2fd17fabf3e08272772aca132341b03e6a0d0ceff8bd38b",
+    "gpu_application\\analyze_dense.py": "830c5e8ba91e198c00b53ddf912e7b8010c2e41049765d0f0b58d14d46bb07d3",
+    "gpu_application\\audit_checkpoint.py": "98e7128c4c246c8e1136ccb5fa0f955e60d9b0358cd2fc7f72570c351d015421",
+    "gpu_application\\continuation.py": "4446334aa53810f18c2a09e00ca71a9a7dcfe32d489d341628df77b68b28a9e0",
+    "gpu_application\\dataset.py": "abfaaf886ea9d6c547cb03e6c63b7a3b3a1cc3b699d1aceed8976336734e4b57",
+    "gpu_application\\fixtures.py": "67b688a2f5ab4d3c8bfb48d030b01a881d327999bcd6e8f761682a9ba3a2df16",
+    "gpu_application\\profile_dense.py": "84e69a8abe87aa3f6a18d5f33d6f94c889892d6eacd032d2b70b1b23416e3985",
+    "gpu_application\\profile_grid.py": "b27e49fccabad02aa19daa63c7d13e129347b3609d48ede8aaa25e2823cb7f2b",
+    "gpu_application\\run.py": "1c370b4e3ebbdcb518a40c27d17a5c8786b89f3a91825662209db967c81869e8",
+    "gpu_autotune\\dataset.py": "79b01223f9c43a7631262e8e6077c1a41024c6449224fe747608e876756498cb",
+    "gpu_autotune\\plan.py": "ff14ec8046f47ec80694b7a497e7ea1a96379e7acee3b946992407eb370846c6",
+    "gpu_autotune\\run.py": "20876287f53e1040cca416149b60a508a4932b525d5fb50ef0fcc357bb60e88d",
+    "gpu_baseline\\benchmark.json": "b62ed82bce9b63479e9dbe4165ef7d2247ba265207b94b0338419663e329860f",
+    "gpu_convergence\\analysis.py": "8b38ef4ff4abd7dd0abdecaa4e1c3d1754ed94e863599aac346d09fdf22db2ca",
+    "gpu_convergence\\run.py": "d1b0eec21314a4170f02837d01c0ed976d92a81f2d0e2899d6cf9871ee178283",
+    "gpu_performance\\cases.py": "4b8277f394df7164df2fa1d6726b1b9243adf2b8e2378113ef123a85fb9ce476",
+    "gpu_performance\\run.py": "2f77a0dc4b68e046c64f8d615be9f02627c284b9c0677af631e9742c4d543f68",
+    "validation\\backward_error.py": "7c638f3883da4441d67f7a90de94c7f0bfa7d5c01583b68c890e1efb23312b8f",
+    "validation\\eigenpair_checks.py": "f13774932e2485b874aab7e82a6e65d0690e7329dbf6887d460e5a52a69b932e"
+  },
+  "hashes": {
+    "phase3_profile\\broker.py": "73f97562da89eeaf84640f2a3ecd28226292d64197c56d6ade97e0edd9c4183a",
+    "phase3_profile\\cost.py": "ccc0a09807bc633717dbae36e8cd592abdf7ded80a7de9780de1412ad92ed526",
+    "phase3_profile\\payload.py": "552d9b17198574d26e50608ae9d4fbba7327e237b585c27466e38da459df6768",
+    "phase3_profile\\test_stage.py": "7dd25d22318e1677bbb290e30f7b696f886e63a230825f937dfe0fbf2f4e1082",
+    "phase3_profile\\trace.py": "80d15b29c814c607d51bbea80284c9424a90fc326bef0e1fb7b187fd86cc4d79",
+    "phase3_profile\\Start.ps1": "a9220a5f7511c56feba914ee08d0dff3fa5a83e8a7c1d3f732be6f8cbccbd150",
+    "phase3_review\\design.json": "1633b8b03e7c82215cdc05c391f3dcf395d99128c8875dead2ea99fa1424502f",
+    "phase3_review\\prepare.py": "9f009c847870344e7de1d906ab04d567ea04ac1379cd36bfd6c486170ac21532",
+    "phase3_review\\policies.py": "77e10b5f8aaf777b56eb68fc563aff7962057f5e75b3eac6e957e763cc9af57e",
+    "phase3_review\\profile_payload.py": "77d545b4823363e2ee34e1f3c70e6d3748fb1200ac36ef56fa5b37ef998ad8e0",
+    "phase3_mixed_precision\\study.py": "e07e930e17464c6cb11291bf687727058e3e14f6ae8fb693eb3e866fe175d9cb",
+    "phase3_mixed_precision\\config.json": "6e88393afe7bc59e1683da83655fab4ea07892108203f729f5021e30dc7c4fc3",
+    "phase3_mixed_precision\\engine.py": "1e3715b3e429707f4c2d34a9997e23a5dc2ff4b478dd1025f3bc3108001e9ee9",
+    "phase2\\run.py": "95a897c5f994643e467c353e953644ab88e09a45a53b71aefd5dc70e7dfbcd03",
+    "ai_lobpcg\\vendor\\solver.py": "a26a20a42eab31cf2fedbbe70a94bb90249941d50965c24348775df0a754bff2",
+    "ai_lobpcg\\vendor\\source.json": "33e6bac7a08a6eb46f52b6ff83c8f432a430335e35a20af0a89a799bfb5599c4",
+    "ai_lobpcg\\Start-ResearchSession.ps1": "eda77b01d5406bcead1835dbe4f0eba623bfe7394127a005cfb2c47439af0118",
+    "ai_lobpcg\\restricted.py": "152a02ead68f5c1158cd779e9f5495eef6e5aa62dfd93357427d6bbd994216dc",
+    "ai_lobpcg\\Start-RestrictedWorker.ps1": "b560ba692690f39042ebf72007ec3df66ac38fe998f46cd304121b302a16b435",
+    "ai_lobpcg\\worker.py": "93d7c7c9c4420f98872bdbea99afcd1fdaa28fcf4f849059afbdcba6ca64121c",
+    "ai_lobpcg\\runtime_integrity.py": "e5f4fedc76600ef5db9bff245e5a31b24d31e83d2fe56dad62d7437165ff706f"
+  },
+  "payloads": {
+    "M0": "b61a04bbf7059308992b5a33311d463651e2a1db23094fe3f15eef458df66f88",
+    "M3a": "d90b9e35bf6fca2b8f13bfb0952efc0b21b6b1f0ab22eb2d4dfbb624c1e34638",
+    "M3b": "43e7ded9eb499836ef48ce55fefdd550485bfd69559a305118574aed01fc7c16",
+    "F17": "5437781094cebd9fb43538e641f69a19b4a120d1215f196388301b740da7cdf1"
+  },
+  "jobs": [
+    {
+      "n": 512,
+      "mode": "M0"
+    },
+    {
+      "n": 512,
+      "mode": "M3a"
+    },
+    {
+      "n": 512,
+      "mode": "M3b"
+    },
+    {
+      "n": 512,
+      "mode": "F17"
+    },
+    {
+      "n": 2048,
+      "mode": "M0"
+    },
+    {
+      "n": 2048,
+      "mode": "M3a"
+    },
+    {
+      "n": 2048,
+      "mode": "M3b"
+    },
+    {
+      "n": 2048,
+      "mode": "F17"
+    },
+    {
+      "n": 4096,
+      "mode": "M0"
+    },
+    {
+      "n": 4096,
+      "mode": "M3a"
+    },
+    {
+      "n": 4096,
+      "mode": "M3b"
+    },
+    {
+      "n": 4096,
+      "mode": "F17"
+    }
+  ],
+  "calls": [
+    "warmup",
+    "capture"
+  ],
+  "gaps": [
+    0.1,
+    0.1
+  ],
+  "orientation": 317,
+  "seed": 171,
+  "cap": 900,
+  "tol": 5e-09,
+  "k": 8,
+  "width": 13,
+  "seconds": 300,
+  "gates": [
+    1e-07,
+    1e-05,
+    1e-08
+  ],
+  "conditional_excluded": [
+    8192
+  ]
+}

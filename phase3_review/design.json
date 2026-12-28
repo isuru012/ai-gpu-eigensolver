@@ -1,0 +1,11 @@
+{
+  "status": "draft-no-execution",
+  "k": 8, "width": 13, "native_tol": 5e-9, "total_step_cap": 900,
+  "profile": {"sizes":[512,2048,4096],"conditional":[8192],"modes":["M0","M3a","M3b","F17"],"calls":["warmup","capture"]},
+  "screen": {"sizes":[512,2048],"gaps":[[0.1,0.1]],"seeds":[171,172],"orientation":317,
+    "modes":["M0","M3a","M3b","M3c","M3d","M3e","M3f","Pair2","F8","F17","F25","Cold17","Cold2"],
+    "warmups":1,"measured":3},
+  "confirmation": {"sizes":[2048,4096],"gaps":[[0.1,0.1],[0.1,0.0001],[0.0001,0.1],[0.0001,0.0001]],
+    "seeds":[173,174],"orientation":318,"modes":["M0","selected_fixed","selected_monitor"],
+    "warmups":1,"measured":3,"conditional_on_screen":true}
+}
