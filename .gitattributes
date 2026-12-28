@@ -1,0 +1,9 @@
+# Retain the exact byte representation for registered research source and receipts.
+phase2/** -text
+phase3_*/** -text
+precision_policy_search/** -text
+stage_*/** -text
+STAGE_*.md -text
+PHASE*.md -text
+analysis/** -text
+storage_checkpoint/** -text
