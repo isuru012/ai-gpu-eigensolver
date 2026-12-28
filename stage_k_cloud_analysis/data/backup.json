@@ -1,0 +1,19 @@
+{
+  "cloud_model": "a6cc34788f707f927e014771d2145f8baddfbcf42ccd5242515ef00e66b01dca",
+  "fit": {
+    "baseline": 41,
+    "cast": 0.0009642996980498234,
+    "finish17": 29,
+    "fp64": 0.032328405610581,
+    "mixed": 0.005540643083662086,
+    "monitor": 0.009971729634950558,
+    "repair": 0.00193981290794909,
+    "rho": 0.6158338411674497
+  },
+  "local_model": "e9f80fbfce8cf71462a9475df999303cdad0ecfeb134896cb6e8a4e0a8b28c16",
+  "matched": true,
+  "outcomes": {
+    "VALID": 80
+  },
+  "sha256": "9a98f17fe2b8de0b24e7d54fa5014495f55373bded01be9ba94f0b613262d61e"
+}

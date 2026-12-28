@@ -1,0 +1,34 @@
+{
+  "archive": {
+    "development": {
+      "batches": {
+        "batch-000": "a3b7eeaa1e7b30d6789723ace108e658786cf672f2d5e77c554105f0b07081fd",
+        "batch-001": "5d40a8617ce9ef2953e6dcf30f5551794ed23affd0b63d4ce5672663768e3daf"
+      },
+      "registration": "a3ea1656293fb1d50d9be93f7654811b38a2b2486ebb1d3d155939fef1d822d8"
+    },
+    "eval": {
+      "batches": {
+        "batch-000": "b4e376f18637d25faba0b67723520e85860aa981978b6e7e4698d7d33d6c3fe4",
+        "batch-001": "5ec652a412833d7ab01a7581ce6f31fc9a8f3a5fb97d86ad04b1ffcf881f44f9",
+        "batch-002": "a1b09db0de7cbb806df6cde8e9af878ad02ef06a69b379d4efdc5938f7b59aac",
+        "batch-003": "575982dd2cd376d906eb66813cbc94a97148b9fea6742135f84f66f812b065b8",
+        "batch-004": "93c59dd30efe5d9287d3ede4e4509ab897417b1a54d1b2a856d5c5c99d42aeba"
+      },
+      "registration": "4122934bff34fb7f4313480169616b3491fa318c5409bf4aa731a5afb74e0348"
+    },
+    "qualification": {
+      "batches": {
+        "batch-000": "0527c8b69a496519de15a170297e96c2626f8652e0ccb7a9301d802367fb96cb",
+        "batch-001": "bb86138fd12256f6ddccd5858e072903358ddd2e9d6528d2024fa4352927244a"
+      },
+      "registration": "a96f597942f0de1ceabfbbd889905732f826307627044c384e9ee5b2088c04cb"
+    }
+  },
+  "cost_sha256": "e9f80fbfce8cf71462a9475df999303cdad0ecfeb134896cb6e8a4e0a8b28c16",
+  "limits": [
+    1e-07,
+    1e-05,
+    1e-08
+  ]
+}
