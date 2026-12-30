@@ -46,3 +46,6 @@ __pycache__/
 *.pkl
 *.pt
 *.pth
+
+# Stage M fixture commitments, raw exports and local checkpoints
+/stage-m-work/
