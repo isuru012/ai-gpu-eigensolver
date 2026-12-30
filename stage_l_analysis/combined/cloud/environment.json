@@ -1,0 +1,23 @@
+{
+  "driver": "595.112.13",
+  "driver_cuda": "13.2",
+  "freeze_sha256": "70bb5944708b920d85be6547962a57cbb623ad0fa2eda9a04c8229416708e7b8",
+  "telemetry_sha256": "78994121f1fe1eca27fae3bcd3831bd21a597ecf6510b2fad966b4d46a2cdb34",
+  "wheels": {
+    "numpy": {
+      "host": "files.pythonhosted.org",
+      "sha256": "fd83c01228a688733f1ded5201c678f0c53ecc1006ffbc404db9f7a899ac6249",
+      "version": "2.2.6"
+    },
+    "scipy": {
+      "host": "files.pythonhosted.org",
+      "sha256": "271e3713e645149ea5ea3e97b57fdab61ce61333f97cfae392c28ba786f9bb49",
+      "version": "1.15.3"
+    },
+    "torch": {
+      "host": "download-r2.pytorch.org",
+      "sha256": "9235c0c2f5032d1f8af75dd97493f3ad12aaedf81c0f3fab2d13c1d90bc54ff9",
+      "version": "2.11.0+cu126"
+    }
+  }
+}

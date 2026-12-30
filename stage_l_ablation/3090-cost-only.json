@@ -1,0 +1,482 @@
+[
+  {
+    "bundle": null,
+    "cost": {
+      "baseline": 40,
+      "cast": 0.00015159999990525344,
+      "finish17": 31,
+      "fp64": 0.008561772500252118,
+      "mixed": 0.005529605883958877,
+      "monitor": 0.0013446333371878911,
+      "repair": 0.0016679000109434128,
+      "rho": 0.6147580148959619
+    },
+    "fixture": "fixtures/e2048-a",
+    "hardware": "3090",
+    "label": "cost-only-3060ti-2048",
+    "method": "K",
+    "probe": false,
+    "source_pin": "5d7df36b4c5af4419adf8b1e58266908ba81dba21ba455b2f7b21cbfcfbd58d2",
+    "split": "evaluation"
+  },
+  {
+    "bundle": null,
+    "cost": {
+      "baseline": 40,
+      "cast": 0.0009604906663298607,
+      "finish17": 31,
+      "fp64": 0.031819157976102325,
+      "mixed": 0.005593245068345876,
+      "monitor": 0.010255750035867095,
+      "repair": 0.0019471680279821157,
+      "rho": 0.6147580148959619
+    },
+    "fixture": "fixtures/e2048-a",
+    "hardware": "3090",
+    "label": "cost-only-3090-8192",
+    "method": "K",
+    "probe": false,
+    "source_pin": "fa1daaa7eac5c81416bc6f241a4ea9cfefae091a0ad02f4c5c12f4a3664ffc7f",
+    "split": "evaluation"
+  },
+  {
+    "bundle": null,
+    "cost": {
+      "baseline": 40,
+      "cast": 7.486972026526928e-05,
+      "finish17": 31,
+      "fp64": 0.005801464675460011,
+      "mixed": 0.004320854416993611,
+      "monitor": 0.0006981956151624521,
+      "repair": 0.0015660999342799187,
+      "rho": 0.6147580148959619
+    },
+    "fixture": "fixtures/e2048-a",
+    "hardware": "3090",
+    "label": "cost-only-3090-2048",
+    "method": "K",
+    "probe": false,
+    "source_pin": "7cc48c1de8528cdb5dcdf4f9426defd64dea30d93233f4c97ef69858ecc86f45",
+    "split": "evaluation"
+  },
+  {
+    "bundle": null,
+    "cost": {
+      "baseline": 40,
+      "cast": 0.001992033338562275,
+      "finish17": 31,
+      "fp64": 0.05953169787275367,
+      "mixed": 0.0076579156853304265,
+      "monitor": 0.02014153333342013,
+      "repair": 0.0018146999937016517,
+      "rho": 0.6147580148959619
+    },
+    "fixture": "fixtures/e2048-a",
+    "hardware": "3090",
+    "label": "cost-only-3060ti-8192",
+    "method": "K",
+    "probe": false,
+    "source_pin": "2c3eab178f3bf4c8a3a0df802d9ca3e77a1eefeab3206546a25e2636239d1ff6",
+    "split": "evaluation"
+  },
+  {
+    "bundle": null,
+    "cost": {
+      "baseline": 40,
+      "cast": 0.001992033338562275,
+      "finish17": 31,
+      "fp64": 0.05953169787275367,
+      "mixed": 0.0076579156853304265,
+      "monitor": 0.02014153333342013,
+      "repair": 0.0018146999937016517,
+      "rho": 0.6147580148959619
+    },
+    "fixture": "fixtures/e8192-a",
+    "hardware": "3090",
+    "label": "cost-only-3060ti-8192",
+    "method": "K",
+    "probe": false,
+    "source_pin": "2c3eab178f3bf4c8a3a0df802d9ca3e77a1eefeab3206546a25e2636239d1ff6",
+    "split": "evaluation"
+  },
+  {
+    "bundle": null,
+    "cost": {
+      "baseline": 40,
+      "cast": 0.00015159999990525344,
+      "finish17": 31,
+      "fp64": 0.008561772500252118,
+      "mixed": 0.005529605883958877,
+      "monitor": 0.0013446333371878911,
+      "repair": 0.0016679000109434128,
+      "rho": 0.6147580148959619
+    },
+    "fixture": "fixtures/e8192-a",
+    "hardware": "3090",
+    "label": "cost-only-3060ti-2048",
+    "method": "K",
+    "probe": false,
+    "source_pin": "5d7df36b4c5af4419adf8b1e58266908ba81dba21ba455b2f7b21cbfcfbd58d2",
+    "split": "evaluation"
+  },
+  {
+    "bundle": null,
+    "cost": {
+      "baseline": 40,
+      "cast": 0.0009604906663298607,
+      "finish17": 31,
+      "fp64": 0.031819157976102325,
+      "mixed": 0.005593245068345876,
+      "monitor": 0.010255750035867095,
+      "repair": 0.0019471680279821157,
+      "rho": 0.6147580148959619
+    },
+    "fixture": "fixtures/e8192-a",
+    "hardware": "3090",
+    "label": "cost-only-3090-8192",
+    "method": "K",
+    "probe": false,
+    "source_pin": "fa1daaa7eac5c81416bc6f241a4ea9cfefae091a0ad02f4c5c12f4a3664ffc7f",
+    "split": "evaluation"
+  },
+  {
+    "bundle": null,
+    "cost": {
+      "baseline": 40,
+      "cast": 7.486972026526928e-05,
+      "finish17": 31,
+      "fp64": 0.005801464675460011,
+      "mixed": 0.004320854416993611,
+      "monitor": 0.0006981956151624521,
+      "repair": 0.0015660999342799187,
+      "rho": 0.6147580148959619
+    },
+    "fixture": "fixtures/e8192-a",
+    "hardware": "3090",
+    "label": "cost-only-3090-2048",
+    "method": "K",
+    "probe": false,
+    "source_pin": "7cc48c1de8528cdb5dcdf4f9426defd64dea30d93233f4c97ef69858ecc86f45",
+    "split": "evaluation"
+  },
+  {
+    "bundle": null,
+    "cost": {
+      "baseline": 40,
+      "cast": 7.486972026526928e-05,
+      "finish17": 31,
+      "fp64": 0.005801464675460011,
+      "mixed": 0.004320854416993611,
+      "monitor": 0.0006981956151624521,
+      "repair": 0.0015660999342799187,
+      "rho": 0.6147580148959619
+    },
+    "fixture": "fixtures/e2048-b",
+    "hardware": "3090",
+    "label": "cost-only-3090-2048",
+    "method": "K",
+    "probe": false,
+    "source_pin": "7cc48c1de8528cdb5dcdf4f9426defd64dea30d93233f4c97ef69858ecc86f45",
+    "split": "evaluation"
+  },
+  {
+    "bundle": null,
+    "cost": {
+      "baseline": 40,
+      "cast": 0.001992033338562275,
+      "finish17": 31,
+      "fp64": 0.05953169787275367,
+      "mixed": 0.0076579156853304265,
+      "monitor": 0.02014153333342013,
+      "repair": 0.0018146999937016517,
+      "rho": 0.6147580148959619
+    },
+    "fixture": "fixtures/e2048-b",
+    "hardware": "3090",
+    "label": "cost-only-3060ti-8192",
+    "method": "K",
+    "probe": false,
+    "source_pin": "2c3eab178f3bf4c8a3a0df802d9ca3e77a1eefeab3206546a25e2636239d1ff6",
+    "split": "evaluation"
+  },
+  {
+    "bundle": null,
+    "cost": {
+      "baseline": 40,
+      "cast": 0.00015159999990525344,
+      "finish17": 31,
+      "fp64": 0.008561772500252118,
+      "mixed": 0.005529605883958877,
+      "monitor": 0.0013446333371878911,
+      "repair": 0.0016679000109434128,
+      "rho": 0.6147580148959619
+    },
+    "fixture": "fixtures/e2048-b",
+    "hardware": "3090",
+    "label": "cost-only-3060ti-2048",
+    "method": "K",
+    "probe": false,
+    "source_pin": "5d7df36b4c5af4419adf8b1e58266908ba81dba21ba455b2f7b21cbfcfbd58d2",
+    "split": "evaluation"
+  },
+  {
+    "bundle": null,
+    "cost": {
+      "baseline": 40,
+      "cast": 0.0009604906663298607,
+      "finish17": 31,
+      "fp64": 0.031819157976102325,
+      "mixed": 0.005593245068345876,
+      "monitor": 0.010255750035867095,
+      "repair": 0.0019471680279821157,
+      "rho": 0.6147580148959619
+    },
+    "fixture": "fixtures/e2048-b",
+    "hardware": "3090",
+    "label": "cost-only-3090-8192",
+    "method": "K",
+    "probe": false,
+    "source_pin": "fa1daaa7eac5c81416bc6f241a4ea9cfefae091a0ad02f4c5c12f4a3664ffc7f",
+    "split": "evaluation"
+  },
+  {
+    "bundle": null,
+    "cost": {
+      "baseline": 40,
+      "cast": 0.0009604906663298607,
+      "finish17": 31,
+      "fp64": 0.031819157976102325,
+      "mixed": 0.005593245068345876,
+      "monitor": 0.010255750035867095,
+      "repair": 0.0019471680279821157,
+      "rho": 0.6147580148959619
+    },
+    "fixture": "fixtures/e8192-b",
+    "hardware": "3090",
+    "label": "cost-only-3090-8192",
+    "method": "K",
+    "probe": false,
+    "source_pin": "fa1daaa7eac5c81416bc6f241a4ea9cfefae091a0ad02f4c5c12f4a3664ffc7f",
+    "split": "evaluation"
+  },
+  {
+    "bundle": null,
+    "cost": {
+      "baseline": 40,
+      "cast": 7.486972026526928e-05,
+      "finish17": 31,
+      "fp64": 0.005801464675460011,
+      "mixed": 0.004320854416993611,
+      "monitor": 0.0006981956151624521,
+      "repair": 0.0015660999342799187,
+      "rho": 0.6147580148959619
+    },
+    "fixture": "fixtures/e8192-b",
+    "hardware": "3090",
+    "label": "cost-only-3090-2048",
+    "method": "K",
+    "probe": false,
+    "source_pin": "7cc48c1de8528cdb5dcdf4f9426defd64dea30d93233f4c97ef69858ecc86f45",
+    "split": "evaluation"
+  },
+  {
+    "bundle": null,
+    "cost": {
+      "baseline": 40,
+      "cast": 0.001992033338562275,
+      "finish17": 31,
+      "fp64": 0.05953169787275367,
+      "mixed": 0.0076579156853304265,
+      "monitor": 0.02014153333342013,
+      "repair": 0.0018146999937016517,
+      "rho": 0.6147580148959619
+    },
+    "fixture": "fixtures/e8192-b",
+    "hardware": "3090",
+    "label": "cost-only-3060ti-8192",
+    "method": "K",
+    "probe": false,
+    "source_pin": "2c3eab178f3bf4c8a3a0df802d9ca3e77a1eefeab3206546a25e2636239d1ff6",
+    "split": "evaluation"
+  },
+  {
+    "bundle": null,
+    "cost": {
+      "baseline": 40,
+      "cast": 0.00015159999990525344,
+      "finish17": 31,
+      "fp64": 0.008561772500252118,
+      "mixed": 0.005529605883958877,
+      "monitor": 0.0013446333371878911,
+      "repair": 0.0016679000109434128,
+      "rho": 0.6147580148959619
+    },
+    "fixture": "fixtures/e8192-b",
+    "hardware": "3090",
+    "label": "cost-only-3060ti-2048",
+    "method": "K",
+    "probe": false,
+    "source_pin": "5d7df36b4c5af4419adf8b1e58266908ba81dba21ba455b2f7b21cbfcfbd58d2",
+    "split": "evaluation"
+  },
+  {
+    "bundle": null,
+    "cost": {
+      "baseline": 40,
+      "cast": 0.00015159999990525344,
+      "finish17": 31,
+      "fp64": 0.008561772500252118,
+      "mixed": 0.005529605883958877,
+      "monitor": 0.0013446333371878911,
+      "repair": 0.0016679000109434128,
+      "rho": 0.6147580148959619
+    },
+    "fixture": "fixtures/grid32x64",
+    "hardware": "3090",
+    "label": "cost-only-3060ti-2048",
+    "method": "K",
+    "probe": false,
+    "source_pin": "5d7df36b4c5af4419adf8b1e58266908ba81dba21ba455b2f7b21cbfcfbd58d2",
+    "split": "evaluation"
+  },
+  {
+    "bundle": null,
+    "cost": {
+      "baseline": 40,
+      "cast": 0.0009604906663298607,
+      "finish17": 31,
+      "fp64": 0.031819157976102325,
+      "mixed": 0.005593245068345876,
+      "monitor": 0.010255750035867095,
+      "repair": 0.0019471680279821157,
+      "rho": 0.6147580148959619
+    },
+    "fixture": "fixtures/grid32x64",
+    "hardware": "3090",
+    "label": "cost-only-3090-8192",
+    "method": "K",
+    "probe": false,
+    "source_pin": "fa1daaa7eac5c81416bc6f241a4ea9cfefae091a0ad02f4c5c12f4a3664ffc7f",
+    "split": "evaluation"
+  },
+  {
+    "bundle": null,
+    "cost": {
+      "baseline": 40,
+      "cast": 7.486972026526928e-05,
+      "finish17": 31,
+      "fp64": 0.005801464675460011,
+      "mixed": 0.004320854416993611,
+      "monitor": 0.0006981956151624521,
+      "repair": 0.0015660999342799187,
+      "rho": 0.6147580148959619
+    },
+    "fixture": "fixtures/grid32x64",
+    "hardware": "3090",
+    "label": "cost-only-3090-2048",
+    "method": "K",
+    "probe": false,
+    "source_pin": "7cc48c1de8528cdb5dcdf4f9426defd64dea30d93233f4c97ef69858ecc86f45",
+    "split": "evaluation"
+  },
+  {
+    "bundle": null,
+    "cost": {
+      "baseline": 40,
+      "cast": 0.001992033338562275,
+      "finish17": 31,
+      "fp64": 0.05953169787275367,
+      "mixed": 0.0076579156853304265,
+      "monitor": 0.02014153333342013,
+      "repair": 0.0018146999937016517,
+      "rho": 0.6147580148959619
+    },
+    "fixture": "fixtures/grid32x64",
+    "hardware": "3090",
+    "label": "cost-only-3060ti-8192",
+    "method": "K",
+    "probe": false,
+    "source_pin": "2c3eab178f3bf4c8a3a0df802d9ca3e77a1eefeab3206546a25e2636239d1ff6",
+    "split": "evaluation"
+  },
+  {
+    "bundle": null,
+    "cost": {
+      "baseline": 40,
+      "cast": 0.001992033338562275,
+      "finish17": 31,
+      "fp64": 0.05953169787275367,
+      "mixed": 0.0076579156853304265,
+      "monitor": 0.02014153333342013,
+      "repair": 0.0018146999937016517,
+      "rho": 0.6147580148959619
+    },
+    "fixture": "fixtures/grid64x128",
+    "hardware": "3090",
+    "label": "cost-only-3060ti-8192",
+    "method": "K",
+    "probe": false,
+    "source_pin": "2c3eab178f3bf4c8a3a0df802d9ca3e77a1eefeab3206546a25e2636239d1ff6",
+    "split": "evaluation"
+  },
+  {
+    "bundle": null,
+    "cost": {
+      "baseline": 40,
+      "cast": 0.00015159999990525344,
+      "finish17": 31,
+      "fp64": 0.008561772500252118,
+      "mixed": 0.005529605883958877,
+      "monitor": 0.0013446333371878911,
+      "repair": 0.0016679000109434128,
+      "rho": 0.6147580148959619
+    },
+    "fixture": "fixtures/grid64x128",
+    "hardware": "3090",
+    "label": "cost-only-3060ti-2048",
+    "method": "K",
+    "probe": false,
+    "source_pin": "5d7df36b4c5af4419adf8b1e58266908ba81dba21ba455b2f7b21cbfcfbd58d2",
+    "split": "evaluation"
+  },
+  {
+    "bundle": null,
+    "cost": {
+      "baseline": 40,
+      "cast": 0.0009604906663298607,
+      "finish17": 31,
+      "fp64": 0.031819157976102325,
+      "mixed": 0.005593245068345876,
+      "monitor": 0.010255750035867095,
+      "repair": 0.0019471680279821157,
+      "rho": 0.6147580148959619
+    },
+    "fixture": "fixtures/grid64x128",
+    "hardware": "3090",
+    "label": "cost-only-3090-8192",
+    "method": "K",
+    "probe": false,
+    "source_pin": "fa1daaa7eac5c81416bc6f241a4ea9cfefae091a0ad02f4c5c12f4a3664ffc7f",
+    "split": "evaluation"
+  },
+  {
+    "bundle": null,
+    "cost": {
+      "baseline": 40,
+      "cast": 7.486972026526928e-05,
+      "finish17": 31,
+      "fp64": 0.005801464675460011,
+      "mixed": 0.004320854416993611,
+      "monitor": 0.0006981956151624521,
+      "repair": 0.0015660999342799187,
+      "rho": 0.6147580148959619
+    },
+    "fixture": "fixtures/grid64x128",
+    "hardware": "3090",
+    "label": "cost-only-3090-2048",
+    "method": "K",
+    "probe": false,
+    "source_pin": "7cc48c1de8528cdb5dcdf4f9426defd64dea30d93233f4c97ef69858ecc86f45",
+    "split": "evaluation"
+  }
+]

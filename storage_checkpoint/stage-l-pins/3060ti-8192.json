@@ -1,0 +1,20 @@
+{
+  "batches": [
+    "f8fddbaf95fc2caf898f8d90d151fc0f51e3447c3defab004a53dcde4a9082c8",
+    "7a566ef054883c55c3b22be4d2d88d6e8df6a8f9d4699268cbc7dcc74b1abe69"
+  ],
+  "cost": {
+    "baseline": 47,
+    "cast": 0.001992033338562275,
+    "finish17": 33,
+    "fp64": 0.05953169787275367,
+    "mixed": 0.0076579156853304265,
+    "monitor": 0.02014153333342013,
+    "repair": 0.0018146999937016517,
+    "rho": 0.662771762919823
+  },
+  "fixture": "5c67b57ed904da89d22df05f6ac3100ca13cdbbea8e5d2cec347a5c35e8f7925",
+  "gpu": "3060ti",
+  "n": 8192,
+  "run": "be68d346c67ad841ba27ad1aaf573ec021a3a5c67d57248d35405b428c0cd7ad"
+}

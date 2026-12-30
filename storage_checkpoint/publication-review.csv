@@ -1,0 +1,355 @@
+group,file,decision,reason,bytes
+06 Research storage and checkpoint,.gitattributes,publish,,248
+06 Research storage and checkpoint,.gitignore,publish,,623
+01 numerical validation and Phase 2,NUMERICAL_THRESHOLD_JUSTIFICATION.md,publish,,10294
+01 numerical validation and Phase 2,PHASE2_NUMERICAL_ROBUSTNESS_PROTOCOL.md,publish,,15710
+01 numerical validation and Phase 2,PHASE2_RESULTS_AND_DISCUSSION.md,publish,,10617
+02 FP64/FP32 development and Stage H/I,PHASE3_HARDWARE_FEASIBILITY.md,publish,,4918
+02 FP64/FP32 development and Stage H/I,PHASE3_IMPLEMENTATION_GUIDE.md,local,private path or field,8620
+02 FP64/FP32 development and Stage H/I,PHASE3_LITERATURE_REVIEW.md,publish,,10054
+02 FP64/FP32 development and Stage H/I,PHASE3_MATHEMATICAL_FOUNDATION.md,publish,,8363
+02 FP64/FP32 development and Stage H/I,PHASE3_MIXED_PRECISION_PROTOCOL.md,publish,,12376
+02 FP64/FP32 development and Stage H/I,PHASE3_NOVELTY_AND_RESEARCH_GAPS.md,publish,,7183
+02 FP64/FP32 development and Stage H/I,PHASE3_REVISED_DEVELOPMENT_PROTOCOL.md,publish,,10843
+02 FP64/FP32 development and Stage H/I,PRECISION_SWITCHING_AND_AI_PROTOCOL.md,publish,,7612
+07 Application plan,REAL_WORLD_APPLICATION_PLAN.md,publish,,24885
+06 Research storage and checkpoint,RESEARCH_CHECKPOINT_CONTINUATION.md,publish,,4493
+06 Research storage and checkpoint,RESEARCH_STORAGE_CHECKPOINT.md,publish,,10017
+02 FP64/FP32 development and Stage H/I,SPECTRAL_GAP_SWITCHING_INVESTIGATION.md,publish,,8172
+02 FP64/FP32 development and Stage H/I,STAGE_C_CONFIRMATION_PROTOCOL.md,local,private path or field,4673
+02 FP64/FP32 development and Stage H/I,STAGE_C_INDEPENDENT_AUDIT.md,local,private path or field,2724
+02 FP64/FP32 development and Stage H/I,STAGE_C_RESULTS_AND_DISCUSSION.md,publish,,4632
+02 FP64/FP32 development and Stage H/I,STAGE_G_INDEPENDENT_AUDIT.md,local,private path or field,2933
+02 FP64/FP32 development and Stage H/I,STAGE_G_PROPOSED_PROTOCOL.md,publish,,10471
+02 FP64/FP32 development and Stage H/I,STAGE_G_RESULTS_AND_DISCUSSION.md,publish,,4563
+02 FP64/FP32 development and Stage H/I,STAGE_G_TARGETED_PROTOCOL.md,local,private path or field,9696
+02 FP64/FP32 development and Stage H/I,STAGE_H_BROKER_RECOVERY.md,local,private path or field,4370
+02 FP64/FP32 development and Stage H/I,STAGE_H_PROPOSED_PROTOCOL.md,local,private path or field,9004
+02 FP64/FP32 development and Stage H/I,STAGE_H_RESULTS_AND_DISCUSSION.md,publish,,7548
+02 FP64/FP32 development and Stage H/I,STAGE_I_AI_POLICY_SEARCH_PROPOSAL.md,publish,,6662
+02 FP64/FP32 development and Stage H/I,STAGE_I_CALIBRATION_PROTOCOL.md,publish,,8136
+02 FP64/FP32 development and Stage H/I,STAGE_I_RESULTS_AND_DISCUSSION.md,publish,,8301
+02 FP64/FP32 development and Stage H/I,STAGE_I_STARTUP_RECOVERY.md,local,private path or field,2585
+03 Stage J policy discovery and recovery,STAGE_J_CONTROLLER_VERIFICATION.md,publish,,1216
+03 Stage J policy discovery and recovery,STAGE_J_DISPATCH_RECOVERY.md,publish,,3599
+03 Stage J policy discovery and recovery,STAGE_J_FINAL_HOLDOUT_RECOVERY.md,publish,,4479
+03 Stage J policy discovery and recovery,STAGE_J_INCOMPLETE_BATCH_RECOVERY.md,publish,,4496
+03 Stage J policy discovery and recovery,STAGE_J_LIVE_PROTOCOL_ADDENDUM.md,publish,,6161
+03 Stage J policy discovery and recovery,STAGE_J_OFFLINE_READINESS.md,publish,,2407
+03 Stage J policy discovery and recovery,STAGE_J_POLICY_DISCOVERY_PROTOCOL.md,publish,,9699
+03 Stage J policy discovery and recovery,STAGE_J_PROPOSAL_TRANSPORT_RECOVERY.md,publish,,3020
+03 Stage J policy discovery and recovery,STAGE_J_PUBLIC_SUMMARY.md,publish,,1175
+03 Stage J policy discovery and recovery,STAGE_J_RESULTS_AND_DISCUSSION.md,local,private path or field,15225
+04 Stage K portable runner and audited results,STAGE_K_CLOUD3090_RESULTS.md,publish,,8965
+04 Stage K portable runner and audited results,STAGE_K_LOCAL_RESULTS.md,publish,,4898
+04 Stage K portable runner and audited results,STAGE_K_PROTOCOL.md,publish,,6041
+04 Stage K portable runner and audited results,STAGE_K_RTX3090_FIVE_HOUR_PLAN.md,publish,,7843
+04 Stage K portable runner and audited results,STAGE_K_RUNBOOK.md,publish,,7087
+05 Stage L controlled calibration,STAGE_L_PROTOCOL.md,publish,,8033
+05 Stage L controlled calibration,STAGE_L_RUNBOOK.md,publish,,6049
+02 FP64/FP32 development and Stage H/I,STAGE_S_INDEPENDENT_AUDIT.md,local,private path or field,5938
+02 FP64/FP32 development and Stage H/I,STAGE_S_RESULTS_AND_DISCUSSION.md,publish,,6561
+08 Phase 1 progress and assisted review,ai_lobpcg/CANDIDATE_REVIEW_AMENDMENT.md,publish,,4302
+08 Phase 1 progress and assisted review,ai_lobpcg/CampaignReviewQueue.ps1,publish,,2845
+08 Phase 1 progress and assisted review,ai_lobpcg/RESEARCHER_AUDIT_2026-12-10.md,local,raw/private or historical evidence,10371
+08 Phase 1 progress and assisted review,ai_lobpcg/Register-CampaignReview.ps1,publish,,3881
+08 Phase 1 progress and assisted review,ai_lobpcg/Resume-ResearchSessionWithProgress.ps1,publish,,2043
+08 Phase 1 progress and assisted review,ai_lobpcg/Screen-CampaignReview.ps1,publish,,4622
+08 Phase 1 progress and assisted review,ai_lobpcg/Set-CampaignCandidateReview.ps1,publish,,2683
+08 Phase 1 progress and assisted review,ai_lobpcg/pilot_adapter/campaign_progress.py,publish,,10103
+08 Phase 1 progress and assisted review,ai_lobpcg/pilot_adapter/candidate_reviewer.py,publish,,6338
+08 Phase 1 progress and assisted review,ai_lobpcg/pilot_adapter/candidate_screen.py,publish,,3644
+01 numerical validation and Phase 2,analysis/phase2_results.py,publish,,11047
+01 numerical validation and Phase 2,analysis/phase2_results/angle.pdf,publish,,16156
+01 numerical validation and Phase 2,analysis/phase2_results/angle.png,publish,,155603
+01 numerical validation and Phase 2,analysis/phase2_results/backward.pdf,publish,,13846
+01 numerical validation and Phase 2,analysis/phase2_results/backward.png,publish,,81676
+01 numerical validation and Phase 2,analysis/phase2_results/batch_checks.csv,publish,,13803
+01 numerical validation and Phase 2,analysis/phase2_results/heatmap.pdf,publish,,35851
+01 numerical validation and Phase 2,analysis/phase2_results/heatmap.png,publish,,233598
+01 numerical validation and Phase 2,analysis/phase2_results/implementations.csv,publish,,2157
+01 numerical validation and Phase 2,analysis/phase2_results/iterations.pdf,publish,,16847
+01 numerical validation and Phase 2,analysis/phase2_results/iterations.png,publish,,102599
+01 numerical validation and Phase 2,analysis/phase2_results/matched.csv,publish,,34801
+01 numerical validation and Phase 2,analysis/phase2_results/paired_ratios_B_over_A.csv,publish,,361
+01 numerical validation and Phase 2,analysis/phase2_results/pairs.pdf,publish,,13245
+01 numerical validation and Phase 2,analysis/phase2_results/pairs.png,publish,,111069
+01 numerical validation and Phase 2,analysis/phase2_results/reliability.pdf,publish,,15509
+01 numerical validation and Phase 2,analysis/phase2_results/reliability.png,publish,,107552
+01 numerical validation and Phase 2,analysis/phase2_results/residual.pdf,publish,,14570
+01 numerical validation and Phase 2,analysis/phase2_results/residual.png,publish,,154820
+01 numerical validation and Phase 2,analysis/phase2_results/sensitivity.csv,publish,,293
+01 numerical validation and Phase 2,analysis/phase2_results/transfer.pdf,publish,,11132
+01 numerical validation and Phase 2,analysis/phase2_results/transfer.png,publish,,80901
+01 numerical validation and Phase 2,analysis/phase2_results/verified_calls.csv,local,raw/private or historical evidence,153968
+01 numerical validation and Phase 2,analysis/phase2_results/workload_speedups.csv,publish,,1223
+01 numerical validation and Phase 2,analysis/thresholds/analyze.py,publish,,7122
+01 numerical validation and Phase 2,analysis/thresholds/results/attempts.csv,local,raw/private or historical evidence,470635
+01 numerical validation and Phase 2,analysis/thresholds/results/candidate_margins.csv,publish,,20924
+01 numerical validation and Phase 2,analysis/thresholds/results/diagnostics.pdf,local,PDF needs additional review,16801
+01 numerical validation and Phase 2,analysis/thresholds/results/sensitivity.csv,publish,,48780
+01 numerical validation and Phase 2,analysis/thresholds/results/sensitivity.pdf,publish,,18570
+01 numerical validation and Phase 2,analysis/thresholds/results/sensitivity.png,publish,,116836
+01 numerical validation and Phase 2,analysis/thresholds/results/sources.csv,local,raw/private or historical evidence,11698
+01 numerical validation and Phase 2,analysis/thresholds/results/trajectory_sensitivity.csv,publish,,205625
+01 numerical validation and Phase 2,phase2/Start.ps1,publish,,2772
+01 numerical validation and Phase 2,phase2/report.py,publish,,3498
+01 numerical validation and Phase 2,phase2/run.py,publish,,12022
+02 FP64/FP32 development and Stage H/I,phase3_calibrate/Start.ps1,publish,,3194
+02 FP64/FP32 development and Stage H/I,phase3_calibrate/analyze.py,publish,,4644
+02 FP64/FP32 development and Stage H/I,phase3_calibrate/broker.py,publish,,12639
+02 FP64/FP32 development and Stage H/I,phase3_calibrate/continuation.json,publish,,6466
+02 FP64/FP32 development and Stage H/I,phase3_calibrate/continuation.sha256,publish,,66
+02 FP64/FP32 development and Stage H/I,phase3_calibrate/history/broker-v1.py.txt,local,raw/private or historical evidence,8645
+02 FP64/FP32 development and Stage H/I,phase3_calibrate/history/broker-v2.diff,local,raw/private or historical evidence,7810
+02 FP64/FP32 development and Stage H/I,phase3_calibrate/model.py,publish,,1744
+02 FP64/FP32 development and Stage H/I,phase3_calibrate/probes.py,publish,,4121
+02 FP64/FP32 development and Stage H/I,phase3_calibrate/registration.json,publish,,5998
+02 FP64/FP32 development and Stage H/I,phase3_calibrate/registration.sha256,publish,,66
+02 FP64/FP32 development and Stage H/I,phase3_confirm/Start.ps1,publish,,3233
+02 FP64/FP32 development and Stage H/I,phase3_confirm/broker.py,publish,,8037
+02 FP64/FP32 development and Stage H/I,phase3_confirm/offline_draft/broker.py.txt,publish,,9242
+02 FP64/FP32 development and Stage H/I,phase3_confirm/offline_draft/registration.json,publish,,13151
+02 FP64/FP32 development and Stage H/I,phase3_confirm/offline_draft/registration.sha256,publish,,66
+02 FP64/FP32 development and Stage H/I,phase3_confirm/registration.json,publish,,13151
+02 FP64/FP32 development and Stage H/I,phase3_confirm/registration.sha256,publish,,66
+02 FP64/FP32 development and Stage H/I,phase3_confirm/summary.py,publish,,984
+02 FP64/FP32 development and Stage H/I,phase3_confirm/test_confirm.py,publish,,1555
+02 FP64/FP32 development and Stage H/I,phase3_gap/Start.ps1,publish,,3162
+02 FP64/FP32 development and Stage H/I,phase3_gap/broker.py,publish,,9592
+02 FP64/FP32 development and Stage H/I,phase3_gap/fixtures.py,publish,,1725
+02 FP64/FP32 development and Stage H/I,phase3_gap/policy.py,publish,,1830
+02 FP64/FP32 development and Stage H/I,phase3_gap/registration.json,publish,,14378
+02 FP64/FP32 development and Stage H/I,phase3_gap/registration.sha256,publish,,66
+02 FP64/FP32 development and Stage H/I,phase3_gap/test_gap.py,publish,,2513
+02 FP64/FP32 development and Stage H/I,phase3_mixed_precision/Start.ps1,publish,,3385
+02 FP64/FP32 development and Stage H/I,phase3_mixed_precision/analysis.py,publish,,1708
+02 FP64/FP32 development and Stage H/I,phase3_mixed_precision/config.json,publish,,360
+02 FP64/FP32 development and Stage H/I,phase3_mixed_precision/cpu_preview.py,publish,,1065
+02 FP64/FP32 development and Stage H/I,phase3_mixed_precision/engine.py,publish,,4884
+02 FP64/FP32 development and Stage H/I,phase3_mixed_precision/micro.py,publish,,1613
+02 FP64/FP32 development and Stage H/I,phase3_mixed_precision/run.py,publish,,9477
+02 FP64/FP32 development and Stage H/I,phase3_mixed_precision/study.py,publish,,3045
+02 FP64/FP32 development and Stage H/I,phase3_mixed_precision/test_cpu.py,publish,,5156
+02 FP64/FP32 development and Stage H/I,phase3_profile/STAGE_P.md,local,private path or field,13353
+02 FP64/FP32 development and Stage H/I,phase3_profile/Start.ps1,publish,,3180
+02 FP64/FP32 development and Stage H/I,phase3_profile/broker.py,publish,,12061
+02 FP64/FP32 development and Stage H/I,phase3_profile/cost.py,publish,,1739
+02 FP64/FP32 development and Stage H/I,phase3_profile/payload.py,publish,,3612
+02 FP64/FP32 development and Stage H/I,phase3_profile/registration.json,publish,,5612
+02 FP64/FP32 development and Stage H/I,phase3_profile/registration.sha256,publish,,66
+02 FP64/FP32 development and Stage H/I,phase3_profile/test_stage.py,publish,,3458
+02 FP64/FP32 development and Stage H/I,phase3_profile/trace.py,publish,,5114
+02 FP64/FP32 development and Stage H/I,phase3_review/QUALIFICATION_AUDIT.md,local,private path or field,7834
+02 FP64/FP32 development and Stage H/I,phase3_review/audit.py,publish,,5590
+02 FP64/FP32 development and Stage H/I,phase3_review/design.json,publish,,696
+02 FP64/FP32 development and Stage H/I,phase3_review/policies.py,publish,,4391
+02 FP64/FP32 development and Stage H/I,phase3_review/prepare.py,publish,,1120
+02 FP64/FP32 development and Stage H/I,phase3_review/profile_payload.py,publish,,1459
+02 FP64/FP32 development and Stage H/I,phase3_review/qualification.csv,publish,,10733
+02 FP64/FP32 development and Stage H/I,phase3_review/test_offline.py,publish,,1894
+02 FP64/FP32 development and Stage H/I,phase3_screen/PROTOCOL.md,local,private path or field,8268
+02 FP64/FP32 development and Stage H/I,phase3_screen/Start.ps1,publish,,3230
+02 FP64/FP32 development and Stage H/I,phase3_screen/adapter.py,publish,,930
+02 FP64/FP32 development and Stage H/I,phase3_screen/broker.py,publish,,12878
+02 FP64/FP32 development and Stage H/I,phase3_screen/registration.json,publish,,30467
+02 FP64/FP32 development and Stage H/I,phase3_screen/registration.sha256,publish,,66
+02 FP64/FP32 development and Stage H/I,phase3_screen/selection.py,publish,,1171
+02 FP64/FP32 development and Stage H/I,phase3_screen/test_screen.py,publish,,2730
+02 FP64/FP32 development and Stage H/I,phase3_transfer/Start.ps1,publish,,3191
+02 FP64/FP32 development and Stage H/I,phase3_transfer/adaptive.py,publish,,1606
+02 FP64/FP32 development and Stage H/I,phase3_transfer/broker.py,publish,,19827
+02 FP64/FP32 development and Stage H/I,phase3_transfer/continuation.json,publish,,10160
+02 FP64/FP32 development and Stage H/I,phase3_transfer/continuation.sha256,publish,,66
+02 FP64/FP32 development and Stage H/I,phase3_transfer/fixtures.py,publish,,4892
+02 FP64/FP32 development and Stage H/I,phase3_transfer/history/broker-v1.py.txt,local,raw/private or historical evidence,14231
+02 FP64/FP32 development and Stage H/I,phase3_transfer/history/broker-v2.diff,local,raw/private or historical evidence,15555
+02 FP64/FP32 development and Stage H/I,phase3_transfer/registration.json,publish,,9673
+02 FP64/FP32 development and Stage H/I,phase3_transfer/registration.sha256,publish,,66
+02 FP64/FP32 development and Stage H/I,phase3_transfer/test_transfer.py,publish,,2925
+03 Stage J policy discovery and recovery,precision_policy_search/Start.ps1,publish,,327
+03 Stage J policy discovery and recovery,precision_policy_search/config.py,publish,,1835
+03 Stage J policy discovery and recovery,precision_policy_search/experiment.py,publish,,6630
+03 Stage J policy discovery and recovery,precision_policy_search/policy.py,publish,,2551
+03 Stage J policy discovery and recovery,precision_policy_search/registration.json,publish,,10146
+03 Stage J policy discovery and recovery,precision_policy_search/registration.sha256,publish,,66
+02 FP64/FP32 development and Stage H/I,stage_c_results/analyze.py,publish,,5735
+02 FP64/FP32 development and Stage H/I,stage_c_results/calls.csv,publish,,109575
+02 FP64/FP32 development and Stage H/I,stage_c_results/cells.csv,publish,,17621
+02 FP64/FP32 development and Stage H/I,stage_c_results/confirmation.pdf,publish,,22588
+02 FP64/FP32 development and Stage H/I,stage_c_results/confirmation.png,publish,,482910
+02 FP64/FP32 development and Stage H/I,stage_c_results/figures.py,publish,,2770
+02 FP64/FP32 development and Stage H/I,stage_c_results/speedups.csv,publish,,533
+02 FP64/FP32 development and Stage H/I,stage_g_results/analyze.py,publish,,6852
+02 FP64/FP32 development and Stage H/I,stage_g_results/calls.csv,publish,,163989
+02 FP64/FP32 development and Stage H/I,stage_g_results/cells.csv,publish,,28390
+02 FP64/FP32 development and Stage H/I,stage_g_results/contrasts.csv,publish,,2229
+02 FP64/FP32 development and Stage H/I,stage_g_results/figures.py,publish,,2772
+02 FP64/FP32 development and Stage H/I,stage_g_results/speedups.csv,publish,,1699
+02 FP64/FP32 development and Stage H/I,stage_g_results/stage-g.pdf,publish,,33599
+02 FP64/FP32 development and Stage H/I,stage_g_results/stage-g.png,publish,,452967
+02 FP64/FP32 development and Stage H/I,stage_h_results/audit.py,publish,,6375
+02 FP64/FP32 development and Stage H/I,stage_h_results/calls.csv,publish,,48510
+02 FP64/FP32 development and Stage H/I,stage_h_results/cells.csv,publish,,7031
+02 FP64/FP32 development and Stage H/I,stage_h_results/cost_replay.csv,publish,,585
+02 FP64/FP32 development and Stage H/I,stage_h_results/cost_replay.py,publish,,1519
+02 FP64/FP32 development and Stage H/I,stage_h_results/figures.py,publish,,3047
+02 FP64/FP32 development and Stage H/I,stage_h_results/speedups.csv,publish,,1874
+02 FP64/FP32 development and Stage H/I,stage_h_results/stage-h.pdf,publish,,33641
+02 FP64/FP32 development and Stage H/I,stage_h_results/stage-h.png,publish,,597937
+02 FP64/FP32 development and Stage H/I,stage_i_results/audit.py,publish,,3288
+02 FP64/FP32 development and Stage H/I,stage_i_results/calls.csv,publish,,19332
+02 FP64/FP32 development and Stage H/I,stage_i_results/figures.py,publish,,3438
+02 FP64/FP32 development and Stage H/I,stage_i_results/memory.csv,publish,,419
+02 FP64/FP32 development and Stage H/I,stage_i_results/operations.csv,publish,,16766
+02 FP64/FP32 development and Stage H/I,stage_i_results/predict.py,publish,,6059
+02 FP64/FP32 development and Stage H/I,stage_i_results/predictions.csv,publish,,1069
+02 FP64/FP32 development and Stage H/I,stage_i_results/snapshots.csv,publish,,22028
+02 FP64/FP32 development and Stage H/I,stage_i_results/stage-i.pdf,publish,,34922
+02 FP64/FP32 development and Stage H/I,stage_i_results/stage-i.png,publish,,419878
+03 Stage J policy discovery and recovery,stage_j_execution/ProposalClient.ps1,publish,,2521
+03 Stage J policy discovery and recovery,stage_j_execution/Start.ps1,publish,,9966
+03 Stage J policy discovery and recovery,stage_j_execution/controller.py,publish,,7066
+03 Stage J policy discovery and recovery,stage_j_execution/dispatch-recovery.json,local,private operational registration,9070
+03 Stage J policy discovery and recovery,stage_j_execution/dispatch-recovery.sha256,publish,,66
+03 Stage J policy discovery and recovery,stage_j_execution/dispatch.py,publish,,9995
+03 Stage J policy discovery and recovery,stage_j_execution/history/ProposalClient.ps1.v1.txt,local,raw/private or historical evidence,680
+03 Stage J policy discovery and recovery,stage_j_execution/history/Start.ps1.v1.txt,local,raw/private or historical evidence,7023
+03 Stage J policy discovery and recovery,stage_j_execution/history/Start.ps1.v2.txt,local,raw/private or historical evidence,8892
+03 Stage J policy discovery and recovery,stage_j_execution/history/Start.ps1.v3.txt,local,raw/private or historical evidence,9557
+03 Stage J policy discovery and recovery,stage_j_execution/history/dispatch.py.v2.txt,local,raw/private or historical evidence,8173
+03 Stage J policy discovery and recovery,stage_j_execution/history/live.py.v1.txt,local,raw/private or historical evidence,14531
+03 Stage J policy discovery and recovery,stage_j_execution/history/live.py.v2.txt,local,raw/private or historical evidence,19955
+03 Stage J policy discovery and recovery,stage_j_execution/history/live.py.v3.txt,local,raw/private or historical evidence,27856
+03 Stage J policy discovery and recovery,stage_j_execution/history/proposal.py.v1.txt,local,raw/private or historical evidence,4422
+03 Stage J policy discovery and recovery,stage_j_execution/live.py,publish,,28960
+03 Stage J policy discovery and recovery,stage_j_execution/proposal.py,publish,,5099
+03 Stage J policy discovery and recovery,stage_j_execution/recovery.json,local,private operational registration,6166
+03 Stage J policy discovery and recovery,stage_j_execution/recovery.sha256,publish,,66
+03 Stage J policy discovery and recovery,stage_j_execution/registration.json,publish,,5522
+03 Stage J policy discovery and recovery,stage_j_execution/registration.sha256,publish,,66
+03 Stage J policy discovery and recovery,stage_j_final/Resume-Final.ps1,publish,,4931
+03 Stage J policy discovery and recovery,stage_j_final/audit.py,publish,,7556
+03 Stage J policy discovery and recovery,stage_j_final/batches.py,publish,,7843
+03 Stage J policy discovery and recovery,stage_j_final/inputs.py,publish,,5092
+03 Stage J policy discovery and recovery,stage_j_final/registration.json,publish,,7518
+03 Stage J policy discovery and recovery,stage_j_final/run.py,publish,,8596
+03 Stage J policy discovery and recovery,stage_j_holdout/Start.ps1,publish,,317
+03 Stage J policy discovery and recovery,stage_j_holdout/payload.py,publish,,2939
+03 Stage J policy discovery and recovery,stage_j_holdout/prepare.py,publish,,4909
+03 Stage J policy discovery and recovery,stage_j_holdout/profiles.py,publish,,3719
+03 Stage J policy discovery and recovery,stage_j_holdout/readiness.json,local,private operational registration,6443
+03 Stage J policy discovery and recovery,stage_j_reconcile/audit.py,local,private path or field,8757
+03 Stage J policy discovery and recovery,stage_j_reconcile/interrupted_forensic.csv,local,raw/private or historical evidence,956
+03 Stage J policy discovery and recovery,stage_j_reconcile/registration.json,publish,,7520
+03 Stage J policy discovery and recovery,stage_j_reconcile/state.py,publish,,6830
+03 Stage J policy discovery and recovery,stage_j_reconcile/verified_calls.csv,local,raw/private or historical evidence,21833
+03 Stage J policy discovery and recovery,stage_j_reconcile/verified_slots.csv,publish,,694
+03 Stage J policy discovery and recovery,stage_j_results/SHA256SUMS,local,Mixed public/private historical inventory,1817
+03 Stage J policy discovery and recovery,stage_j_results/audit.py,publish,,13664
+03 Stage J policy discovery and recovery,stage_j_results/data/aggregate.csv,publish,,2650
+03 Stage J policy discovery and recovery,stage_j_results/data/audit.json,publish,,609
+03 Stage J policy discovery and recovery,stage_j_results/data/development_measured.csv,publish,,52837
+03 Stage J policy discovery and recovery,stage_j_results/data/feedback_inventory.csv,local,raw/private or historical evidence,8352
+03 Stage J policy discovery and recovery,stage_j_results/data/holdout_calls.csv,publish,,61561
+03 Stage J policy discovery and recovery,stage_j_results/data/holdout_comparisons.csv,publish,,20769
+03 Stage J policy discovery and recovery,stage_j_results/data/holdout_eigenpairs.csv,local,raw/private or historical evidence,158686
+03 Stage J policy discovery and recovery,stage_j_results/data/paired.csv,publish,,157
+03 Stage J policy discovery and recovery,stage_j_results/data/slots.csv,publish,,4165
+03 Stage J policy discovery and recovery,stage_j_results/export.py,publish,,7573
+03 Stage J policy discovery and recovery,stage_j_results/figures.py,publish,,6049
+03 Stage J policy discovery and recovery,stage_j_results/figures/holdout-performance-and-accuracy.pdf,publish,,44079
+03 Stage J policy discovery and recovery,stage_j_results/figures/holdout-performance-and-accuracy.png,publish,,341683
+03 Stage J policy discovery and recovery,stage_j_results/figures/search-trajectories.pdf,publish,,25176
+03 Stage J policy discovery and recovery,stage_j_results/figures/search-trajectories.png,publish,,325659
+04 Stage K portable runner and audited results,stage_k/bootstrap.sh,publish,,644
+04 Stage K portable runner and audited results,stage_k/common.py,publish,,2459
+04 Stage K portable runner and audited results,stage_k/fixtures.py,publish,,3288
+04 Stage K portable runner and audited results,stage_k/frozen.py,publish,,1989
+04 Stage K portable runner and audited results,stage_k/lock.py,publish,,368
+04 Stage K portable runner and audited results,stage_k/model.py,publish,,1033
+04 Stage K portable runner and audited results,stage_k/nvidia_payloads.json,publish,,802
+04 Stage K portable runner and audited results,stage_k/package.py,publish,,1684
+04 Stage K portable runner and audited results,stage_k/plans.py,publish,,3967
+04 Stage K portable runner and audited results,stage_k/render.py,publish,,2932
+04 Stage K portable runner and audited results,stage_k/run.py,publish,,13744
+04 Stage K portable runner and audited results,stage_k/staging.py,publish,,884
+04 Stage K portable runner and audited results,stage_k/test_stage_k.py,publish,,1843
+04 Stage K portable runner and audited results,stage_k_cloud_analysis/audit.py,publish,,3448
+04 Stage K portable runner and audited results,stage_k_cloud_analysis/contrasts.py,publish,,2346
+04 Stage K portable runner and audited results,stage_k_cloud_analysis/core.py,publish,,7931
+04 Stage K portable runner and audited results,stage_k_cloud_analysis/data/backup.json,publish,,568
+04 Stage K portable runner and audited results,stage_k_cloud_analysis/data/calls.csv,publish,,28850
+04 Stage K portable runner and audited results,stage_k_cloud_analysis/data/cloud-comparison.pdf,publish,,20899
+04 Stage K portable runner and audited results,stage_k_cloud_analysis/data/cloud-comparison.png,publish,,229014
+04 Stage K portable runner and audited results,stage_k_cloud_analysis/data/cloud-forecasts.pdf,publish,,17545
+04 Stage K portable runner and audited results,stage_k_cloud_analysis/data/cloud-forecasts.png,publish,,157303
+04 Stage K portable runner and audited results,stage_k_cloud_analysis/data/fixtures.csv,publish,,643
+04 Stage K portable runner and audited results,stage_k_cloud_analysis/data/forecasts.csv,publish,,3008
+04 Stage K portable runner and audited results,stage_k_cloud_analysis/data/matched_platforms.csv,publish,,1515
+04 Stage K portable runner and audited results,stage_k_cloud_analysis/data/provenance.json,publish,,2785
+04 Stage K portable runner and audited results,stage_k_cloud_analysis/data/summary.csv,publish,,7713
+04 Stage K portable runner and audited results,stage_k_cloud_analysis/figures.py,publish,,1388
+04 Stage K portable runner and audited results,stage_k_local_analysis/audit.py,publish,,7827
+04 Stage K portable runner and audited results,stage_k_local_analysis/cloud_plan.py,publish,,1180
+04 Stage K portable runner and audited results,stage_k_local_analysis/data/calls.csv,publish,,12949
+04 Stage K portable runner and audited results,stage_k_local_analysis/data/forecasts.csv,publish,,700
+04 Stage K portable runner and audited results,stage_k_local_analysis/data/local-comparison.pdf,publish,,17700
+04 Stage K portable runner and audited results,stage_k_local_analysis/data/local-comparison.png,publish,,120140
+04 Stage K portable runner and audited results,stage_k_local_analysis/data/provenance.json,publish,,1386
+04 Stage K portable runner and audited results,stage_k_local_analysis/data/summary.csv,publish,,3607
+05 Stage L controlled calibration,stage_l/checkpoint.py,publish,,2638
+05 Stage L controlled calibration,stage_l/design.py,publish,,6548
+05 Stage L controlled calibration,stage_l/package.py,publish,,1057
+05 Stage L controlled calibration,stage_l/run.py,publish,,14462
+05 Stage L controlled calibration,stage_l/test_stage_l.py,publish,,2322
+02 FP64/FP32 development and Stage H/I,stage_p_results/RESULTS.md,publish,,9633
+02 FP64/FP32 development and Stage H/I,stage_p_results/attribution.pdf,publish,,31286
+02 FP64/FP32 development and Stage H/I,stage_p_results/attribution.png,publish,,345674
+02 FP64/FP32 development and Stage H/I,stage_p_results/audit.py,publish,,5044
+02 FP64/FP32 development and Stage H/I,stage_p_results/calls.csv,publish,,11746
+02 FP64/FP32 development and Stage H/I,stage_p_results/figures.py,publish,,4217
+02 FP64/FP32 development and Stage H/I,stage_p_results/products.csv,publish,,185474
+02 FP64/FP32 development and Stage H/I,stage_p_results/profile.pdf,publish,,29121
+02 FP64/FP32 development and Stage H/I,stage_p_results/profile.png,publish,,320704
+02 FP64/FP32 development and Stage H/I,stage_p_results/summary.csv,publish,,4008
+02 FP64/FP32 development and Stage H/I,stage_s_results/analyze.py,publish,,3884
+02 FP64/FP32 development and Stage H/I,stage_s_results/audit.py,publish,,4009
+02 FP64/FP32 development and Stage H/I,stage_s_results/calls.csv,publish,,392855
+02 FP64/FP32 development and Stage H/I,stage_s_results/cells.csv,publish,,70852
+02 FP64/FP32 development and Stage H/I,stage_s_results/crossover.csv,publish,,1109
+02 FP64/FP32 development and Stage H/I,stage_s_results/figures.py,publish,,5620
+02 FP64/FP32 development and Stage H/I,stage_s_results/history.csv,publish,,643584
+02 FP64/FP32 development and Stage H/I,stage_s_results/performance.pdf,publish,,37400
+02 FP64/FP32 development and Stage H/I,stage_s_results/performance.png,publish,,672141
+02 FP64/FP32 development and Stage H/I,stage_s_results/prefix.py,publish,,1644
+02 FP64/FP32 development and Stage H/I,stage_s_results/reliability.pdf,publish,,46041
+02 FP64/FP32 development and Stage H/I,stage_s_results/reliability.png,publish,,547448
+02 FP64/FP32 development and Stage H/I,stage_s_results/sensitivity.csv,publish,,1798
+02 FP64/FP32 development and Stage H/I,stage_s_results/sensitivity.py,publish,,827
+02 FP64/FP32 development and Stage H/I,stage_s_results/speedups.csv,publish,,3029
+02 FP64/FP32 development and Stage H/I,stage_s_results/switching.pdf,publish,,40362
+02 FP64/FP32 development and Stage H/I,stage_s_results/switching.png,publish,,867321
+06 Research storage and checkpoint,storage_checkpoint/Copy-Archives.ps1,publish,,2386
+06 Research storage and checkpoint,storage_checkpoint/Get-ArchiveRoot.ps1,publish,,888
+06 Research storage and checkpoint,storage_checkpoint/amd-proposed-files.csv,publish,,2238
+06 Research storage and checkpoint,storage_checkpoint/publication-review.csv,publish,,32169
+06 Research storage and checkpoint,storage_checkpoint/publication.py,publish,,2494
+06 Research storage and checkpoint,storage_checkpoint/review.py,publish,,4024
+06 Research storage and checkpoint,storage_checkpoint/stage-l-pins/3060ti-2048.json,publish,,623
+06 Research storage and checkpoint,storage_checkpoint/stage-l-pins/3060ti-8192.json,publish,,618
+06 Research storage and checkpoint,storage_checkpoint/stage-l-pins/fixture-pins.json,publish,,652
+06 Research storage and checkpoint,storage_checkpoint/stage-l-pins/frozen-cloud.json,publish,,231
+06 Research storage and checkpoint,storage_checkpoint/stage-l-pins/frozen-local.json,publish,,239
+08 Phase 1 progress and assisted review,tests/test_campaign_progress.py,publish,,1933
+08 Phase 1 progress and assisted review,tests/test_campaign_review_queue.py,publish,,2741
+08 Phase 1 progress and assisted review,tests/test_candidate_screen.py,publish,,5389
+02 FP64/FP32 development and Stage H/I,tests/test_phase3_calibrate.py,publish,,6077
+02 FP64/FP32 development and Stage H/I,tests/test_phase3_transfer_recovery.py,publish,,4803
+03 Stage J policy discovery and recovery,tests/test_precision_policy_config.py,publish,,1035
+03 Stage J policy discovery and recovery,tests/test_precision_stage_j.py,publish,,5950
+03 Stage J policy discovery and recovery,tests/test_stage_j_dispatch_recovery.py,publish,,4670
+03 Stage J policy discovery and recovery,tests/test_stage_j_final.py,publish,,11707
+03 Stage J policy discovery and recovery,tests/test_stage_j_interruption.py,publish,,969
+03 Stage J policy discovery and recovery,tests/test_stage_j_live.py,publish,,5111
+03 Stage J policy discovery and recovery,tests/test_stage_j_proposal_transport.py,publish,,6207

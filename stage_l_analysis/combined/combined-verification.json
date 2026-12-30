@@ -1,0 +1,22 @@
+{
+  "archive": "8360a6d48e492efe9e74f9ad343436ac646237959b9ee418501aa2eecb8bc5da",
+  "fixture_manifest": "739ad2055d95417a7918eed7c870f00356b4381d7298a9ce2b43deb7b18ff2bf",
+  "local_plan": "e14c8fb4a69bf155e95d2b8a9a709083149a4dce9e5b1fb5819aada0e27ed6ac",
+  "outcomes": {
+    "cloud": {
+      "VALID": 256
+    },
+    "local": {
+      "VALID": 256
+    }
+  },
+  "profiles": {
+    "3060ti-2048.json": "5d7df36b4c5af4419adf8b1e58266908ba81dba21ba455b2f7b21cbfcfbd58d2",
+    "3060ti-8192.json": "2c3eab178f3bf4c8a3a0df802d9ca3e77a1eefeab3206546a25e2636239d1ff6",
+    "3090-2048.json": "7cc48c1de8528cdb5dcdf4f9426defd64dea30d93233f4c97ef69858ecc86f45",
+    "3090-8192.json": "fa1daaa7eac5c81416bc6f241a4ea9cfefae091a0ad02f4c5c12f4a3664ffc7f",
+    "frozen-cloud.json": "a6cc34788f707f927e014771d2145f8baddfbcf42ccd5242515ef00e66b01dca",
+    "frozen-local.json": "e9f80fbfce8cf71462a9475df999303cdad0ecfeb134896cb6e8a4e0a8b28c16"
+  },
+  "slots": 512
+}

@@ -1,0 +1,13 @@
+metric,factor,passed,total
+backward,0.1,0,252
+backward,1,252,252
+backward,10,252,252
+relative_eigen_error,0.1,252,252
+relative_eigen_error,1,252,252
+relative_eigen_error,10,252,252
+orth,0.1,252,252
+orth,1,252,252
+orth,10,252,252
+angle,0.1,252,252
+angle,1,252,252
+angle,10,252,252

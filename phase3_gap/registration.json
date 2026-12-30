@@ -1,0 +1,533 @@
+{
+  "runtime": "80722802e9e80407589fa99b57c59fbed36d148874fcbe7a4aa7cf0d317f812e",
+  "validators": {
+    "ai_lobpcg\\broker.py": "ddc723e99893f2bec2fd17fabf3e08272772aca132341b03e6a0d0ceff8bd38b",
+    "gpu_application\\analyze_dense.py": "830c5e8ba91e198c00b53ddf912e7b8010c2e41049765d0f0b58d14d46bb07d3",
+    "gpu_application\\audit_checkpoint.py": "98e7128c4c246c8e1136ccb5fa0f955e60d9b0358cd2fc7f72570c351d015421",
+    "gpu_application\\continuation.py": "4446334aa53810f18c2a09e00ca71a9a7dcfe32d489d341628df77b68b28a9e0",
+    "gpu_application\\dataset.py": "abfaaf886ea9d6c547cb03e6c63b7a3b3a1cc3b699d1aceed8976336734e4b57",
+    "gpu_application\\fixtures.py": "67b688a2f5ab4d3c8bfb48d030b01a881d327999bcd6e8f761682a9ba3a2df16",
+    "gpu_application\\profile_dense.py": "84e69a8abe87aa3f6a18d5f33d6f94c889892d6eacd032d2b70b1b23416e3985",
+    "gpu_application\\profile_grid.py": "b27e49fccabad02aa19daa63c7d13e129347b3609d48ede8aaa25e2823cb7f2b",
+    "gpu_application\\run.py": "1c370b4e3ebbdcb518a40c27d17a5c8786b89f3a91825662209db967c81869e8",
+    "gpu_autotune\\dataset.py": "79b01223f9c43a7631262e8e6077c1a41024c6449224fe747608e876756498cb",
+    "gpu_autotune\\plan.py": "ff14ec8046f47ec80694b7a497e7ea1a96379e7acee3b946992407eb370846c6",
+    "gpu_autotune\\run.py": "20876287f53e1040cca416149b60a508a4932b525d5fb50ef0fcc357bb60e88d",
+    "gpu_baseline\\benchmark.json": "b62ed82bce9b63479e9dbe4165ef7d2247ba265207b94b0338419663e329860f",
+    "gpu_convergence\\analysis.py": "8b38ef4ff4abd7dd0abdecaa4e1c3d1754ed94e863599aac346d09fdf22db2ca",
+    "gpu_convergence\\run.py": "d1b0eec21314a4170f02837d01c0ed976d92a81f2d0e2899d6cf9871ee178283",
+    "gpu_performance\\cases.py": "4b8277f394df7164df2fa1d6726b1b9243adf2b8e2378113ef123a85fb9ce476",
+    "gpu_performance\\run.py": "2f77a0dc4b68e046c64f8d615be9f02627c284b9c0677af631e9742c4d543f68",
+    "validation\\backward_error.py": "7c638f3883da4441d67f7a90de94c7f0bfa7d5c01583b68c890e1efb23312b8f",
+    "validation\\eigenpair_checks.py": "f13774932e2485b874aab7e82a6e65d0690e7329dbf6887d460e5a52a69b932e"
+  },
+  "parent": "c467e0686a7e37cd4f3993b574e6528139633b72dcbd40725f3175a74f80e753",
+  "confirmation_sha256": "d2dfe4a872118bd8c184090df8abc3f4b5b2ba963ee4354a786bcf56f11d354a",
+  "hashes": {
+    "phase3_profile\\trace.py": "80d15b29c814c607d51bbea80284c9424a90fc326bef0e1fb7b187fd86cc4d79",
+    "phase3_screen\\adapter.py": "a99c879108aea86479c83a01713bfddac73a3c401d8c35e5da94498920bb8eec",
+    "phase3_screen\\broker.py": "568fe68a1141d43b9455a4e4b7d78f917aefeedde7bce114df63606dd286095d",
+    "phase3_screen\\selection.py": "11df8be5829a1cbbe98af0579b7db7c5d0040c661e9768513af95784a05e528f",
+    "phase3_screen\\test_screen.py": "93c6cdc0cca2103cf289ee2aebaa4ea03425b1e4449a77bc43786124fea4dc9c",
+    "phase3_screen\\Start.ps1": "4bf113ff22a1266842727762a24cbe9aaa0203544cf8f420309c6d4ecb20bde3",
+    "phase3_review\\design.json": "1633b8b03e7c82215cdc05c391f3dcf395d99128c8875dead2ea99fa1424502f",
+    "phase3_review\\prepare.py": "9f009c847870344e7de1d906ab04d567ea04ac1379cd36bfd6c486170ac21532",
+    "phase3_review\\policies.py": "77e10b5f8aaf777b56eb68fc563aff7962057f5e75b3eac6e957e763cc9af57e",
+    "phase3_review\\profile_payload.py": "77d545b4823363e2ee34e1f3c70e6d3748fb1200ac36ef56fa5b37ef998ad8e0",
+    "phase3_mixed_precision\\study.py": "e07e930e17464c6cb11291bf687727058e3e14f6ae8fb693eb3e866fe175d9cb",
+    "phase3_mixed_precision\\config.json": "6e88393afe7bc59e1683da83655fab4ea07892108203f729f5021e30dc7c4fc3",
+    "phase3_mixed_precision\\engine.py": "1e3715b3e429707f4c2d34a9997e23a5dc2ff4b478dd1025f3bc3108001e9ee9",
+    "phase2\\run.py": "95a897c5f994643e467c353e953644ab88e09a45a53b71aefd5dc70e7dfbcd03",
+    "ai_lobpcg\\vendor\\solver.py": "a26a20a42eab31cf2fedbbe70a94bb90249941d50965c24348775df0a754bff2",
+    "ai_lobpcg\\vendor\\source.json": "33e6bac7a08a6eb46f52b6ff83c8f432a430335e35a20af0a89a799bfb5599c4",
+    "ai_lobpcg\\Start-ResearchSession.ps1": "eda77b01d5406bcead1835dbe4f0eba623bfe7394127a005cfb2c47439af0118",
+    "ai_lobpcg\\restricted.py": "152a02ead68f5c1158cd779e9f5495eef6e5aa62dfd93357427d6bbd994216dc",
+    "ai_lobpcg\\Start-RestrictedWorker.ps1": "b560ba692690f39042ebf72007ec3df66ac38fe998f46cd304121b302a16b435",
+    "ai_lobpcg\\worker.py": "93d7c7c9c4420f98872bdbea99afcd1fdaa28fcf4f849059afbdcba6ca64121c",
+    "ai_lobpcg\\runtime_integrity.py": "e5f4fedc76600ef5db9bff245e5a31b24d31e83d2fe56dad62d7437165ff706f",
+    "phase3_confirm\\broker.py": "cd966316cd78458ccc84853545ad8be67a1562f0cc06a5572b8a10fd42b4d8b8",
+    "phase3_confirm\\summary.py": "f12a08cb0afc42fffbbe6a79812e382c7f5ffc0b958fd8c7066f1dccad9090c5",
+    "phase3_confirm\\test_confirm.py": "9ad9e81aaf9617bae628fdb96f534e6d1efeb7d0b92433665fec78320891c6eb",
+    "phase3_confirm\\Start.ps1": "c39fbe27f18ee564785a1c56824a7b970467ef63ad63413711195c0129276f1d",
+    "STAGE_C_CONFIRMATION_PROTOCOL.md": "02ffb059bba41fc4f826a3b96a36f8b37470bf8b276df4f8692e9378583b439d",
+    "phase3_gap\\broker.py": "b5816214a5d850270fdb1bb4c2b5aa7d80f054873207e65abd3dd2fd986fae5b",
+    "phase3_gap\\fixtures.py": "57b62fcb7cf00807706badd37987aa1a2b48c744667a3c467b64446d39468571",
+    "phase3_gap\\policy.py": "3ed1cf99e72f6b9208f9917ce71a96328baf59bb06f56cef3230bb0297ea4394",
+    "phase3_gap\\test_gap.py": "2f1f020f7195f16cbc27c675c92d698d31ba3ad1061962bf6053eb50667d24f7",
+    "phase3_gap\\Start.ps1": "aeea15484c42d1abef17627454ddc0089aef56ae9bcf4b6d835abef3556be31c",
+    "STAGE_G_TARGETED_PROTOCOL.md": "d1c787f8a9205a72a7ce587e2ae4d6260c1f6b2f54748802870d6f5a9c1bba77"
+  },
+  "jobs": [
+    {
+      "n": 4096,
+      "case": "local",
+      "orientation": 6501,
+      "seed": 6601,
+      "mode": "M3d"
+    },
+    {
+      "n": 4096,
+      "case": "local",
+      "orientation": 6501,
+      "seed": 6601,
+      "mode": "F17"
+    },
+    {
+      "n": 4096,
+      "case": "local",
+      "orientation": 6501,
+      "seed": 6601,
+      "mode": "F25"
+    },
+    {
+      "n": 4096,
+      "case": "local",
+      "orientation": 6501,
+      "seed": 6601,
+      "mode": "M0"
+    },
+    {
+      "n": 4096,
+      "case": "local",
+      "orientation": 6502,
+      "seed": 6602,
+      "mode": "M0"
+    },
+    {
+      "n": 4096,
+      "case": "local",
+      "orientation": 6502,
+      "seed": 6602,
+      "mode": "F25"
+    },
+    {
+      "n": 4096,
+      "case": "local",
+      "orientation": 6502,
+      "seed": 6602,
+      "mode": "F17"
+    },
+    {
+      "n": 4096,
+      "case": "local",
+      "orientation": 6502,
+      "seed": 6602,
+      "mode": "M3d"
+    },
+    {
+      "n": 4096,
+      "case": "local",
+      "orientation": 6501,
+      "seed": 6602,
+      "mode": "M3d"
+    },
+    {
+      "n": 4096,
+      "case": "local",
+      "orientation": 6501,
+      "seed": 6602,
+      "mode": "F17"
+    },
+    {
+      "n": 4096,
+      "case": "local",
+      "orientation": 6501,
+      "seed": 6602,
+      "mode": "F25"
+    },
+    {
+      "n": 4096,
+      "case": "local",
+      "orientation": 6501,
+      "seed": 6602,
+      "mode": "M0"
+    },
+    {
+      "n": 4096,
+      "case": "local",
+      "orientation": 6502,
+      "seed": 6601,
+      "mode": "M0"
+    },
+    {
+      "n": 4096,
+      "case": "local",
+      "orientation": 6502,
+      "seed": 6601,
+      "mode": "F25"
+    },
+    {
+      "n": 4096,
+      "case": "local",
+      "orientation": 6502,
+      "seed": 6601,
+      "mode": "F17"
+    },
+    {
+      "n": 4096,
+      "case": "local",
+      "orientation": 6502,
+      "seed": 6601,
+      "mode": "M3d"
+    },
+    {
+      "n": 4096,
+      "case": "aligned",
+      "orientation": 6501,
+      "seed": 6601,
+      "mode": "F17"
+    },
+    {
+      "n": 4096,
+      "case": "aligned",
+      "orientation": 6501,
+      "seed": 6601,
+      "mode": "F25"
+    },
+    {
+      "n": 4096,
+      "case": "aligned",
+      "orientation": 6501,
+      "seed": 6601,
+      "mode": "M3d"
+    },
+    {
+      "n": 4096,
+      "case": "aligned",
+      "orientation": 6501,
+      "seed": 6601,
+      "mode": "M0"
+    },
+    {
+      "n": 4096,
+      "case": "aligned",
+      "orientation": 6502,
+      "seed": 6602,
+      "mode": "M0"
+    },
+    {
+      "n": 4096,
+      "case": "aligned",
+      "orientation": 6502,
+      "seed": 6602,
+      "mode": "M3d"
+    },
+    {
+      "n": 4096,
+      "case": "aligned",
+      "orientation": 6502,
+      "seed": 6602,
+      "mode": "F25"
+    },
+    {
+      "n": 4096,
+      "case": "aligned",
+      "orientation": 6502,
+      "seed": 6602,
+      "mode": "F17"
+    },
+    {
+      "n": 4096,
+      "case": "wide",
+      "orientation": 6501,
+      "seed": 6601,
+      "mode": "F25"
+    },
+    {
+      "n": 4096,
+      "case": "wide",
+      "orientation": 6501,
+      "seed": 6601,
+      "mode": "M3d"
+    },
+    {
+      "n": 4096,
+      "case": "wide",
+      "orientation": 6501,
+      "seed": 6601,
+      "mode": "M0"
+    },
+    {
+      "n": 4096,
+      "case": "wide",
+      "orientation": 6501,
+      "seed": 6601,
+      "mode": "F17"
+    },
+    {
+      "n": 4096,
+      "case": "wide",
+      "orientation": 6502,
+      "seed": 6602,
+      "mode": "F17"
+    },
+    {
+      "n": 4096,
+      "case": "wide",
+      "orientation": 6502,
+      "seed": 6602,
+      "mode": "M0"
+    },
+    {
+      "n": 4096,
+      "case": "wide",
+      "orientation": 6502,
+      "seed": 6602,
+      "mode": "M3d"
+    },
+    {
+      "n": 4096,
+      "case": "wide",
+      "orientation": 6502,
+      "seed": 6602,
+      "mode": "F25"
+    },
+    {
+      "n": 4096,
+      "case": "wide",
+      "orientation": 6501,
+      "seed": 6602,
+      "mode": "F25"
+    },
+    {
+      "n": 4096,
+      "case": "wide",
+      "orientation": 6501,
+      "seed": 6602,
+      "mode": "M3d"
+    },
+    {
+      "n": 4096,
+      "case": "wide",
+      "orientation": 6501,
+      "seed": 6602,
+      "mode": "M0"
+    },
+    {
+      "n": 4096,
+      "case": "wide",
+      "orientation": 6501,
+      "seed": 6602,
+      "mode": "F17"
+    },
+    {
+      "n": 4096,
+      "case": "wide",
+      "orientation": 6502,
+      "seed": 6601,
+      "mode": "F17"
+    },
+    {
+      "n": 4096,
+      "case": "wide",
+      "orientation": 6502,
+      "seed": 6601,
+      "mode": "M0"
+    },
+    {
+      "n": 4096,
+      "case": "wide",
+      "orientation": 6502,
+      "seed": 6601,
+      "mode": "M3d"
+    },
+    {
+      "n": 4096,
+      "case": "wide",
+      "orientation": 6502,
+      "seed": 6601,
+      "mode": "F25"
+    },
+    {
+      "n": 4096,
+      "case": "target",
+      "orientation": 6501,
+      "seed": 6601,
+      "mode": "M3d"
+    },
+    {
+      "n": 4096,
+      "case": "target",
+      "orientation": 6501,
+      "seed": 6601,
+      "mode": "F17"
+    },
+    {
+      "n": 4096,
+      "case": "target",
+      "orientation": 6501,
+      "seed": 6601,
+      "mode": "M0"
+    },
+    {
+      "n": 4096,
+      "case": "target",
+      "orientation": 6501,
+      "seed": 6601,
+      "mode": "F25"
+    },
+    {
+      "n": 4096,
+      "case": "target",
+      "orientation": 6502,
+      "seed": 6602,
+      "mode": "F25"
+    },
+    {
+      "n": 4096,
+      "case": "target",
+      "orientation": 6502,
+      "seed": 6602,
+      "mode": "M0"
+    },
+    {
+      "n": 4096,
+      "case": "target",
+      "orientation": 6502,
+      "seed": 6602,
+      "mode": "F17"
+    },
+    {
+      "n": 4096,
+      "case": "target",
+      "orientation": 6502,
+      "seed": 6602,
+      "mode": "M3d"
+    },
+    {
+      "n": 4096,
+      "case": "tail",
+      "orientation": 6501,
+      "seed": 6601,
+      "mode": "M3d"
+    },
+    {
+      "n": 4096,
+      "case": "tail",
+      "orientation": 6501,
+      "seed": 6601,
+      "mode": "M0"
+    },
+    {
+      "n": 4096,
+      "case": "tail",
+      "orientation": 6501,
+      "seed": 6601,
+      "mode": "F17"
+    },
+    {
+      "n": 4096,
+      "case": "tail",
+      "orientation": 6501,
+      "seed": 6601,
+      "mode": "F25"
+    },
+    {
+      "n": 4096,
+      "case": "tail",
+      "orientation": 6502,
+      "seed": 6602,
+      "mode": "F25"
+    },
+    {
+      "n": 4096,
+      "case": "tail",
+      "orientation": 6502,
+      "seed": 6602,
+      "mode": "F17"
+    },
+    {
+      "n": 4096,
+      "case": "tail",
+      "orientation": 6502,
+      "seed": 6602,
+      "mode": "M0"
+    },
+    {
+      "n": 4096,
+      "case": "tail",
+      "orientation": 6502,
+      "seed": 6602,
+      "mode": "M3d"
+    },
+    {
+      "n": 4096,
+      "case": "effective",
+      "orientation": 6501,
+      "seed": 6601,
+      "mode": "M3d"
+    },
+    {
+      "n": 4096,
+      "case": "effective",
+      "orientation": 6501,
+      "seed": 6601,
+      "mode": "M0"
+    },
+    {
+      "n": 4096,
+      "case": "effective",
+      "orientation": 6501,
+      "seed": 6601,
+      "mode": "F17"
+    },
+    {
+      "n": 4096,
+      "case": "effective",
+      "orientation": 6501,
+      "seed": 6601,
+      "mode": "F25"
+    },
+    {
+      "n": 4096,
+      "case": "effective",
+      "orientation": 6502,
+      "seed": 6602,
+      "mode": "F25"
+    },
+    {
+      "n": 4096,
+      "case": "effective",
+      "orientation": 6502,
+      "seed": 6602,
+      "mode": "F17"
+    },
+    {
+      "n": 4096,
+      "case": "effective",
+      "orientation": 6502,
+      "seed": 6602,
+      "mode": "M0"
+    },
+    {
+      "n": 4096,
+      "case": "effective",
+      "orientation": 6502,
+      "seed": 6602,
+      "mode": "M3d"
+    }
+  ],
+  "payloads": {
+    "M0": "7e1f9183626cd26b05c77335e1ae3f11f93bf99ba1c94c9cdf16923d87388fca",
+    "F17": "85c38ce07234127a414f5081e9bece19a2ae134f13ec2a308b68b204c7174de7",
+    "F25": "1a76602d65f94af492278f6548dad353a4be5abd56f0392941a5d794e76fb627",
+    "M3d": "03f035ad707f458a8ffbdd8ac662a58244fa034c6694741fc08637b8643628f3"
+  },
+  "calls": [
+    "warmup",
+    "measured",
+    "measured",
+    "measured"
+  ],
+  "k": 8,
+  "width": 13,
+  "seconds": 300,
+  "cap": 900,
+  "tol": 5e-09,
+  "gates": [
+    1e-07,
+    1e-05,
+    1e-08
+  ],
+  "analysis": "See STAGE_G_TARGETED_PROTOCOL.md"
+}

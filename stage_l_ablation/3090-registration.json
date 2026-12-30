@@ -1,0 +1,18 @@
+{
+  "batches": 24,
+  "fixture_pins_sha256": "739ad2055d95417a7918eed7c870f00356b4381d7298a9ce2b43deb7b18ff2bf",
+  "hardware": "3090",
+  "plan_sha256": "a31a2842d056c78cdc13a01a84aff79705a4b58f0bb8b3463ff97ae20f7c0acb",
+  "prior": {
+    "baseline": 40,
+    "finish17": 31,
+    "rho": 0.6147580148959619
+  },
+  "profiles": {
+    "3060ti-2048": "5d7df36b4c5af4419adf8b1e58266908ba81dba21ba455b2f7b21cbfcfbd58d2",
+    "3060ti-8192": "2c3eab178f3bf4c8a3a0df802d9ca3e77a1eefeab3206546a25e2636239d1ff6",
+    "3090-2048": "7cc48c1de8528cdb5dcdf4f9426defd64dea30d93233f4c97ef69858ecc86f45",
+    "3090-8192": "fa1daaa7eac5c81416bc6f241a4ea9cfefae091a0ad02f4c5c12f4a3664ffc7f"
+  },
+  "slots": 96
+}

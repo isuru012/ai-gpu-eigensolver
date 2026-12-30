@@ -1,0 +1,58 @@
+{
+  "bundle_sha256": "cadcec6aea650349a96fb805dd3d7db9c35baf36eec3562349efbbeaaffc0780",
+  "checkpoint_files": 553,
+  "checkpoint_sha256": "c752f61dd67533645deef281bb810b09c21c4e4b0a7406d800cc7e2ff746a6ff",
+  "cost_counts": {
+    "VALID": 96
+  },
+  "cost_registration": {
+    "batches": 24,
+    "fixture_pins_sha256": "739ad2055d95417a7918eed7c870f00356b4381d7298a9ce2b43deb7b18ff2bf",
+    "hardware": "3090",
+    "plan_sha256": "a31a2842d056c78cdc13a01a84aff79705a4b58f0bb8b3463ff97ae20f7c0acb",
+    "prior": {
+      "baseline": 40,
+      "finish17": 31,
+      "rho": 0.6147580148959619
+    },
+    "profiles": {
+      "3060ti-2048": "5d7df36b4c5af4419adf8b1e58266908ba81dba21ba455b2f7b21cbfcfbd58d2",
+      "3060ti-8192": "2c3eab178f3bf4c8a3a0df802d9ca3e77a1eefeab3206546a25e2636239d1ff6",
+      "3090-2048": "7cc48c1de8528cdb5dcdf4f9426defd64dea30d93233f4c97ef69858ecc86f45",
+      "3090-8192": "fa1daaa7eac5c81416bc6f241a4ea9cfefae091a0ad02f4c5c12f4a3664ffc7f"
+    },
+    "slots": 96
+  },
+  "cuda": "12.6",
+  "environment": {
+    "freeze.txt": "70bb5944708b920d85be6547962a57cbb623ad0fa2eda9a04c8229416708e7b8",
+    "numerical.json": "847ccd738adf13b313eb7b500c5806c55070852ed4cdf11db6ac46718552ac35",
+    "nvidia-smi.txt": "3133761fadf83227b9e3233aecf746e3437b658215b2b3d58ce02782cfb19b0e",
+    "operational-files-20261230T043155Z.sha256": "2fe4ccf854168a78a0c04e72788a5239c078cbea352af001e4f85146f3aecbb7",
+    "torch.json": "9b5826916ec749234e56e89cc54530f36153fa4e9389029fc9cf976c68b51187"
+  },
+  "fixture_index_sha256": "739ad2055d95417a7918eed7c870f00356b4381d7298a9ce2b43deb7b18ff2bf",
+  "operations": {
+    "stage_l_ablation/Run-CloudLocal.sh": "456611f92146028d0cd1e33c27b1227884dee915c0c6a442d296419641b607d8",
+    "stage_l_ablation/cloud_checkpoint.py": "9bfe6c586b64fcc230139039929f3beb4af1440f5098c6a67810e08bf9933810"
+  },
+  "python": "3.12.3",
+  "revision": "70d99e998b4955e0049d13a98d77ae1b14db1f45",
+  "source_manifest_sha256": "b1e11d3b1495b7386b35ac3e11d69a0e68a65dbe5b2a8cf80363ca71b50ee7be",
+  "sparse_counts": {
+    "VALID": 32
+  },
+  "sparse_registration": {
+    "batches": 8,
+    "calls": 32,
+    "design_sha256": "f987b832e05e3996d18e456efb18b92191ce0c73ed2ac15fa4f8f977240cd45a",
+    "fixture_pins": {
+      "sparse-check": "016a548ca99410c1c16dd7510c026703ca2caff12d24eb47b4a90a71dc8eaa6d",
+      "sparse-dev": "c09a0ff504574fb0d41de14f789ba8c339de286d054e28d56b55af3f98e92457"
+    },
+    "plan_sha256": "c4c491eec3e9168c047065430bc55d9b82b318412823368230ac9f9842f389da",
+    "protocol_sha256": "4e8aad8d2e81095c6588ffc77101000a1a0effa350b5b850ef6ed72200af0f53",
+    "source_archive_sha256": "822c769228b52292eeec5603edfba18d8cf8aea45f87b7cfaaccde72f52e0bba"
+  },
+  "torch": "2.11.0+cu126"
+}

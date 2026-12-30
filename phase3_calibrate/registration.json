@@ -1,0 +1,131 @@
+{
+  "parent": "57df165fb27cb4b45bb4aba23be51d9abaa6e524c958e3259dfea59c95ea3143",
+  "stage_h_summary": "3ebad2c2af1199b176e68c4bf9eb0a704c00817959d3855d2743282103a82c6c",
+  "stage_h_manifests": [
+    "08911c65afa2bf2661af3e458dc433514934667a17f31c7a2da297c5903be008",
+    "f40f8f6ee88c65b3da15cd1a932922aa77927d2cb3e8af4bd72e9edfa1ae0799",
+    "333fa8ead0fdb50d499d79382a679e542ec3fc7869da5e1265fac86a8a0bd0c2",
+    "6736ed23430efba75cb3519775534a523e97f70685c9a7d001c1c7a00dc52519",
+    "1258403129b8ba2ea58b7f3c6d0ae92527390500bcd9905546a0030114b26e3b",
+    "54282d05d5e4bb64692a56bc923c8e1b7dfbec868573b3c0ad623c10a3ed0122",
+    "62ac3c1d3110ba994103e9346eb0d7486c2eb4c1e12d28242a2150d48cbd775f",
+    "f347bfd051b929ed09e73784e91243ef1351550173ff7fa1decd8dabd59fd48b",
+    "277784cbe1733ef715ad4d8f84bdf9f094c6a7b57057620b92275a1acc91caa0",
+    "bd4f0a624a7093e9f8cbae8b7dbfe5eff23357344432bb359375a7e506c95e3d",
+    "535347f6ce781c1efabefcaadd678766840cc5003163eadc7f3c1b327371c8c6",
+    "2283715ea4b612bf2ff6dfe9fc25a7fbbd2e7fe349f204ce53603ae929c5e5e6",
+    "8cfe0b940a0187257ad6c3063f2bc06ec46be56975b148287d7328f3668d087d",
+    "5be5f8781cedf01cbd2a10d494ed3de6dde082044d5ab11a68a931799b5689d6",
+    "f4495f63cce03b54401fb5f0875a70d20a4fd17db18ef5a0ae36eba89b8aacaf",
+    "de5c34aff98a3540e76ad10f2f3ce1e593bc3ef4d9d868c5902b0d0875fb2dc0",
+    "2d973cb30c9e3fe7d67c925f4f957174cb830ae7c78c1a4bc4541f57fbcd3e8d",
+    "360d9344f9e65c640f0f94fb91ea8d2e1491c6d4ea0ba5a18d4eb7bdf386658d",
+    "6e7b9861ee4181da2c68e9373ffc9820929f4d58ccbb2349fb33eafc6de9feaa",
+    "cbe5f6696d5006f38be0f7d1b7633f949c921bc2b36f2820fea5b9282ae51e8a"
+  ],
+  "inputs": "e1e007be4d8fd3d9e73468ca11347ad516bc36d3f324ab45a0e7a105a30010a7",
+  "runtime": "80722802e9e80407589fa99b57c59fbed36d148874fcbe7a4aa7cf0d317f812e",
+  "validators": {
+    "ai_lobpcg\\broker.py": "ddc723e99893f2bec2fd17fabf3e08272772aca132341b03e6a0d0ceff8bd38b",
+    "gpu_application\\analyze_dense.py": "830c5e8ba91e198c00b53ddf912e7b8010c2e41049765d0f0b58d14d46bb07d3",
+    "gpu_application\\audit_checkpoint.py": "98e7128c4c246c8e1136ccb5fa0f955e60d9b0358cd2fc7f72570c351d015421",
+    "gpu_application\\continuation.py": "4446334aa53810f18c2a09e00ca71a9a7dcfe32d489d341628df77b68b28a9e0",
+    "gpu_application\\dataset.py": "abfaaf886ea9d6c547cb03e6c63b7a3b3a1cc3b699d1aceed8976336734e4b57",
+    "gpu_application\\fixtures.py": "67b688a2f5ab4d3c8bfb48d030b01a881d327999bcd6e8f761682a9ba3a2df16",
+    "gpu_application\\profile_dense.py": "84e69a8abe87aa3f6a18d5f33d6f94c889892d6eacd032d2b70b1b23416e3985",
+    "gpu_application\\profile_grid.py": "b27e49fccabad02aa19daa63c7d13e129347b3609d48ede8aaa25e2823cb7f2b",
+    "gpu_application\\run.py": "1c370b4e3ebbdcb518a40c27d17a5c8786b89f3a91825662209db967c81869e8",
+    "gpu_autotune\\dataset.py": "79b01223f9c43a7631262e8e6077c1a41024c6449224fe747608e876756498cb",
+    "gpu_autotune\\plan.py": "ff14ec8046f47ec80694b7a497e7ea1a96379e7acee3b946992407eb370846c6",
+    "gpu_autotune\\run.py": "20876287f53e1040cca416149b60a508a4932b525d5fb50ef0fcc357bb60e88d",
+    "gpu_baseline\\benchmark.json": "b62ed82bce9b63479e9dbe4165ef7d2247ba265207b94b0338419663e329860f",
+    "gpu_convergence\\analysis.py": "8b38ef4ff4abd7dd0abdecaa4e1c3d1754ed94e863599aac346d09fdf22db2ca",
+    "gpu_convergence\\run.py": "d1b0eec21314a4170f02837d01c0ed976d92a81f2d0e2899d6cf9871ee178283",
+    "gpu_performance\\cases.py": "4b8277f394df7164df2fa1d6726b1b9243adf2b8e2378113ef123a85fb9ce476",
+    "gpu_performance\\run.py": "2f77a0dc4b68e046c64f8d615be9f02627c284b9c0677af631e9742c4d543f68",
+    "validation\\backward_error.py": "7c638f3883da4441d67f7a90de94c7f0bfa7d5c01583b68c890e1efb23312b8f",
+    "validation\\eigenpair_checks.py": "f13774932e2485b874aab7e82a6e65d0690e7329dbf6887d460e5a52a69b932e"
+  },
+  "limits": {
+    "maximum_absolute_residual": 1e-07,
+    "maximum_absolute_eigenvalue_error": 1e-05,
+    "orthogonality_error_frobenius": 1e-08
+  },
+  "jobs": [
+    {
+      "case": "fashion2048",
+      "n": 2048,
+      "largest": true,
+      "sparse": false,
+      "mode": "M0"
+    },
+    {
+      "case": "fashion2048",
+      "n": 2048,
+      "largest": true,
+      "sparse": false,
+      "mode": "F25"
+    },
+    {
+      "case": "fashion8192",
+      "n": 8192,
+      "largest": true,
+      "sparse": false,
+      "mode": "F25"
+    },
+    {
+      "case": "fashion8192",
+      "n": 8192,
+      "largest": true,
+      "sparse": false,
+      "mode": "M0"
+    },
+    {
+      "case": "grid48x60",
+      "n": 2880,
+      "largest": false,
+      "sparse": true,
+      "mode": "M0"
+    },
+    {
+      "case": "grid48x60",
+      "n": 2880,
+      "largest": false,
+      "sparse": true,
+      "mode": "F25"
+    },
+    {
+      "case": "thermal1",
+      "n": 82654,
+      "largest": true,
+      "sparse": true,
+      "mode": "F25"
+    },
+    {
+      "case": "thermal1",
+      "n": 82654,
+      "largest": true,
+      "sparse": true,
+      "mode": "M0"
+    }
+  ],
+  "payloads": {
+    "M0": "83bb4a504f75086e0392bde1c3e9751ba3a8639ef3ac96dec310a9a2f890d2ed",
+    "F25": "573598842285bfb665c647b29e68635b3cced305eaf454cf7374cec2726e00eb"
+  },
+  "sources": {
+    "phase3_calibrate\\analyze.py": "6eeb558f31b7af66e80d43818409f36291a58a93757877cf3583d1e86f5ff14b",
+    "phase3_calibrate\\broker.py": "b3988e6752b2be3b5842bd86b55f6ec167652b08acf4f679fe846d7fa9418b3f",
+    "phase3_calibrate\\model.py": "34a8692ff874937b4e33d3bd116f400d083bdc0465d85a663d0911a60a00a03d",
+    "phase3_calibrate\\probes.py": "61948739abdae9aef0d9ffdb45e767324253afbb7883b31abfb2d45cbc2a423a",
+    "phase3_calibrate\\Start.ps1": "37275de9b1c9e8bbcc34325168caa4c3252c73b6357f372c5fd71790bb6e386d",
+    "STAGE_I_CALIBRATION_PROTOCOL.md": "dffb2c75629427ed8e8f86a1ce674062cdcf5c0f944bf8b262a03be5f81cd46e"
+  },
+  "calls": [
+    "diagnostic-warmup",
+    "measured",
+    "measured",
+    "measured"
+  ],
+  "worker_seconds": 300
+}

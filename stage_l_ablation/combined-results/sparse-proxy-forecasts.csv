@@ -1,0 +1,19 @@
+fixture,label,call,switch,observed,predicted,error,signal
+sparse-dev,F25,1,25,135,59,-76,working-residual proxy
+sparse-dev,F25,2,25,135,59,-76,working-residual proxy
+sparse-dev,F25,3,25,135,59,-76,working-residual proxy
+sparse-dev,F17,1,17,144,55,-89,working-residual proxy
+sparse-dev,F17,2,17,144,55,-89,working-residual proxy
+sparse-dev,F17,3,17,144,55,-89,working-residual proxy
+sparse-dev,F8,1,8,154,44,-110,working-residual proxy
+sparse-dev,F8,2,8,154,44,-110,working-residual proxy
+sparse-dev,F8,3,8,154,44,-110,working-residual proxy
+sparse-check,F25,1,25,241,54,-187,working-residual proxy
+sparse-check,F25,2,25,241,54,-187,working-residual proxy
+sparse-check,F25,3,25,241,54,-187,working-residual proxy
+sparse-check,F17,1,17,268,51,-217,working-residual proxy
+sparse-check,F17,2,17,268,51,-217,working-residual proxy
+sparse-check,F17,3,17,268,51,-217,working-residual proxy
+sparse-check,F8,1,8,365,43,-322,working-residual proxy
+sparse-check,F8,2,8,365,43,-322,working-residual proxy
+sparse-check,F8,3,8,365,43,-322,working-residual proxy

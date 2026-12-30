@@ -1,0 +1,112 @@
+{
+  "parent": "e9e3096ae3ef7ab3e8488db5399adfdfa77cccfa10146b9f28e942612d3e6f58",
+  "amended_sources": {
+    "stage_j_execution\\live.py": "7ff36493e6769e0f5c46bdcbf14ac7661bd75fe04ee6b71c196dfb40553954f0",
+    "stage_j_execution\\Start.ps1": "074644122517007f1226feec5c3ffd79b807eb2e975c38c9aa39696017d602e2"
+  },
+  "scratch_manifest": "0b67f58864adcecd70ef7629689cbbc8243b3bb24f7cf7962219cf27a2293780",
+  "interrupted_batch": "t1-r3-deterministic-fashion8192",
+  "executed_unscored": 4,
+  "sealed_calls": 72,
+  "sealed_slots": 7,
+  "startup_evaluations": {
+    "t1-r1-correctness_aware-fashion8192": "a2cf477162ef49ed157f586f2a9c4ecbdd594f679f7e9ffb56c6e779e37f86ec",
+    "t1-r1-correctness_aware-grid48x60": "c3bba7cec3bf9cf4efe40f8d02033be3d7de6ef656782847b6c67779b47f9ef7",
+    "t1-r1-correctness_aware-thermal1": "2b5abe126e62a8b55ffc4b45bd9fd4f0371b21fee8e10e6bc9d915b837e93088",
+    "t1-r1-deterministic-fashion8192": "2040f8d5333b029f8189fbb840be5e9ae23ff1885ba64039cbc7c5344087739e",
+    "t1-r1-deterministic-grid48x60": "0fc259b708e2c10787d6be2eb5a127460adae4f414a51724f8ae32213cbd1785",
+    "t1-r1-deterministic-thermal1": "0f89c48ad05d7850033dc92412e4ca5fd9c51c5824b354824397c8b320bd0df0",
+    "t1-r2-correctness_aware-fashion8192": "bf250ffa6944b5576ab6bcfd0f8b0f65780a2995201b4ee434614e2d7518660e",
+    "t1-r2-correctness_aware-grid48x60": "22e0ec7246d281a03fa5120bc0ea1c398384948cbf20bf273ecc784cf4a4e73b",
+    "t1-r2-correctness_aware-thermal1": "7d0f2fd4454541cf7cd3c7311d2f467273efc9e15eb8aacfade1fbd2dc08d2a8",
+    "t1-r2-deterministic-fashion8192": "f5e346968d0b5c007eca1faab863a69cffc09dcc5282ee4450e6b28ebdf25015",
+    "t1-r2-deterministic-grid48x60": "dcc4b6466ee491c89e8076b3f3b7b8313604b353aa602ad70d4f65ee0edfae15",
+    "t1-r2-deterministic-thermal1": "63bcc00e5fdfa8964cd4d4d3009c44be03901cac313e7eaf9bfd1776e8d57876",
+    "t1-r3-deterministic-fashion8192": "27caf4954f6ccb52557fc7a29e7167637ab51019d0650857b2ced10b034027fd"
+  },
+  "startup_slots": {
+    "t1-r1-correctness_aware": {
+      "proposal.json": "c71b3c8cff6e2a4753b4c532733926daaf101d6eef72ee795ed681f6bfa3927d",
+      "reservation.json": "862386ea5fab1dc429c9615d78787072af0010c3ad7538c4503c4f2dd2a2874c",
+      "result.json": "ac297336dce17d809bdd6c0d8ed00397d042434bc8be68aa9a250f50507f6fa0"
+    },
+    "t1-r1-deterministic": {
+      "proposal.json": "bb3f198b58c7cc629c7d24fc8c7db66d732328eac89158cff855633489ae2376",
+      "reservation.json": "545617e4630a10963cf7f3ec051e18fbd0a31286a31bf0c463e84c11fc618c98",
+      "result.json": "ce820d593ded6dbc86644ed453f8f991d56de6af0ad657fb5835d9f375576c90"
+    },
+    "t1-r1-runtime_only": {
+      "proposal.json": "4244b9944cf3a311fbf867dc63556615a189f8f619011e29fcf2d8494ec9cecc",
+      "reservation.json": "c5c7929180658983ea72d6eb8de0a40ef289e0fc0b70c91fb4cda2541816c0f3",
+      "result.json": "3ea4bb102b984046fc9a9dbade57582bf1519a048f9e8dce776cf64086172450"
+    },
+    "t1-r2-correctness_aware": {
+      "proposal.json": "da8d2619371fa8e911c716c7a9dcc045d474294fba270047f81f3a187260e7a8",
+      "reservation.json": "88e177464e3018bc565aabcb84fd7f5c20fe654dfd4e3f938f9343774cf5b28f",
+      "result.json": "a48344c078072868cdef7d783d3cf72f7ba20919677d39fdb6ac3e2ff0bc158f"
+    },
+    "t1-r2-deterministic": {
+      "proposal.json": "7f0e420480676ceacc04f8ec70f2874eb77ee60295282c1468c1dd5b1c4b5278",
+      "reservation.json": "30cad4f6c19be924531a6bc7a10e16f4b9dc2683f7a174a8c3892def079bcf85",
+      "result.json": "afda4812bbc768e8b104b88d30a5458def4a789196193d924e92247de17a9d2c"
+    },
+    "t1-r2-runtime_only": {
+      "proposal.json": "4244b9944cf3a311fbf867dc63556615a189f8f619011e29fcf2d8494ec9cecc",
+      "reservation.json": "3deb1832f19857a6868965868aded24342d60c7d03e88e296c1c7144595b2f9a",
+      "result.json": "3ea4bb102b984046fc9a9dbade57582bf1519a048f9e8dce776cf64086172450"
+    },
+    "t1-r3-correctness_aware": {
+      "proposal.json": "da8d2619371fa8e911c716c7a9dcc045d474294fba270047f81f3a187260e7a8",
+      "reservation.json": "ce0d6dd253426c01e25f907d162d09d3f8d3a85cca4a1db06e6997ecdc9dde18",
+      "result.json": "02c5ea47f8869e6333b98ac360992605ae1050c5b912fd985fcab7c78f618a4a"
+    },
+    "t1-r3-deterministic": {
+      "proposal.json": "5a3121f82314c4f230094290a7d2e0f2c8744ce2baa1b0b3113ccbfb98e158c8",
+      "reservation.json": "c4ea13d159d15a113a4a879954ed97d80a85cbdbc8c8f2c8463da8205783459b"
+    }
+  },
+  "proposal_receipts": {
+    "t1-r1-correctness_aware": {
+      "agent-status.json": "1fb61793b091a6292fe8cd3a8601f6fbc199d136a7a686bcbf8a1c1fa27bd922",
+      "broker-status.json": "22942996412c4a101e7decb84d10fb159587dff9dfffa94c4cfa3ac8bd882a66",
+      "events.jsonl": "2289e3a541f85bae858fb39048c91d0a86b37567283f77450ec12f401caafe8b",
+      "request.json": "de7ea244a6e24f0405af5ad145aa3a3ae2b3e5b8933f16d2c8124e03a33e56f0",
+      "response.json": "383d9575ecb540986d9ff221c20402181a4fc142793ecf87a1d4a0c073e3d98e",
+      "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "transport.json": "fbf19c0491abc602fcf7ccaae3d3644a44e97e26a3596cb80915862beb3e7d2a"
+    },
+    "t1-r1-runtime_only": {
+      "broker-status.json": "0772d2114f5a376701f01645f095b449573582e773533ca76226a234c97971d1",
+      "request.json": "de7ea244a6e24f0405af5ad145aa3a3ae2b3e5b8933f16d2c8124e03a33e56f0",
+      "transport.json": "62280885fd1ab4400bcd37cd9b0ad353ff26edeb31783b091106aa0dc1735aeb"
+    },
+    "t1-r2-correctness_aware": {
+      "agent-status.json": "1fb61793b091a6292fe8cd3a8601f6fbc199d136a7a686bcbf8a1c1fa27bd922",
+      "broker-status.json": "22942996412c4a101e7decb84d10fb159587dff9dfffa94c4cfa3ac8bd882a66",
+      "events.jsonl": "716eb815007151f8937efb7f21ed2e122ec9a1f04e0d2e35a8d6b6d140869656",
+      "request.json": "dab515ae859c776d32dae02199f559cfc4c3fd463046bdc027263fdf91c9395f",
+      "response.json": "4a7e4cd58b1e6521b533ff80769729bd3c451df5dcb81c98dc557035f049f89e",
+      "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "transport.json": "93628757be3da4c69eb09c2b0dfe4f85fb295ab011ab122b270dd4e7695b3b88"
+    },
+    "t1-r2-runtime_only": {
+      "broker-status.json": "0772d2114f5a376701f01645f095b449573582e773533ca76226a234c97971d1",
+      "request.json": "1ce1c520c76e29edfb08f9e56e72a14bf4fa90496f9f6b590b41480b3ba061bb",
+      "transport.json": "a3e0eb0aa19d5baf3381de906d9f569febe132229af0da7bc424e4c764ad2bb3"
+    },
+    "t1-r3-correctness_aware": {
+      "agent-status.json": "1fb61793b091a6292fe8cd3a8601f6fbc199d136a7a686bcbf8a1c1fa27bd922",
+      "broker-status.json": "22942996412c4a101e7decb84d10fb159587dff9dfffa94c4cfa3ac8bd882a66",
+      "events.jsonl": "5e7bfa671765194df8f7597f6990ab8f8d6955ffddfd1b7b4f7ed9535ca08477",
+      "request.json": "a7a797176a0e89a92d0a7d3daa84a1744db6911123bcc31e837e572b1db8f52d",
+      "response.json": "4a7e4cd58b1e6521b533ff80769729bd3c451df5dcb81c98dc557035f049f89e",
+      "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "transport.json": "9ce47a6b992c3ec12edc154604d0c85a8f94e6d43ee900b6566dd56880e7009f"
+    }
+  },
+  "sources": {
+    "stage_j_reconcile\\state.py": "af3ec572e943bba48d2598f75e5edfa226efb35072f2edf8488bf25f719fcf48",
+    "stage_j_reconcile\\audit.py": "06551721a163e107c99c297f595e12ea7f80ce15bdad747a168189c1aea5fce2",
+    "STAGE_J_INCOMPLETE_BATCH_RECOVERY.md": "b8b580bfae55b4c2971bdb0ada7213a77c300eee06841ff65d3ef7ace8ab6e26"
+  }
+}

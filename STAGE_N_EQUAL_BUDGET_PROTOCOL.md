@@ -1,0 +1,29 @@
+# Stage N proposed equal-budget policy optimization
+
+## Research question
+
+Can an AI agent use independent numerical progress and forecast diagnostics to select a policy that generalizes better than a deterministic cost-aware search or an AI agent seeing timing alone? Stage M supplies a concrete failure mechanism: mixed-phase stagnation can coexist with rapid FP64 finishing. Its holdout results motivate the question and remain excluded from fitting, search and selection. This document proposes a future experiment. It does not authorize execution or change Stage M.
+
+## Comparison
+
+Use three independent matched search blocks. Each block has a deterministic search, a runtime-only AI session and a correctness-aware AI session, with identical public information, initial policies, registered bounded search space and one shared development workload pair per block. Rotate fresh development pairs across blocks. Use disjoint fixtures and seeds across blocks if feasible, with two workload classes per pair and both sparse families represented across the study. Deterministic search considers the same policy configurations, with a preregistered cost-based ordering and reproducible tie-break. AI agents return schema-validated policy IDs only and use the same frozen model, effort and prompt aside from feedback. Freeze the finite search list before any execution. Include choices for workload entry, a bounded check cadence and a conservative contraction estimator with a calibrated uncertainty/fallback rule. Freeze the FP64 state, independent thresholds, iteration cap, requested eigenpairs, start blocks, and individual precision kernels. No arbitrary source changes.
+
+| Campaign portion | Budget |
+| --- | ---: |
+| Search | 3 blocks × 3 conditions × 8 slots = 72 proposals or deterministic selections |
+| Maximum search evaluations | 72 × 2 development fixtures × (1 warmup + 2 measured) = 432 calls |
+| Development controls | 3 blocks × 2 fixtures × 5 controls × 3 calls = 90 calls |
+| Final evaluation | 9 frozen nominations + 5 controls, on 4 fresh sealed fixtures × 3 calls = 168 calls |
+| Maximum total | 690 GPU calls, including warmups, using 48 AI proposals |
+
+The deterministic condition uses its same eight immutable slots even when it could cheaply enumerate more candidates. Freeze control methods M0, F17, F25, K and Stage M's conceptual fixed routing rule, fitted independently on each new development block using its registered control calls. Keep AI inference and search computation separate from synchronized solver timing. Report model, effort, tokens when available, seconds, tool/provider errors, and actual charges separately. AI conditions have equal per-slot timeout and inference allowances. A planning allowance of 10–20 seconds per three-call batch gives roughly 38–77 minutes of GPU execution if every slot is used, before provisioning, offline validation, setup and inference. Use timings from a future separately approved qualification to choose hard GPU and inference limits. The slower arm must not gain extra slots after failures.
+
+A malformed, rejected, timed-out or duplicate proposal consumes its slot and at most its assigned evaluation entitlement. Do not regenerate it within the same slot. Freeze whether exact same-block repeats reuse an earlier trusted result or are counted as unevaluated duplicates; use the same rule for all arms, label cached receipts, and never treat them as independent measurements. Record allocated and usable slots, new measured evaluations, failures, duplicates, cache hits, and wall-clock/inference use. Report both opportunity-matched and realized-evaluation coverage. Preserve operational interruptions separately from invalid policies. Resume with immutable reservations and a fixed retry rule for a timed-out infrastructure job, using the original policy and remaining budget only.
+
+## Feedback and inference isolation
+
+Both AI arms see synchronized solver and upload-through-return clocks from the same attempted calls and the same public policy schema. The runtime-only arm receives those timings without knowing whether the candidate passed independent validation or its time to a valid solution. Use fixed release boundaries so validation-dependent work, rankings, or retry behavior cannot leak correctness. The correctness-aware arm also sees independent per-pair FP64 residual trajectories when measured, validation margins, same-switch forecast errors, native convergence and fallback details. Identify incomplete or counterfactual forecast labels explicitly. The trusted evaluator enforces the common validity gates privately and controls final nomination. No condition sees peers, historical holdout records or current sealed holdout files. Freeze all nine nominations before opening the four common holdout fixtures, with two distinct dense inputs and two distinct sparse structures.
+
+## Outcomes and analysis
+
+Select each nomination by complete independently valid development coverage and the predeclared geometric mean of per-fixture median valid-time ratios relative to M0. Fall back to M0 when no candidate qualifies. Use identical final verification for the nine nominees and five controls. Report fixture-level clocks, validity, numerical margins, actual switching, forecast errors and failures. Keep hardware and predictor costs including conversions, monitoring and fallback inside comparable solver-through-validation timing when incurred. Distinguish independent search blocks, independent holdout fixtures and repeated technical measurements. Compare paired block-level nomination results and publish all trajectories, including proposal failures and duplicates. Improvement over the strongest deterministic control on fresh fixtures, with preserved numerical coverage, is the effect of interest. Three blocks support exploratory inference and do not justify a general AI superiority claim.

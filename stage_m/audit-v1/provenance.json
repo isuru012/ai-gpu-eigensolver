@@ -1,0 +1,123 @@
+{
+  "archive_sha256": "5c1823f44a33c9e52d8b1baf90e8b6efe8f7a7cc696e43175810197137c180e4",
+  "counts": {
+    "VALID": 96
+  },
+  "design_sha256": "0a72b8a46878b8cda837c08e60b25fc9d80260676e338322c3aab0f71e056880",
+  "freeze_sha256": "6f5f9ba2dced6e7577c6477c408f22baa23ed140dc8445dc896744d1635d27e3",
+  "frozen_fit": {
+    "anisotropic": {
+      "baseline": 157,
+      "enter_mixed": false,
+      "finish17": 141
+    },
+    "dense": {
+      "baseline": 44,
+      "enter_mixed": true,
+      "finish17": 31
+    },
+    "layered": {
+      "baseline": 184,
+      "enter_mixed": false,
+      "finish17": 200
+    }
+  },
+  "k_local_sha256": "e9f80fbfce8cf71462a9475df999303cdad0ecfeb134896cb6e8a4e0a8b28c16",
+  "manifests": {
+    "development": {
+      "batch-000": "534d7c3cc0f369e1d6cbfc62f1b7ad6022f4317c975fd5afdebbe3b1c419def3",
+      "batch-001": "ad55aee7ffc80aa2ca3b7c6b2cdfe62668164baed7726a04d12ce8cdcc457593",
+      "batch-002": "b6d96764d930b70ef28af4b08abdd079406dec0aaf75778e0ee2998d0da97248",
+      "batch-003": "f818dc7da30de5b4de19f7967444170cb02fb096679004590577879ab0dd9fce",
+      "batch-004": "578708cbeebc80f72cee4e2d3d2752419d9ee1832bc0c359f590464f5f81224b",
+      "batch-005": "49a93024d852abd7bacba2b6b78cbe0a4952d369d6af55ebdaf2a2de5aa3fbd7",
+      "batch-006": "e868925a80a847787c8c1d99dd6b3d856a5b11666d4452bdf9b7d7933e9ddac2",
+      "batch-007": "38e146609e89e81babde8ddeeebf96b100a1d5734a8a63c4aa0e9c35f3fe28cf"
+    },
+    "holdout": {
+      "batch-000": "73807066a12d05fb24cd686ddec2aec7b440b1f1bb51c99bfb0d2792e6107002",
+      "batch-001": "ce920f81ca297d73356b515603f4900f5c078f8bc6942c04098300c2428124de",
+      "batch-002": "97619145a216bfac95b3af0c60641403c886393b9c2a27fcc35e087c8d9f65d9",
+      "batch-003": "c1a271bdd69e7a0fc1ded82c4570b58b4116437dd404a95c1de9decd784ea5f3",
+      "batch-004": "c677949d1e188e2f631973e252b66dfc4216d0a38000d9c7cb5e0213393f205d",
+      "batch-005": "346ec9bb7a21e95234004a8f44e64a741b36a338685978c211cb1ef5016c2df5",
+      "batch-006": "6f975193b91ecc5c386bed6f14a0429dfa03424be1b9f3a3696683c8ab362ff8",
+      "batch-007": "bbb888732fa91b25c1a8198704e96e5dff4b05e6db8b10f7ab822b2fccfbd125",
+      "batch-008": "06c9b199f5985df90764118e9c10c95a2d7e73f35937821c88c507c8db2b2090",
+      "batch-009": "087cac4f93bb43e8b27ef4a5e1a5b7b735e32d662edf20a4bdd3c3d6a002129c",
+      "batch-010": "aba2db8df7898692bb68e2fd6e653b79ecae720e7546bf368433fae2959d7fb2",
+      "batch-011": "9fc187931dc7684eb059f3cee9c17cd879d4c43efcaeb6df8e667095624805b0",
+      "batch-012": "f6c570f5e438ed648decbb84162397a72d3e166d9ebd75b39a14fb830f47e948",
+      "batch-013": "94c803319e1d226e3b80e916085f642be560e8fafc364474e3f035810539f6fb",
+      "batch-014": "4751c5c442b855a6bbe8e9d3795d61d52977084bfdec80c1a5530dc7e5880afe",
+      "batch-015": "3c66536732d4f05377be0dff15d826c09b416f13049e8f0f3dd56aa9f76f21e5",
+      "batch-016": "594d042d8f4458b42147cf2576f447186b4579d90ee2c1b5f1fe87da319707e8",
+      "batch-017": "8c5735b30e9ab2344310c9ee64044ade4df9b269da5612088e7b03698d1d725c",
+      "batch-018": "d79c396b0fb38a4e97c49b682697911636bdb4199f6d39140977d2e4045a33ad",
+      "batch-019": "c0364b467028259d421582763ac1aa06b1fc97b9307d35a2d8b24d11b57729c6",
+      "batch-020": "b47d9dc8b707260a318581cd46adddf44bbefbc031398033341683a2b609ab29",
+      "batch-021": "1d8ca88f764ac69aa68d68b3763a4b987b5b7ca279eee8e132f57e2a24e19ede",
+      "batch-022": "61e0c63bb4a1d1c13a9fc917d46584cae29dff61414c21a7117412d003ed4fe3",
+      "batch-023": "1bb81debde1c6b3223b836f87cd36149769424bd13bf31ae6b19919b5184c278"
+    }
+  },
+  "phase_counts": {
+    "development": {
+      "VALID": 24
+    },
+    "holdout": {
+      "VALID": 72
+    }
+  },
+  "registration_sha256": "460cec464dd979863ab419c0e4c7ddfd0ce4086e6d274586d2127936f0985599",
+  "sources": {
+    "STAGE_K_PROTOCOL.md": "efb8c15cb38321548587312d0659c3eebef1498ad775cc8afe7333dd47dee302",
+    "STAGE_K_RUNBOOK.md": "4001f1f388eef5f39abe5e209692ae686c1606c8e381d4dfe495ca465735825e",
+    "STAGE_L_PROTOCOL.md": "2629da5498d1d4335cdd7ce78373d8b6774d495f81c8409c676ac4cd8a27e0f0",
+    "STAGE_L_RUNBOOK.md": "c6c7922b2c17acc155dc5723679e54f3efb774d3bec209e2e59b273dceac9fd6",
+    "ai_lobpcg/vendor/LICENSE": "3e289336d947fdf82f085f2a5ca757088084dd67d6530d46b4f02eb07461bb13",
+    "ai_lobpcg/vendor/solver.py": "a26a20a42eab31cf2fedbbe70a94bb90249941d50965c24348775df0a754bff2",
+    "ai_lobpcg/vendor/source.json": "33e6bac7a08a6eb46f52b6ff83c8f432a430335e35a20af0a89a799bfb5599c4",
+    "gpu_application/fixtures.py": "67b688a2f5ab4d3c8bfb48d030b01a881d327999bcd6e8f761682a9ba3a2df16",
+    "gpu_convergence/analysis.py": "8b38ef4ff4abd7dd0abdecaa4e1c3d1754ed94e863599aac346d09fdf22db2ca",
+    "gpu_performance/cases.py": "4b8277f394df7164df2fa1d6726b1b9243adf2b8e2378113ef123a85fb9ce476",
+    "phase3_calibrate/model.py": "34a8692ff874937b4e33d3bd116f400d083bdc0465d85a663d0911a60a00a03d",
+    "phase3_calibrate/probes.py": "61948739abdae9aef0d9ffdb45e767324253afbb7883b31abfb2d45cbc2a423a",
+    "phase3_gap/fixtures.py": "57b62fcb7cf00807706badd37987aa1a2b48c744667a3c467b64446d39468571",
+    "phase3_mixed_precision/config.json": "6e88393afe7bc59e1683da83655fab4ea07892108203f729f5021e30dc7c4fc3",
+    "phase3_mixed_precision/engine.py": "1e3715b3e429707f4c2d34a9997e23a5dc2ff4b478dd1025f3bc3108001e9ee9",
+    "phase3_mixed_precision/study.py": "e07e930e17464c6cb11291bf687727058e3e14f6ae8fb693eb3e866fe175d9cb",
+    "phase3_review/policies.py": "77e10b5f8aaf777b56eb68fc563aff7962057f5e75b3eac6e957e763cc9af57e",
+    "phase3_review/prepare.py": "9f009c847870344e7de1d906ab04d567ea04ac1379cd36bfd6c486170ac21532",
+    "phase3_review/profile_payload.py": "77d545b4823363e2ee34e1f3c70e6d3748fb1200ac36ef56fa5b37ef998ad8e0",
+    "phase3_screen/adapter.py": "a99c879108aea86479c83a01713bfddac73a3c401d8c35e5da94498920bb8eec",
+    "phase3_transfer/fixtures.py": "06d8f74906e214171a676c5de7a3b24cada05e52b311bcfa23d814314b700a7d",
+    "precision_policy_search/config.py": "682956d2e1685ea25c92a362f7c5f7a5f551420f59b914860878f15275794491",
+    "precision_policy_search/policy.py": "67ccc833e7770840732e25c3022de88e0bec35f05f902cf73a193f1f50579517",
+    "stage_k/bootstrap.sh": "8e022f0d926a8bc41e052e4f9922c214c963a2782ee4999fac9559f8d37d2182",
+    "stage_k/common.py": "a0aed1b1bf745a031456e85ccae5de064023e2a37d5fe415bd8a59ed6bf265dc",
+    "stage_k/fixtures.py": "1d67c96af253584a5b9843b137b541880d60ad10507d3d7e4a7096482e88edfb",
+    "stage_k/frozen.py": "4b956463318eebbddc28b52347ea671afd9989ef9a5d1da8f8a5f889405b2209",
+    "stage_k/lock.py": "023619a4adb768da85526628861ceaf72a96c3c949eba625f6dde57acc88efd3",
+    "stage_k/model.py": "44a4e35ff2356efbe98020e1708c908169632a6ce06919f57bd6282c61e54d8a",
+    "stage_k/nvidia_payloads.json": "b99092e84f910b88054d3e2cc068c55f73e86859eef60104c646d6c9c09012e5",
+    "stage_k/package.py": "adf240715f585bbe61bad0b182f39b60d6d7acb19c85348b0f868faecc8ce513",
+    "stage_k/plans.py": "c5ea96c1d68ff9a8d16c50c26547611feba2d41ab91f46a3e522f52e07fdb8b2",
+    "stage_k/render.py": "6dbe1f417b369ebc9df6f115883b6cd960c4580bfdacd2ea7ac8d837708a4420",
+    "stage_k/run.py": "a69e8024c3832252a8486524ba4b81676a9b9834c69dabfd23b226f68fbdbd1b",
+    "stage_k/staging.py": "e91f16d816ec82561cfe57895a85110390328e34039b1cc6c6b15c270e1b83c1",
+    "stage_k/test_stage_k.py": "8a55bcc5830d0171ed8cd7660e2377723a6c0f11f0e6134aa53bd178a14a953f",
+    "stage_l/checkpoint.py": "e0576b6e25cff346db50031fa06ca6e9780dc2b726014f60221d7a98f41db280",
+    "stage_l/design.py": "2eea6c98ec9931acb3357dda946f2a766affbb247cf2a22bb051a79e2761f25e",
+    "stage_l/package.py": "28dad7b4a746726782de1fb7738124523635c21389b86464e3422192cabbb69b",
+    "stage_l/run.py": "5e9adceaf0c9b202751f3987f147c306409c976a637fe53171d526d106512a94",
+    "stage_l/test_stage_l.py": "6422fad615d502bfb750014d6eed1da66e3ea84ba7e6b351b9ff6b4768b7f601",
+    "stage_l_analysis/preflight.py": "2a530a9df1de7a0446d504ceb6613192e8977e8b08cd17ad2d257e287fbdabf8",
+    "stage_m/fixtures.py": "7fd004d47c214ed0edea7255bc9adb81c4fdf08ce686d987fc9969ca00ef3b6b",
+    "stage_m/policy.py": "fd5d4cab479450fb8d5858c1cbdcf82b00b544342c4afcedd5682243fa82ce27",
+    "stage_m/run.py": "ab1a620213a2f0e2bcafd261cda4dda7b2d7a44c952bc2f763ac73295150f2d5",
+    "stage_m/worker.py": "ffdc8ff42cf9f934376e293e9c9e54c81bd98e3f976822cd2acac3c1b0613f53",
+    "validation/backward_error.py": "7c638f3883da4441d67f7a90de94c7f0bfa7d5c01583b68c890e1efb23312b8f",
+    "validation/eigenpair_checks.py": "f13774932e2485b874aab7e82a6e65d0690e7329dbf6887d460e5a52a69b932e"
+  }
+}
